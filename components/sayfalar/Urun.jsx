@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
-import { Shell, BuyBlock, StoreLinks, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, InlineScript, js, ext } from '@/components/parcalar';
+import { Shell, BuyBlock, StoreLinks, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, colorIndex, InlineScript, js, ext } from '@/components/parcalar';
 import { Ic, pickIcon, Truck, Pin, Shield } from '@/components/ikonlar';
 
 const SCHEMA_CAT = { amiral: 'Su altı scooter', performans: 'Su altı scooter', aile: 'Su altı scooter', cocuk: 'Su altı scooter', goruntuleme: 'Su altı görüntüleme ekipmanı', havuz: 'Havuz robotu', drone: 'Su altı drone', aksesuar: 'Su altı scooter aksesuarı' };
@@ -74,7 +74,10 @@ export default function Urun({ slug }) {
         </div>
         <div className="info">
           <div className="hl">{p.highlights.map(([a, b], i) => <div key={i}><Ic n={pickIcon(b + ' ' + a)} size={28} /><b>{a}</b><span>{b}</span></div>)}</div>
-          {!vs && p.colors.length > 0 && <div className="colors"><span>Renkler / Versiyonlar:</span> {p.colors.join(' · ')}</div>}
+          {!vs && p.colors.length > 0 && (p.colorImgs
+            ? <div className="colors cchips" role="group" aria-label="Renk fotoğrafları"><span>Renkler:</span> {p.colors.map((c) => (
+              <button key={c} type="button" className="cchip" data-gi={colorIndex(p, c)} aria-pressed="false">{c}</button>))}</div>
+            : <div className="colors"><span>Renkler / Versiyonlar:</span> {p.colors.join(' · ')}</div>)}
           <div className="buy"><BuyBlock p={p} cat={cat} /></div>
           <StoreLinks p={p} />
           <Share p={p} />

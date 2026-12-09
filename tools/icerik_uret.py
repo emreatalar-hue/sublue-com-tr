@@ -49,6 +49,15 @@ for t in P:
     if t['slug'] in EK and 'videos_add' in EK[t['slug']]:
         have = {v[0] for v in p['videos'] or []}
         p['videos'] = (p['videos'] or []) + [v for v in EK[t['slug']]['videos_add'] if v[0] not in have]
+    x = EK.get(t['slug'], {})
+    if 'videos_remove' in x:  # ör. Navbow+: Türkçe videolar aslında Navbow'a ait (Navbow+ Türkiye'de satılmadı)
+        p['videos'] = [v for v in p['videos'] or [] if v[0] not in set(x['videos_remove'])]
+    if 'imgs_drop' in x:  # kaynağında yalnızca küçük boyutu olan (≤800 px) görseller galeride bulanık görünür
+        p['imgs'] = [u for u in p['imgs'] if u not in set(x['imgs_drop'])]
+    if 'color_imgs' in x:  # renk seçilince galeride o rengin fotoğrafı açılır; anahtar renk adında geçen kelime
+        p['colorImgs'] = x['color_imgs']
+        yeni = [u for u in dict.fromkeys(u for _, u in x['color_imgs']) if u not in p['imgs']]
+        p['imgs'] = p['imgs'][:16 - len(yeni)] + yeni  # galeri en fazla 16 görsel; renk fotoğrafları korunur
     out.append({k: v for k, v in p.items() if v is not None})
 
 doc = {'_aciklama': 'tools/icerik_uret.py ile üretilir; metinler tools/metinler.py içindedir.', 'priceDate': IZM.get('priceDate'),

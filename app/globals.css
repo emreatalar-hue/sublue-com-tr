@@ -774,3 +774,15 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 .h1v .vgrid+.center{margin-top:28px}
 .qz-c .more{display:block;margin-top:6px;font-weight:700;color:var(--sea)}.qz-p{display:block}
 .h1v .store img{max-width:160px}
+/* renk düğmeleri (fiyatı sitede olmayan ürünler): tıklanınca galeride o rengin fotoğrafı */
+.cchips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cchip{font:inherit;font-size:14px;border:1px solid var(--line,#d9e0e8);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
+.cchip:hover,.cchip.on{border-color:#13284f;box-shadow:0 0 0 1px #13284f}
+/* ana sayfa güven bandı: üstte boşluk yok, iç boşluk geri geldi, içerik geniş ekranda yayılır */
+.h1v .trust{margin:0;display:block}
+.h1v .wrap.trust-in{max-width:1480px;padding:30px 32px;gap:28px}
+.h1v .trust-in b{font-size:1.08rem}.h1v .trust-in span{font-size:.92rem}
+@media (max-width:640px){.h1v .wrap.trust-in{padding:24px 16px;gap:16px}}
+/* bölüm açıklamaları tek satırda kalabilsin: genişlik sınırı yok */
+.h1v .lead{max-width:none}
+.intro p,.phead .pint,.ghero p{max-width:none}

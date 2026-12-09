@@ -154,6 +154,14 @@ export function NotifyForm({ p, color = '' }) {
   );
 }
 
+/** Renk adına göre galerideki fotoğrafın sırası (yoksa ''): content/urunler.json → colorImgs [[kelime, görsel]] */
+export function colorIndex(p, name) {
+  const n = (name || '').toLocaleLowerCase('tr');
+  const hit = (p.colorImgs || []).find(([k]) => n.includes(k.toLocaleLowerCase('tr')));
+  const i = hit ? (p.imgs || []).indexOf(hit[1]) : -1;
+  return i >= 0 ? String(i) : '';
+}
+
 /** Renk/paket seçimi + fiyat + stok + satın al / WhatsApp */
 export function BuyBlock({ p, cat }) {
   const vs = cat.VARIANTS[p.slug];
@@ -168,7 +176,7 @@ export function BuyBlock({ p, cat }) {
         <div className="vchips" role="group" aria-label="Renk seçimi">
           {vs.map((v) => (
             <button key={v.pmu} type="button" className={`vc${v === cur ? ' on' : ''}${v.s ? '' : ' vx'}`} data-n={v.n} data-u={v.u} data-pmu={v.pmu}
-              data-s={v.s ? 1 : 0} data-p={v.p ? tl(v.p) : ''} data-lp={v.lp ? tl(v.lp) : ''} data-q="" aria-pressed={v === cur ? 'true' : 'false'}
+              data-s={v.s ? 1 : 0} data-gi={colorIndex(p, v.n)} data-p={v.p ? tl(v.p) : ''} data-lp={v.lp ? tl(v.lp) : ''} data-q="" aria-pressed={v === cur ? 'true' : 'false'}
               title={v.n + (v.s ? '' : ' — stokta yok')}>
               <i style={{ background: v.c }} /><span>{v.n}</span>
             </button>

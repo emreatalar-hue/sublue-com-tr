@@ -120,6 +120,8 @@
       t.addEventListener('click', function () { cur = i; main.src = t.dataset.full || t.src; main.removeAttribute('srcset'); thumbs.forEach(function (x) { x.removeAttribute('aria-current'); }); t.setAttribute('aria-current', 'true'); });
       asBtn(t, t.alt, function () { t.click(); });
     });
+    // renk seçimi galeride o rengin fotoğrafını açar (data-gi = küçük önizleme sırası)
+    window.__galGo = function (i) { var t = thumbs[i]; if (!t) return; t.click(); var bar = t.parentNode; if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = t.offsetLeft - bar.clientWidth / 2 + t.clientWidth / 2; };
     var lb = document.createElement('div');
     lb.className = 'lb'; lb.hidden = true; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Görsel büyütme');
     lb.innerHTML = '<button class="lb-x" aria-label="Kapat">×</button><button class="lb-p" aria-label="Önceki">‹</button><img alt=""><button class="lb-n" aria-label="Sonraki">›</button>';
@@ -433,6 +435,8 @@
   document.querySelectorAll('.vbox').forEach(function (box) {
     box.addEventListener('click', function (ev) {
       var c = ev.target.closest('.vc'); if (!c) return;
+      if (c !== box.__last && c.dataset.gi && window.__galGo) window.__galGo(+c.dataset.gi);
+      box.__last = c;
       box.querySelectorAll('.vc').forEach(function (x) { x.classList.toggle('on', x === c); x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
       var ins = c.dataset.s === '1', prod = box.dataset.prod, n = c.dataset.n;
       box.querySelector('.vname').textContent = n;
@@ -448,6 +452,18 @@
       var nf = box.querySelector('.vnotify'); nf.hidden = ins; var rk = nf.querySelector('[name=renk]'); if (rk) rk.value = n;
       var sb = document.querySelector('.sbuy'); if (sb && ins) { sb.href = c.dataset.u; var sp = document.querySelector('.spv'); if (sp) sp.textContent = c.dataset.p; }
       if (!window.__silentSel) track('select_color', { product: prod, color: n, in_stock: ins }); // canlı fiyat güncellemesindeki otomatik tıklama sayılmaz
+    });
+  });
+
+  document.querySelectorAll('.vbox').forEach(function (box) {   // sayfa açılışında seçili rengin fotoğrafı
+    var on = box.querySelector('.vc.on'); box.__last = on;
+    if (on && on.dataset.gi && +on.dataset.gi > 0 && window.__galGo) window.__galGo(+on.dataset.gi);
+  });
+  document.querySelectorAll('.cchips').forEach(function (g) {   // fiyatı olmayan ürünlerde renk düğmeleri
+    g.addEventListener('click', function (ev) {
+      var c = ev.target.closest('.cchip'); if (!c) return;
+      g.querySelectorAll('.cchip').forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); x.classList.toggle('on', x === c); });
+      if (c.dataset.gi && window.__galGo) window.__galGo(+c.dataset.gi);
     });
   });
 
