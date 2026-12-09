@@ -56,9 +56,17 @@ test('eski WordPress kısa linkleri (?p= / ?page_id=) 301 ile kalıcı adrese y�
   }
 });
 
+test('sonda "/" olmayan sayfa adresi 301 ile "/"lu adrese gider; API ve sağlık adresi yönlenmez', async () => {
+  const mw = (u) => H.middleware(H.wrapRequest(new Request('http://sublue.com.tr' + u, { headers: { host: 'sublue.com.tr' } })));
+  let r = mw('/vapor'); assert.strictEqual(r.status, 301); assert.strictEqual(r.headers.get('location'), 'https://sublue.com.tr/vapor/');
+  r = mw('/category/su-alti-scooter-akusu?x=1'); assert.strictEqual(r.headers.get('location'), 'https://sublue.com.tr/category/su-alti-scooter-akusu/?x=1');
+  for (const u of ['/api/fiyat', '/saglik', '/sitemap.xml', '/robots.txt', '/manifest.webmanifest', '/vapor/']) assert.strictEqual(mw(u).headers.get('location'), null, u);
+});
+
 test('www adresi tek adrese yönlenir', async () => {
   const r = H.middleware(H.wrapRequest(new Request('http://www.sublue.com.tr/vapor/?a=1', { headers: { host: 'www.sublue.com.tr' } })));
   assert.strictEqual(r.status, 301); assert.strictEqual(r.headers.get('location'), 'https://sublue.com.tr/vapor/?a=1');
+  assert.strictEqual(H.middleware(H.wrapRequest(new Request('http://www.sublue.com.tr/sss', { headers: { host: 'www.sublue.com.tr' } }))).headers.get('location'), 'https://sublue.com.tr/sss/');
   const ok = H.middleware(H.wrapRequest(new Request('http://sublue.com.tr/', { headers: { host: 'sublue.com.tr' } })));
   assert.strictEqual(ok.headers.get('location'), null);
 });

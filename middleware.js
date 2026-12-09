@@ -19,8 +19,17 @@ export function middleware(req) {
   const url = req.nextUrl;
   // Yalnızca Host başlığı ve sabit hedef: açık yönlendirme olmaz
   const host = (req.headers.get('host') || '').split(':')[0].toLowerCase();
-  if (host === 'www.sublue.com.tr') return NextResponse.redirect(`https://sublue.com.tr${url.pathname}${url.search}`, 301);
+  if (host === 'www.sublue.com.tr') {
+    const wp = url.pathname;
+    const slash = wp !== '/' && !wp.endsWith('/') && !wp.startsWith('/api/') && wp !== '/saglik' && !/\.[a-z0-9]{2,12}$/i.test(wp) ? '/' : '';
+    return NextResponse.redirect(`https://sublue.com.tr${wp}${slash}${url.search}`, 301);
+  }
   const ORIGIN = host === 'sublue.com.tr' ? 'https://sublue.com.tr' : url.origin;
+  // sayfa adresleri her zaman "/" ile biter (eski WordPress adresleri); API, sağlık ve dosya adresleri hariç
+  const p = url.pathname;
+  if (p !== '/' && !p.endsWith('/') && !p.startsWith('/api/') && p !== '/saglik' && !/\.[a-z0-9]{2,12}$/i.test(p)) {
+    return NextResponse.redirect(`${ORIGIN}${p}/${url.search}`, 301);
+  }
   if (url.pathname === '/') {
     const id = url.searchParams.get('p') || url.searchParams.get('page_id');
     if (id && Object.prototype.hasOwnProperty.call(IDS, id)) return NextResponse.redirect(`${ORIGIN}${IDS[id] ? `/${IDS[id]}/` : '/'}`, 301);
@@ -33,4 +42,4 @@ export function middleware(req) {
   return NextResponse.next();
 }
 
-export const config = { matcher: ['/((?!_next/|assets/|img/|wp-content/).*)'] };
+export const config = { matcher: ['/((?!_next/|assets/|img/|wp-content/|\\.well-known/).*)'] };

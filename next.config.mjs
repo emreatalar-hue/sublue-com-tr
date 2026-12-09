@@ -20,6 +20,8 @@ const SECURITY = [
 export default {
   // Eski WordPress adresleri sonda "/" ile bitiyordu: Google'daki adreslerin aynen kalması için şart
   trailingSlash: true,
+  // "/" yönlendirmesini middleware.js yapar: /api/* ve /saglik sonda "/" olmadan çalışır, sayfalar 301 ile "/"lu adrese gider
+  skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
@@ -38,7 +40,8 @@ export default {
   },
   // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri middleware.js içinde.
   async redirects() {
-    const kalici = (source, destination) => ({ source, destination, permanent: true });
+    // eski adresler hem "/"lu hem "/"suz gelebilir (eşleşme katıdır): ikisi için de kural üret; .xml kuralı tek kalır
+    const kalici = (source, destination) => (source.endsWith('.xml') ? [source] : [source, source + '/']).map((s) => ({ source: s, destination, permanent: true }));
     return [
       kalici('/feed', '/blog/'), kalici('/comments/feed', '/blog/'), kalici('/page/:n', '/blog/'), kalici('/author/sublue/feed', '/author/sublue/'),
       kalici('/category/:slug/feed', '/category/:slug/'), kalici('/category/:slug/page/:n', '/category/:slug/'),
@@ -47,6 +50,6 @@ export default {
       kalici('/tini', '/su-alti-scooter/'), kalici('/altivs', '/su-alti-scooter/'), kalici('/swii-kickboard', '/su-alti-scooter/'),
       kalici('/tini-destek-tutamaci', '/aksesuarlar/'), kalici('/tini-sisme-kickboard', '/aksesuarlar/'), kalici('/paddleboard', '/aksesuarlar/'),
       kalici('/:slug/feed', '/:slug/'),
-    ];
+    ].flat();
   },
 };

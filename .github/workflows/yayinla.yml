@@ -42,8 +42,12 @@ jobs:
             done
           done
           code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.sublue.com.tr" http://127.0.0.1:3000/sss); echo "$code  www yönlendirmesi"; [ "$code" = "301" ] || hata=1
-          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/rehber/scooter-sozlugu | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
-          echo "eski rehber adresi → $loc"; [ "$loc" = "https://sublue.com.tr/rehber/su-alti-scooter-nedir#sozluk" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000/?p=1355" | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "eski WordPress kısa linki → $loc"; [ "$loc" = "https://sublue.com.tr/vapor/" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/vapor | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "sonda / olmayan adres → $loc"; [ "$loc" = "https://sublue.com.tr/vapor/" ] || hata=1
+          k=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/tini/ | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "kaldırılan ürün /tini/ → $k"; case "$k" in */su-alti-scooter/) ;; *) hata=1;; esac
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
   deploy:
