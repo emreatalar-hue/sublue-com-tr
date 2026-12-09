@@ -1,0 +1,31 @@
+// Eski WordPress blog kategori adresleri (/category/<slug>/) korunur
+import { notFound } from 'next/navigation';
+import { GUIDES, GCATS, wa } from '@/lib/site';
+import { liveCatalog } from '@/lib/sunucu';
+import { meta } from '@/lib/meta';
+import { Shell, GuideCard, ext } from '@/components/parcalar';
+
+export const revalidate = 600;
+export const dynamicParams = false;
+export const generateStaticParams = () => GCATS.filter(([k]) => GUIDES.some((g) => g.cat === k)).map(([slug]) => ({ slug }));
+const find = (slug) => GCATS.find(([k]) => k === slug);
+
+export async function generateMetadata({ params }) {
+  const c = find((await params).slug);
+  return c ? meta('', `/category/${c[0]}/`, `${c[1]} | Sublue Türkiye Blog`, `${c[1]}: su altı scooter rehberleri, kullanım önerileri ve SUBLUE ürün yazıları.`) : {};
+}
+
+export default async function BlogKategori({ params }) {
+  const c = find((await params).slug);
+  if (!c) notFound();
+  const ps = GUIDES.filter((g) => g.cat === c[0]);
+  return (
+    <Shell cat={liveCatalog()}>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/blog/">Blog</a> › {c[1]}</nav>
+      <section className="wrap sec"><h1>{c[1]}</h1><p className="lead">{ps.length} yazı</p>
+        <div className="gcards gall">{ps.map((x) => <GuideCard key={x.slug} g={x} />)}</div></section>
+      <section className="wrap sec"><div className="svc wa-mod"><div><h2>Sorunuz mu var?</h2><p>Model seçimi ve kullanım için WhatsApp&apos;tan yazın.</p></div>
+        <a className="btn btn-wa" href={wa('Merhaba, bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div></section>
+    </Shell>
+  );
+}

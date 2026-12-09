@@ -1,0 +1,73 @@
+# Next.js / React güvenlik ve hata düzeltme sürümlerini her gün kontrol eder (ana sürüm değişmez: Next 15, React 19).
+# Yeni sürüm varsa: package-lock.json güncellenir → testler + derleme + canlı sunucu denemesi → main'e kaydedilir → Easypanel yayını.
+# Testlerden geçmeyen güncelleme kaydedilmez (site eski, çalışan sürümde kalır) ve iş akışı kırmızı görünür.
+name: Güvenlik güncellemesi
+
+on:
+  schedule:
+    - cron: '30 4 * * *'   # her gün 07:30 (İstanbul)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Bağımlılıkları en yeni yama sürümüne getir
+        run: |
+          # 3 günlük bekleme: yeni yayımlanmış (henüz topluluk tarafından denenmemiş) paket sürümleri alınmaz
+          ONCE=$(date -u -d '3 days ago' +%FT%TZ)
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; fi
+          npm install --no-audit --no-fund --before="$ONCE" next@^15 react@^19 react-dom@^19
+          npm update --no-audit --no-fund --before="$ONCE"
+          git status --short package.json package-lock.json
+      - name: Değişiklik var mı?
+        id: fark
+        run: |
+          if git diff --quiet -- package.json package-lock.json && git ls-files --error-unmatch package-lock.json >/dev/null 2>&1; then
+            echo "degisti=0" >> "$GITHUB_OUTPUT"; echo "Güncelleme yok."
+          else
+            echo "degisti=1" >> "$GITHUB_OUTPUT"; node -e "console.log('next', require('next/package.json').version)"
+          fi
+      - name: Testler ve derleme
+        if: steps.fark.outputs.degisti == '1'
+        run: |
+          npm test
+          NO_PRICE_TIMER=1 npm run build
+          mkdir -p /tmp/veri
+          DATA_DIR=/tmp/veri NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
+          for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          for u in /saglik / /urunler/vapor /rehber /sss /sitemap.xml; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" "http://127.0.0.1:3000$u"); echo "$u → $k"
+            if [ "$k" != "200" ]; then cat /tmp/sunucu.log; exit 1; fi
+          done
+      - name: Kaydet ve yayınla
+        if: steps.fark.outputs.degisti == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(node -e "console.log(require('next/package.json').version)")
+          git config user.name "sublue-bot"
+          git config user.email "bot@sublue.com.tr"
+          git add package.json package-lock.json
+          git commit -m "Güvenlik güncellemesi: Next.js $v"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::main'e gönderilemedi"; exit 1; }
+          # yayın her zaman testlerden geçerek: GITHUB_TOKEN ile yapılan gönderim test akışını tetiklemediği için elle başlatılır
+          gh workflow run yayinla.yml --ref main

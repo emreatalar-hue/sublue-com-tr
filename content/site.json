@@ -1,0 +1,111 @@
+{
+ "site": "https://sublue.com.tr",
+ "shop": "https://www.sualtiscooter.com",
+ "cdn": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/",
+ "instagram": "https://www.instagram.com/sublueturkey/",
+ "logoPath": "M159.027,19.608,161.35,0h23a4.53,4.53,0,0,1-4.377,3.913h-14.81L164.7,7.838h17.922a4.551,4.551,0,0,1-4.4,3.932h-13.99l-.465,3.924h19.2a4.53,4.53,0,0,1-4.377,3.915Zm-31.674,0L129.676,0h4.282l-1.815,15.326H145.5a1.777,1.777,0,0,0,1.718-1.536L148.849,0h4.279L151.264,15.75a4.462,4.462,0,0,1-4.313,3.858Zm-30.785,0L98.888,0h4.282l-1.815,15.324h19.2a4.952,4.952,0,0,1-4.787,4.282Zm-27.154,0v0H65.327L67.647,0h4.282L71.1,7.026H86.384a3.406,3.406,0,0,1,3.45,3.914l-.568,4.787A4.532,4.532,0,0,1,84.9,19.608Zm.657-3.915H84.99l.559-4.715H70.63ZM33.49,19.608,35.81,0h4.282L38.276,15.328H51.684A1.78,1.78,0,0,0,53.4,13.792L55.037,0h4.279L57.452,15.75a4.462,4.462,0,0,1-4.313,3.858ZM0,19.6a4.7,4.7,0,0,1,4.451-3.972H18.109S8.18,6.992,4.781,4A2.143,2.143,0,0,1,4.835.639,2.857,2.857,0,0,1,6.637,0H27.992a4.7,4.7,0,0,1-4.448,3.975H11.469L25.109,15.6a2.141,2.141,0,0,1,.235,2.773,2.655,2.655,0,0,1-2.2,1.229Z",
+ "gaId": "G-1Q97GW2W42",
+ "whatsapp": "905321714864",
+ "servis": "https://www.erkemarine.com/iletisim/",
+ "contact": {
+  "unvan": "Batı Teknoloji Elektronik Ticaret Limited Şirketi",
+  "adres": "Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir",
+  "tel": "+90 850 303 14 56",
+  "tel_href": "+908503031456",
+  "gsm": "+90 532 171 48 64",
+  "gsm_href": "+905321714864",
+  "eposta": "destek@batiteknoloji.com",
+  "saat": "Hafta içi 09.00–17.00",
+  "vergi_dairesi": "Bornova",
+  "vkn": "1500913157",
+  "mersis": "",
+  "etbis": true
+ },
+ "mapQuery": "Mansuroğlu Mahallesi 288 Sokak No:31A Bayraklı İzmir",
+ "instagramHandle": "sublueturkey",
+ "brand": "SUBLUE Türkiye",
+ "ogSiteName": "Sublue Sea Scooter",
+ "importer": {
+  "name": "Erke Marine",
+  "url": "https://www.erkemarine.com/"
+ },
+ "stores": [
+  {
+   "key": "sualti",
+   "name": "Su Altı Scooter",
+   "domain": "sualtiscooter.com",
+   "search": "https://www.sualtiscooter.com/arama?tip=1&word={q}",
+   "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+   "url": "https://www.sualtiscooter.com"
+  },
+  {
+   "key": "zentra",
+   "name": "Zentra",
+   "domain": "zentra.com.tr",
+   "search": "https://www.zentra.com.tr/arama?tip=1&word={q}",
+   "url": "https://www.zentra.com.tr"
+  },
+  {
+   "key": "pesinkaca",
+   "name": "Peşinkaça",
+   "domain": "pesinkaca.com",
+   "search": "https://pesinkaca.com/arama?q={q}",
+   "url": "https://pesinkaca.com"
+  },
+  {
+   "key": "teknoloji",
+   "name": "Batı Teknoloji",
+   "domain": "batiteknoloji.com",
+   "search": "https://www.batiteknoloji.com/arama?tip=1&word={q}",
+   "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+   "url": "https://www.batiteknoloji.com"
+  },
+  {
+   "key": "atalar",
+   "name": "Atalar Makina",
+   "domain": "atalarmakina.com",
+   "search": "https://magaza.atalarmakina.com/arama?tip=1&word={q}",
+   "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+   "url": "https://magaza.atalarmakina.com"
+  },
+  {
+   "key": "marine",
+   "name": "Batı Marine",
+   "domain": "batimarine.com",
+   "search": "https://batimarine.com/ara?controller=search&s={q}",
+   "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+   "url": "https://batimarine.com"
+  }
+ ],
+ "safety": [
+  "Ürünü kullanmadan önce gireceğiniz su alanını tam olarak inceleyin; yalnızca uygun alanlarda yüzün veya dalın.",
+  "Güvenliğiniz için can yeleği giyin veya yanınızda can kurtarma ekipmanı bulundurun.",
+  "Ürün yalnızca eğlence amaçlıdır; can kurtarma ekipmanı olarak kullanılamaz.",
+  "8 yaşın altındaki çocuklar ürünü, velilerinin yetkilendirdiği bir cankurtaranın koruması olmadan kullanamaz. 8 yaşından büyük çocuklar yalnızca veli eşliğinde kullanabilir.",
+  "Yaşlılar, hamileler ve yüzme/dalış için uygun olmayan kişiler ürünü kullanmamalıdır.",
+  "Kullanmadan önce ve kullanım sırasında alkol tüketmeyin.",
+  "Kullanım sırasında yüzme bonesi takın. Uzun saçlarınızın veya giysilerinizin pervaneye sıkışmaması için önlem alın.",
+  "Parmaklarınızı veya vücudunuzun herhangi bir bölümünü hiçbir zaman pervanelere sokmayın; pervanelere yabancı cisim koymayın.",
+  "Ürünü açık bir alanda kullanın; pervanelere kum, yosun, halat, ağ, kabuk veya başka yabancı cisim sıkışmasını önleyin.",
+  "Kullanırken gözlerinizi ve yüzünüzü motorun arka kısmına hizalamayın.",
+  "Düşmemek için ürünü suda sabit durduktan sonra kullanın.",
+  "Çarpışmaları önlemek için kullanım sırasında çevrenize dikkat edin.",
+  "Kullanmadan önce pil seviyesini kontrol edin; kullanım sırasında pil kapasitesini sürekli izleyin ve pil tamamen bitmeden karaya dönün.",
+  "Üründe pil bulunduğundan dikkatli olun; şiddetli titreşim, darbe ve çarpışmalardan kaçının.",
+  "Ürünü yalnızca kendi adaptörüyle şarj edin; başka modellerin adaptörlerini kullanmayın.",
+  "Yetkisiz kişilerce onarılmamalıdır. Yanlış onarım su sızıntısına, hasara, yangına veya elektrik çarpmasına yol açabilir. Onarımı yalnızca Erke Marine yetkili servisi yapabilir; yetkisiz müdahalede ürün garanti dışında kalır.",
+  "Pili hiçbir zaman su içinde değiştirmeyin. Pil kuru ortamda değiştirilmeli; ekipman ve eller kuru olmalıdır.",
+  "Kullanmadan önce ürünü dikkatlice inceleyin; pil, pervane ve motorların iyi durumda olduğundan emin olun.",
+  "Motor ömrü için ürünü su dışında bir dakikadan uzun süre çalıştırmayın. Yanık kokusu gibi anormal bir durumda cihazı hemen durdurun ve gücü kesin.",
+  "Kum, kabuk veya başka yabancı cisimler pervaneye girmemesi için ürünü doğrudan kumsalda çalıştırmayın.",
+  "Ürün yüzeyini organik çözücülerden, uçucu maddelerden, asidik malzemelerden ve keskin cisimlerden uzak tutun.",
+  "Ürünün üzerine ağır cisimler koymayın.",
+  "Pili ateşe atmayın."
+ ],
+ "specs": {
+  "724": "/wp-content/uploads/2024/09/mixpro-specs-en.png",
+  "726": "/wp-content/uploads/2024/09/navbow-specs-en.png",
+  "725": "/wp-content/uploads/2024/09/navbow-plus-specs-en.png",
+  "1444": "/wp-content/uploads/2026/04/mix_3.webp"
+ }
+}

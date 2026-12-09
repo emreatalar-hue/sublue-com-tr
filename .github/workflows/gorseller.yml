@@ -1,0 +1,51 @@
+# Sitede kullanılan dış görselleri (sublue.fr, sublue.cn, Shopify CDN…) kendi sunucumuza alır: public/img/*.webp
+# İçerik değişince (otomatik görevler yeni görsel ekleyince) ve haftada bir çalışır; yalnızca eksik görseller indirilir.
+name: Görseller
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**', 'scripts/gorselleri-cek.mjs', 'scripts/wp-varliklari.json', 'lib/site.js']
+  schedule:
+    - cron: '20 3 * * 1'   # her pazartesi 06:20 (İstanbul)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gorseller
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: sharp kur (yalnızca bu iş için)
+        run: npm install --no-save --ignore-scripts --prefix /tmp/arac sharp@0.34.5
+      - name: Eski WordPress görsel/videolarını (wp-content) kendi sunucumuza al
+        run: node scripts/wp-varliklari-indir.mjs || echo "::warning::bazı wp-content dosyaları indirilemedi"
+      - name: Görselleri indir ve boyutlandır
+        run: NODE_PATH=/tmp/arac/node_modules node scripts/gorselleri-cek.mjs
+      - name: Değişiklik varsa kaydet ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add public/img public/wp-content
+          if git diff --cached --quiet; then echo "Yeni görsel yok."; exit 0; fi
+          git config user.name "sublue-bot"
+          git config user.email "bot@sublue.com.tr"
+          git commit -m "Görseller kendi sunucumuza alındı"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true; sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::main'e gönderilemedi"; exit 1; }
+          # yayın her zaman testlerden geçerek: GITHUB_TOKEN ile yapılan gönderim test akışını tetiklemediği için elle başlatılır
+          gh workflow run yayinla.yml --ref main

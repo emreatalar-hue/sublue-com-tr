@@ -1,0 +1,2677 @@
+[
+ {
+  "slug": "vapor",
+  "cat": "su-alti-scooter",
+  "name": "Sublue Vapor",
+  "type": "Pompa-Jet Su Altı Scooter",
+  "card": "/assets/img/04f3f315b211-960.webp",
+  "featured_bg": "/assets/img/4bc90d4b334b-960.webp",
+  "hero": "/assets/img/68de57ff7987-1600.webp",
+  "tagline": "Su altında motosiklet hissi: 10 km/s'ye kadar pompa-jet gücü.",
+  "intro": "Vapor, Sublue'nun pompa-jet teknolojisiyle geliştirdiği en heyecan verici scooter'ı. Pervanesi gövdenin içinde korunan bu tasarım, 21 kg'a varan itiş gücünü sorunsuz bir ivmeye çevirir. 4,3 inç ekranı, üç hız kademesi ve 60 dakikalık pil süresiyle hem keyifli bir gezinti hem de adrenalin dolu bir sürüş için hazır.",
+  "badges": [
+   "10 km/s",
+   "60 dk pil",
+   "3 hız",
+   "8,6 kg"
+  ],
+  "specs": [
+   {
+    "k": "Maksimum hız",
+    "v": "10 km/s (6 / 8 / 10 km/s kademeleri)"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "60 dakikaya kadar"
+   },
+   {
+    "k": "Maksimum itiş",
+    "v": "21 kg'a kadar"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "8,6 kg"
+   },
+   {
+    "k": "Ekran",
+    "v": "4,3 inç HD ekran"
+   },
+   {
+    "k": "Bağlantı",
+    "v": "Mobil uygulama desteği"
+   },
+   {
+    "k": "Güvenlik",
+    "v": "Derinlik uyarısı"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Pompa-jet: güç her hızda aynı kararlılıkta",
+    "d": "6 kanatlı impeller ve 12 kanatlı arka yönlendirici, motorun torkunu doğrudan ileri harekete dönüştürür. Sonuç: yavaş gezintide de, son hızda da kesintisiz ve dengeli bir çekiş. 21 kg'a ulaşan itiş gücü, akıntılı sularda bile sizi rahatça taşır.",
+    "img": "/wp-content/uploads/2025/03/sec12-img.png"
+   },
+   {
+    "t": "Üç hız, üç farklı deneyim",
+    "d": "6 km/s'de mercanların arasında sakin bir keşif, 8 km/s'de akıcı bir seyir, 10 km/s'de ise kalbinizi hızlandıran bir sürüş. Kademeler arasında tek tuşla geçiş yaparsınız; deneyimi siz belirlersiniz.",
+    "img": "/wp-content/uploads/2025/03/videoframe_865.png"
+   },
+   {
+    "t": "Su altındaki gösterge paneliniz",
+    "d": "4,3 inçlik ekran pil seviyesi, hız, yön, su sıcaklığı ve derinliği tek bakışta gösterir. Derinlik uyarısı sizi güvenli sınırda tutar; uygulama bağlantısıyla ayarları kişiselleştirebilirsiniz.",
+    "img": "/wp-content/uploads/2025/03/sec14-img.webp"
+   },
+   {
+    "t": "Tek dokunuşla kendini temizler",
+    "d": "Deniz dönüşü Vapor'u tatlı suya bırakın ve otomatik temizlik modunu başlatın. Tuz ve kum kalıntılarını kendisi atar; bakım süresi kısalır, cihazın ömrü uzar.",
+    "img": "/wp-content/uploads/2025/03/videoframe_2521.png"
+   }
+  ],
+  "gallery": [
+   "/assets/img/0d9390d0b7e1-960.webp",
+   "/assets/img/522509b20cc7-960.webp",
+   "/assets/img/5af8a5470cb5-960.webp",
+   "/assets/img/4bc90d4b334b-960.webp",
+   "/assets/img/852db7e8151a-960.webp",
+   "/assets/img/a07620d469b1-960.webp",
+   "/assets/img/96e5b7d8a35b-960.webp",
+   "/assets/img/5a230ca9165e-960.webp",
+   "/assets/img/3a0bea401f28-960.webp",
+   "/assets/img/f97cfad73b25-960.webp",
+   "/assets/img/7e3603d7e00f-960.webp",
+   "/assets/img/a46d4a26452b-960.webp",
+   "/wp-content/uploads/2025/03/videoframe_022.png",
+   "/wp-content/uploads/2025/03/videoframe_2564.png",
+   "/wp-content/uploads/2025/03/videoframe_0.png"
+  ],
+  "for": [
+   "Hız ve heyecan arayan deneyimli yüzücüler",
+   "Yat ve tekne sahipleri",
+   "Şnorkel ve serbest dalış tutkunları"
+  ],
+  "faq": [
+   {
+    "q": "Vapor'un pervanesi açıkta mı?",
+    "a": "Hayır. Pompa-jet tasarımında impeller gövdenin içinde yer alır; bu da hem verimi artırır hem de el ve saç gibi temas risklerini azaltır. Yine de güvenlik uyarılarına uyulmalıdır."
+   },
+   {
+    "q": "Gerçek hız neye bağlı?",
+    "a": "Belirtilen hızlar test değerleridir. Kullanıcının kilosu, ekipmanı, su sıcaklığı ve akıntı gerçek hızı etkiler."
+   }
+  ],
+  "buy": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-pmu4",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-pmu4"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/sublue-vapor-su-alti-deniz-scooter-9893.html"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://www.batiteknoloji.com/sublue-vapor-su-alti-deniz-scooter-pmu4"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/sublue-vapor-su-alti-deniz-scooter-pmu1093"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "Sublue Vapor",
+  "title": "Sublue Vapor Su Altı Scooter | Sublue Türkiye",
+  "h1": "Sublue Vapor Su Altı Scooter"
+ },
+ {
+  "slug": "whiteshark-mixpro",
+  "cat": "su-alti-scooter",
+  "name": "WhiteShark MixPro",
+  "type": "Su Altı Scooter",
+  "card": "/assets/img/7cd8a50bb2b2-960.webp",
+  "featured_bg": "/assets/img/eac75b7500c4-960.webp",
+  "hero": "/assets/img/d3d97134af66-1600.webp",
+  "tagline": "Ailenin ortak oyuncağı, dalgıcın güvenilir yol arkadaşı.",
+  "intro": "MixPro; çocukların da kolayca kullanabildiği basit kontrolü, 40 metreye kadar su geçirmez gövdesi ve telefon/aksiyon kamerası bağlantısıyla Sublue'nun en çok tercih edilen modellerinden biri. Havuzda, şnorkelde, serbest ve tüplü dalışta aynı keyifle kullanılır; kompakt yapısı ve havacılık standartlarına uygun pili sayesinde tatile de sizinle gelir.",
+  "badges": [
+   "1,8 m/s",
+   "60 dk pil",
+   "40 m",
+   "2 hız"
+  ],
+  "specs": [
+   {
+    "k": "Hız",
+    "v": "1,2 m/s (düşük) – 1,8 m/s (yüksek)"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "60 dakikaya kadar"
+   },
+   {
+    "k": "Pil",
+    "v": "122 Wh lityum, havacılık standartlarına uygun"
+   },
+   {
+    "k": "Su geçirmezlik",
+    "v": "40 metre"
+   },
+   {
+    "k": "Gösterge",
+    "v": "LED hız ve pil göstergesi"
+   },
+   {
+    "k": "Kamera",
+    "v": "Telefon ve aksiyon kamerası montajı"
+   },
+   {
+    "k": "Diğer",
+    "v": "Düşük pil uyarısı, hızlı şarj desteği"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Tüm aile için tasarlandı",
+    "d": "Tek tuşla çalışır, bırakınca durur. Yetişkinler kadar çocuklar da birkaç dakikada alışır. Havuz, şnorkel, serbest dalış veya tüplü dalış: MixPro her aktivitede aynı kolaylıkla kullanılır.",
+    "img": "/wp-content/uploads/2024/09/mixpro-pb-im-photo-a.webp"
+   },
+   {
+    "t": "Su altını kaydedin, hemen paylaşın",
+    "d": "Telefonunuzu kamera kitine yerleştirin ve uzun su altı videolarını rahatça çekin. Yüzeye çıktığınız an o görüntüler aileniz ve arkadaşlarınızla paylaşılmaya hazır.",
+    "img": "/wp-content/uploads/2024/09/mixpro-im-photo-d.webp"
+   },
+   {
+    "t": "60 dakika, 2 hız kademesi",
+    "d": "Tuşa dokunarak 1,2 m/s ile 1,8 m/s arasında geçiş yapın. Yaklaşık bir saatlik pil süresi, uzun bir şnorkel turu için fazlasıyla yeterli.",
+    "img": "/wp-content/uploads/2024/09/mixpro-im-photo-e.webp"
+   },
+   {
+    "t": "Bir bakışta tüm bilgi",
+    "d": "LED gösterge hız kademesini ve kalan gücü net biçimde gösterir. Düşük pil uyarısı, kıyıya dönüş zamanını kaçırmamanızı sağlar.",
+    "img": "/wp-content/uploads/2024/09/img-1.webp"
+   },
+   {
+    "t": "40 metre, patentli su geçirmezlik",
+    "d": "Sektör lideri sızdırmazlık teknolojisi sayesinde MixPro 40 metreye kadar su geçirmezdir. Kompakt gövde ve uçuşa uygun lityum pil ile seyahatte de rahatsınız.",
+    "img": "/wp-content/uploads/2024/09/mixpro-pb-im-photo-b.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/2ec5d78c7d9e-960.webp",
+   "/assets/img/2c8ca0b5e1b2-960.webp",
+   "/assets/img/68212a89330d-960.webp",
+   "/assets/img/8b696e832735-960.webp",
+   "/assets/img/10fb5941cad8-960.webp",
+   "/assets/img/2467c17c509b-960.webp",
+   "/assets/img/a07da1decf26-960.webp",
+   "/assets/img/6b1dab352b7c-960.webp",
+   "/assets/img/98c4eb6ba8c6-960.webp",
+   "/assets/img/c212289a945c-960.webp",
+   "/assets/img/cca0b08dba7d-960.webp",
+   "/assets/img/288b26622b4b-960.webp",
+   "/assets/img/b58fe25bad43-960.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-a.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-b.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-c.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-d.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-e.webp",
+   "/wp-content/uploads/2024/09/mixpro-structure-f.webp"
+  ],
+  "gallery_title": null,
+  "for": [
+   "Çocuklu aileler",
+   "Şnorkel ve serbest dalış yapanlar",
+   "Su altı videosu çekmek isteyenler",
+   "Tatile scooter götürmek isteyenler"
+  ],
+  "faq": [
+   {
+    "q": "Çocuklar kullanabilir mi?",
+    "a": "Evet; kontrolü basittir. 8 yaşından büyük çocuklar veli eşliğinde, 8 yaş altı ise yalnızca velinin yetkilendirdiği bir cankurtaranın gözetiminde kullanabilir."
+   },
+   {
+    "q": "Uçakta taşınabilir mi?",
+    "a": "MixPro'nun pili havacılık standartlarına uygundur. Seyahat öncesi havayolunun güncel lityum pil kurallarını kontrol etmenizi öneririz."
+   }
+  ],
+  "specs_img": "/wp-content/uploads/2024/09/mixpro-specs-en.png",
+  "buy": "https://batimarine.com/ara?controller=search&s=Whiteshark+mixpro",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-pmu1"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-9433.html"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://www.batiteknoloji.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-pmu1"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/sublue-whiteshark-mixpro-beyaz-su-alti-deniz-scooter-pmu575"
+   }
+  ],
+  "oldTitle": "WhiteShark MixPro",
+  "title": "WhiteShark MixPro Su Altı Scooter | Sublue Türkiye",
+  "h1": "WhiteShark MixPro Su Altı Scooter"
+ },
+ {
+  "slug": "sublue-mix",
+  "cat": "su-alti-scooter",
+  "name": "SUBLUE Mix",
+  "type": "Su Altı Scooter",
+  "card": "/assets/img/569c582207f2-960.webp",
+  "hero": "/assets/img/e674b97edb1a-1600.webp",
+  "tagline": "3,5 kg'lık tatil arkadaşı: bas ve git.",
+  "intro": "SUBLUE Mix, su altı eğlencesini olabildiğince sade hale getiriyor. Sadece 3,5 kg ağırlığıyla çocuklar dahil herkes rahatça taşır; çıkarılabilir yüzdürücüsü sayesinde bavulda az yer kaplar ve kabin bagajına uygundur. Tuşa basın, gidin.",
+  "badges": [
+   "3,5 kg",
+   "2 hız",
+   "Kabin bagajı"
+  ],
+  "specs": [
+   {
+    "k": "Ağırlık",
+    "v": "3,5 kg"
+   },
+   {
+    "k": "Hız modları",
+    "v": "2 kademe (sakin / hızlı)"
+   },
+   {
+    "k": "Kullanım",
+    "v": "Bas-çalıştır, bırak-dur"
+   },
+   {
+    "k": "Taşıma",
+    "v": "Çıkarılabilir yüzdürücü, kabin bagajına uygun"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Anı yakala, tekrar yaşa",
+    "d": "Mix ile su altında geçen her dakika hem kolay hem eğlenceli. Kamera bağlantısıyla o anları kaydedip tatil dönüşü yeniden izleyin.",
+    "img": "/wp-content/uploads/2026/04/2_ebf90087-7d21-4ab0-a17b-a819d8b5d1b3.webp"
+   },
+   {
+    "t": "İki mod: sakin gezinti veya hızlı kayış",
+    "d": "Yavaş modda yeni başlayanlar güvenle alışır, hızlı modda deneyimliler suyun içinde süzülmenin keyfini çıkarır.",
+    "img": "/wp-content/uploads/2026/04/2_2_5b08bb3a-e61b-4dcb-a300-5c343d02e547.webp"
+   },
+   {
+    "t": "Hafif seyahat et, her yerde oyna",
+    "d": "Kompakt gövde, çıkarılabilir yüzdürücü ve uçak kabinine uygun boyut. Plaj çantanıza, tekne dolabınıza ya da bavulunuza sığar.",
+    "img": "/wp-content/uploads/2026/04/2_3_9a42e8c7-bc7b-4203-92c1-78d239624418.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/f5ad6e6b08e4-960.webp",
+   "/assets/img/754617e6b575-960.webp",
+   "/assets/img/b0fa56a89479-960.webp",
+   "/assets/img/17e948c0a1a1-960.webp",
+   "/assets/img/3df3715816a6-960.webp",
+   "/assets/img/0eebdedba6ce-960.webp",
+   "/assets/img/8f791496f122-960.webp",
+   "/assets/img/848cbc91d160-960.webp",
+   "/assets/img/e5a6b56b1e6f-960.webp",
+   "/assets/img/7bf205b420ee-960.webp",
+   "/assets/img/537b6f24eeca-960.webp",
+   "/assets/img/bb399bd14688-960.webp",
+   "/assets/img/7fe4bbb8b307-960.webp"
+  ],
+  "for": [
+   "Sık seyahat edenler",
+   "Çocuklar ve gençler",
+   "İlk scooter'ını alacaklar"
+  ],
+  "faq": [
+   {
+    "q": "Mix ile MixPro arasındaki fark nedir?",
+    "a": "Mix daha hafif ve seyahat odaklıdır; MixPro ise 60 dakikalık pil, 40 m su geçirmezlik ve geniş aksesuar desteğiyle daha kapsamlı bir modeldir. Kararsızsanız WhatsApp'tan bize yazın, kullanımınıza göre önerelim."
+   }
+  ],
+  "specs_img": "/wp-content/uploads/2026/04/mix_3.webp",
+  "buy": "https://www.sualtiscooter.com",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "SUBLUE Mix",
+  "title": "SUBLUE Mix Su Altı Scooter | Sublue Türkiye",
+  "h1": "SUBLUE Mix Su Altı Scooter"
+ },
+ {
+  "slug": "navbow",
+  "cat": "su-alti-scooter",
+  "name": "WhiteShark Navbow",
+  "type": "Su Altı Scooter",
+  "card": "/assets/img/d2a1cbf845e9-960.webp",
+  "featured_bg": "/assets/img/41aefbde06c6-960.webp",
+  "hero": "/assets/img/da0710f8dfb2-1600.webp",
+  "tagline": "Dalgıçlar ve su altı fotoğrafçıları için: 2 m/s, 75 dakika, 40 metre.",
+  "intro": "Navbow, uzun ve derin dalışlar için tasarlanmış profesyonel bir scooter. Çift motor sistemi pil azaldığında bile gücünü korur, 60 dB'lik sessiz motoru deniz canlılarını ürkütmez. Fotoğraf platformu, tek el kullanım kiti ve 10 ayrı güvenlik mekanizmasıyla ciddi dalgıçların ilk tercihi.",
+  "badges": [
+   "2 m/s",
+   "75 dk pil",
+   "40 m",
+   "3 hız"
+  ],
+  "specs": [
+   {
+    "k": "Maksimum hız",
+    "v": "2 m/s (4,47 mph)"
+   },
+   {
+    "k": "Hız kademesi",
+    "v": "3"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "75 dakikaya kadar"
+   },
+   {
+    "k": "Pil",
+    "v": "158 Wh, havayolu taşımacılığına uygun"
+   },
+   {
+    "k": "Dalış derinliği",
+    "v": "40 metre"
+   },
+   {
+    "k": "Ses seviyesi",
+    "v": "60 dB"
+   },
+   {
+    "k": "Ekran",
+    "v": "OLED"
+   },
+   {
+    "k": "Yüzerlik",
+    "v": "Mikro-pozitif (bırakılırsa yavaşça yüzeye çıkar)"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Pil azalsa da güç azalmaz",
+    "d": "Sublue çift motor sistemi, pil seviyesi düştüğünde bile tutarlı ve güçlü itiş sağlar. Dalışın sonunda da başındaki performansı alırsınız.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow/assets/imgs/Seabow.webp"
+   },
+   {
+    "t": "Tek elle tam kontrol",
+    "d": "D-halka tokası, çekme halatı ve seyir kiti ile Navbow'u tek elle kullanabilirsiniz. Diğer eliniz kulak dengelemesi ve fotoğraf çekimi için serbest kalır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow/assets/imgs/img75.webp"
+   },
+   {
+    "t": "Daha az efor, daha az hava tüketimi",
+    "d": "75 dakikalık pil süresi ve üç hız kademesi sayesinde manevra, seyir ve hız modları arasında anında geçiş yaparsınız. Daha az yorulur, tüpünüzü daha verimli kullanırsınız.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow/assets/imgs/img81.webp"
+   },
+   {
+    "t": "Su altı fotoğrafçısının platformu",
+    "d": "Aksiyon kameraları, aydınlatmalar, kamera kovanları ve denge ağırlıklarıyla donatılabilir. 60 dB'lik sessiz motor, canlıları ürkütmeden yaklaşmanızı sağlar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow/assets/imgs/img82.webp"
+   }
+  ],
+  "features_list": {
+   "title": "10 güvenlik mekanizması",
+   "items": [
+    "Fiş koruması",
+    "Şarj-deşarj koruması",
+    "Aşırı akım koruması",
+    "Güvenlik kilidi",
+    "Aşırı ısınma koruması",
+    "Şarj uyarısı",
+    "Aşırı voltaj koruması",
+    "Oto-kontrol sistemi",
+    "Düşük voltaj koruması",
+    "Güvenlik braketi"
+   ]
+  },
+  "gallery": [
+   "/assets/img/a6fcc69f0023-960.webp",
+   "/assets/img/95f6d431b788-960.webp",
+   "/assets/img/72b30ddc58e6-960.webp",
+   "/assets/img/0725451a75d9-960.webp",
+   "/assets/img/ca4bbdb7ba03-960.webp",
+   "/assets/img/05c4a1e88fd6-960.webp",
+   "/assets/img/46b3d6f4eda3-960.webp",
+   "/assets/img/b91c76cc47b8-960.webp",
+   "/assets/img/413ec72c696b-960.webp",
+   "/assets/img/4a1c337a8abf-960.webp"
+  ],
+  "video": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow/assets/imgs/As-the-market-leader-in-underwater-scooters-and-drones-Sublue-dualmotor-like-Mix-series-are-the-standeard-in-consumer-scooters-technology-4.mp4",
+  "for": [
+   "Tüplü dalış yapanlar",
+   "Su altı fotoğrafçıları",
+   "Dalış rehberleri ve eğitmenler"
+  ],
+  "faq": [
+   {
+    "q": "Navbow elimden kaçarsa ne olur?",
+    "a": "Mikro-pozitif yüzerliği sayesinde yavaşça yüzeye çıkar ve kolayca bulunur."
+   },
+   {
+    "q": "Uçağa alabilir miyim?",
+    "a": "158 Wh pil, havayolu taşımacılığı standartlarına uygundur. Yine de uçuş öncesi havayolunuzun kurallarını kontrol edin."
+   }
+  ],
+  "specs_img": "/wp-content/uploads/2024/09/navbow-specs-en.png",
+  "buy": "https://batimarine.com/ara?controller=search&s=navbow",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com/sublue-navbow-su-alti-sea-scooter-pmu2"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/sublue-navbow-su-alti-deniz-scooter-9428.html"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://www.batiteknoloji.com/sublue-navbow-su-alti-sea-scooter-pmu2"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/sublue-navbow-su-alti-deniz-scooter-pmu577"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "WhiteShark Navbow",
+  "title": "WhiteShark Navbow Su Altı Scooter | Sublue Türkiye",
+  "h1": "WhiteShark Navbow Su Altı Scooter"
+ },
+ {
+  "slug": "navbow-plus",
+  "cat": "su-alti-scooter",
+  "name": "WhiteShark Navbow⁺",
+  "type": "Su Altı Scooter",
+  "card": "/assets/img/a78fdb9670ae-960.webp",
+  "hero": "/assets/img/ff3b47076429-1600.webp",
+  "tagline": "Navbow'un bildiğiniz gücü, artık pusula ve akıllı ekranla.",
+  "intro": "Navbow⁺, Navbow platformunu navigasyonla tamamlıyor. OLED ekranında sıcaklık, derinlik, yön, güç ve vites bilgisi canlı akar; 9 eksenli sensörlü dijital pusula sabit dururken de hareket halindeyken de yönünüzü gösterir. Geliştirilmiş korozyon direnci sayesinde bakımı daha kolay, ömrü daha uzun.",
+  "badges": [
+   "Dijital pusula",
+   "OLED",
+   "3 hız",
+   "Uygulama"
+  ],
+  "specs": [
+   {
+    "k": "Ekran",
+    "v": "OLED: sıcaklık, derinlik, navigasyon, güç, vites, mod, bağlantı"
+   },
+   {
+    "k": "Navigasyon",
+    "v": "9-DOF sensörlü dijital pusula"
+   },
+   {
+    "k": "Hız kademesi",
+    "v": "3"
+   },
+   {
+    "k": "Bağlantı",
+    "v": "Mobil uygulama"
+   },
+   {
+    "k": "Gövde",
+    "v": "Geliştirilmiş anti-korozyon"
+   },
+   {
+    "k": "Aksesuar",
+    "v": "Sublue fotoğraf platformu ile uyumlu"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Her şey ekranda",
+    "d": "Sıcaklık, derinlik, yön, kalan güç, vites ve çalışma modu gerçek zamanlı olarak OLED ekranda. Kablosuz bağlantı durumunu da buradan takip edersiniz.",
+    "img": "/assets/img/a51466aada0c-960.webp"
+   },
+   {
+    "t": "Görüşün azaldığı yerde pusula",
+    "d": "9-DOF sensör ve yüksek performanslı işlemci, statik ve dinamik modda güvenilir yön bilgisi sağlar. Bulanık suda da rotanızdan şaşmazsınız.",
+    "img": "/assets/img/2c3638c759f6-960.webp"
+   },
+   {
+    "t": "Daha uzun ömür, daha az bakım",
+    "d": "Yenilenen korozyon önleyici teknoloji sayesinde tuzlu suyla dost, temizliği kolay ve servis ömrü uzun.",
+    "img": "/assets/img/b4d4c5e813fa-960.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/bfdf59dbe5ba-960.webp",
+   "/assets/img/fd29b9876e85-960.webp",
+   "/assets/img/767b740ba2db-960.webp",
+   "/assets/img/89f065853884-960.webp",
+   "/assets/img/c476d3b62cbf-960.webp",
+   "/assets/img/6e8180361382-960.webp",
+   "/assets/img/48a3485f9733-960.webp",
+   "/assets/img/769bbe094ccb-960.webp",
+   "/assets/img/b296be9c386f-960.webp",
+   "/assets/img/ce5baefdb72b-960.webp",
+   "/assets/img/d85fb88dc0aa-960.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow-plus/assets/qualities-section-icons/indir-2.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-navbow-plus/assets/qualities-section-icons/indir-4.webp"
+  ],
+  "for": [
+   "Navigasyona ihtiyaç duyan dalgıçlar",
+   "Görüşü düşük sularda dalanlar",
+   "Teknik veri takibini sevenler"
+  ],
+  "faq": [
+   {
+    "q": "Navbow ile Navbow⁺ arasında nasıl seçim yapmalıyım?",
+    "a": "Yön bulma, derinlik ve sıcaklık bilgisini ekranda görmek istiyorsanız Navbow⁺; temel performans yeterliyse Navbow doğru seçimdir."
+   }
+  ],
+  "specs_img": "/wp-content/uploads/2024/09/navbow-plus-specs-en.png",
+  "buy": "https://batimarine.com/ara?controller=search&s=navbow",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "WhiteShark Navbow Plus",
+  "title": "WhiteShark Navbow Plus Su Altı Scooter | Sublue Türkiye",
+  "h1": "WhiteShark Navbow⁺ Su Altı Scooter"
+ },
+ {
+  "slug": "tini",
+  "cat": "su-alti-scooter",
+  "name": "WhiteShark Tini",
+  "type": "Modüler Su Altı Scooter",
+  "card": "/wp-content/uploads/2024/09/WhiteShark-Tini.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/module.webp",
+  "tagline": "Küçük, güçlü, modüler. Tek, çift ya da üçlü motor olarak kullanın.",
+  "intro": "Tini, Sublue'nun modüler sisteminin kalbi. Alet gerektirmeden sökülüp takılır; tek başına kompakt bir scooter, iki adetle 2 m/s'ye çıkan bir çift motor, şişme kickboard veya paddleboard ile birleşince bambaşka bir su oyuncağı olur. Kablosuz kumandası sağ ve sol el için ayarlanabilir, boyutu uçak kabinine uygundur.",
+  "badges": [
+   "Modüler",
+   "45–60 dk",
+   "2 m/s (çift)",
+   "Kabine uygun"
+  ],
+  "specs": [
+   {
+    "k": "Hız (tek motor)",
+    "v": "1,1 m/s / 1,4 m/s"
+   },
+   {
+    "k": "Hız (çift motor)",
+    "v": "2 m/s'ye kadar"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "98 Wh ile 45 dk; opsiyonel 158 Wh ile 60 dk"
+   },
+   {
+    "k": "Şarj süresi",
+    "v": "Yaklaşık 2 saat (158 Wh hızlı şarj ile 2 saat)"
+   },
+   {
+    "k": "Kontrol",
+    "v": "Kablosuz kumanda, sağ/sol el"
+   },
+   {
+    "k": "Ekran",
+    "v": "OLED: hız, pil, mod, süre"
+   },
+   {
+    "k": "Dayanıklılık",
+    "v": "Tuz, kum ve basınç dahil 60'tan fazla test"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Kendi kombinasyonunuzu kurun",
+    "d": "Tini alet gerektirmeden sökülür. Kumanda kolunu sağ ya da sol elinize göre değiştirin, ihtiyacınıza göre yüzdürücü, şişme bot veya çoklu motor braketiyle eşleştirin.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/module2.webp"
+   },
+   {
+    "t": "Tek motor: hafif ve çevik",
+    "d": "İki hız kademesiyle 1,1 m/s ve 1,4 m/s. Kompakt gövdesiyle havuzda ve şnorkelde rahat, yorulmadan keşif.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/single.webp"
+   },
+   {
+    "t": "Çift motor: daha hızlı",
+    "d": "İki Tini'yi paralel bağlayın, hızınız 2 m/s'ye kadar çıksın. Düşük frekanslı kablosuz iletişim, kontrolü kesin ve kararlı tutar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/single43.webp"
+   },
+   {
+    "t": "Güvenle tasarlandı",
+    "d": "Düşük pil uyarısı, blokaj koruması, el koruması, aşırı akım ve aşırı ısınma koruması ile arıza uyarısı standart olarak gelir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/photo-12.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/013.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/106.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/parts3.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/parts4.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/whiteshark-tini/assets/imgs/parts5.webp"
+  ],
+  "gallery_title": "Tini aksesuarları: yüzdürücü (telefon montajlı, 20 m), şişme bot, çoklu motor braketi ve hızlı şarj seçenekleri",
+  "note": "Akıllı telefon montajı için yüzdürücü aksesuarı gerekir (telefon tutucu hediyeli); su geçirmez telefon kılıfı ayrıca satılır.",
+  "for": [
+   "Ürününü zamanla büyütmek isteyenler",
+   "Paddleboard ve kickboard kullanıcıları",
+   "Seyahat edenler"
+  ],
+  "faq": [
+   {
+    "q": "Tini'yi paddleboard'a takabilir miyim?",
+    "a": "Evet. Paddleboard Akülü Çevrim Kiti ile Tini tek motorda 4,5 km/s, çift motorda 7 km/s hız sağlar."
+   },
+   {
+    "q": "Daha uzun pil süresi mümkün mü?",
+    "a": "Opsiyonel 158 Wh pil ile süre 60 dakikaya çıkar; yedek pillerle kullanım uzatılabilir."
+   }
+  ],
+  "specs_img": "/wp-content/uploads/2024/09/tini-specs-en.png",
+  "buy": "https://batimarine.com/ara?controller=search&s=whiteshark",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "tini-sisme-kickboard",
+   "paddleboard",
+   "tini-destek-tutamaci",
+   "fast-charge-b"
+  ],
+  "oldTitle": "WhiteShark Tini",
+  "title": "WhiteShark Tini Su Altı Scooter | Sublue Türkiye",
+  "h1": "WhiteShark Tini Su Altı Scooter"
+ },
+ {
+  "slug": "hagul",
+  "cat": "su-alti-scooter",
+  "name": "Hagul EZ",
+  "type": "Su Altı Scooter",
+  "card": "/assets/img/7427bfa3d7a9-960.webp",
+  "featured_bg": "/assets/img/803004d24ca2-960.webp",
+  "hero": "/assets/img/7c938066d8aa-1600.webp",
+  "tagline": "İki elle bas, git. Bırak, dur. Bu kadar kolay.",
+  "intro": "Hagul EZ, su altı scooter'ı ilk kez deneyecekler için ideal başlangıç. İki el tetikli kullanım ile istemeden çalışma riski en aza iner, 50 dakikalık pil uzun bir plaj gününü karşılar. 1,1 ve 1,4 m/s hız kademeleri sayesinde grubunuzdaki herkes kendi temposunu bulur.",
+  "badges": [
+   "50 dk pil",
+   "1,4 m/s",
+   "15 m dalış",
+   "2 hız"
+  ],
+  "specs": [
+   {
+    "k": "Hız",
+    "v": "1,1 m/s / 1,4 m/s"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "50 dakikaya kadar"
+   },
+   {
+    "k": "Dalış derinliği",
+    "v": "15 metre"
+   },
+   {
+    "k": "Su geçirmezlik",
+    "v": "40 metre"
+   },
+   {
+    "k": "Kontrol",
+    "v": "Çift el tetik: bas-git, bırak-dur"
+   },
+   {
+    "k": "Tasarım",
+    "v": "Entegre gövde, çoklu güvenlik önlemi"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Kendinizi suya bırakın",
+    "d": "Uzun ömürlü pil, iki pratik hız ve çoklu güvenlik önlemiyle Hagul EZ, suyla oynamayı zahmetsiz hale getirir. Sezgisel kontrolleri öğrenmek için kılavuza bile pek gerek yok.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/hagul-ez/assets/imgs/xhs-im-photo-b.webp"
+   },
+   {
+    "t": "İki el, tek hareket",
+    "d": "Başlatmak için iki tetiğe birden basın, durmak için bırakın. Bu tasarım, scooter'ın istemeden çalışmasını önleyerek özellikle yeni kullanıcılara güven verir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/hagul-ez/assets/imgs/xhs-im-photo-c.webp"
+   },
+   {
+    "t": "Herkesin temposuna uygun",
+    "d": "1,1 m/s, bir yetişkinin 100 m serbest stil yüzme hızına yakındır; 1,4 m/s ise kadınlar 200 m kurbağalama dünya rekoru temposuna denk gelir. Gerçek hız su koşullarına göre değişebilir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/hagul-ez/assets/imgs/Ekran-Resmi-2023-09-21-11.50.29-1024x517.png"
+   }
+  ],
+  "gallery": [
+   "/assets/img/412bfd1acf4d-960.webp",
+   "/assets/img/2a42311b7b1a-960.webp",
+   "/assets/img/803004d24ca2-960.webp",
+   "/assets/img/c71d25984103-960.webp",
+   "/assets/img/dc0438c35cfa-960.webp",
+   "/assets/img/db9e096b218a-960.webp",
+   "/assets/img/5f883841f03e-960.webp",
+   "/assets/img/a4b6232ea738-960.webp"
+  ],
+  "for": [
+   "İlk kez scooter kullanacaklar",
+   "Arkadaş grupları ve aileler",
+   "Şnorkel turları"
+  ],
+  "faq": [
+   {
+    "q": "Hagul EZ ile ne kadar derine inebilirim?",
+    "a": "Önerilen dalış derinliği 15 metredir; gövde 40 metreye kadar su geçirmezdir."
+   }
+  ],
+  "buy": "https://www.sualtiscooter.com/sublue-hagul-su-alti-deniz-scooter-pmu3",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com/sublue-hagul-su-alti-deniz-scooter-pmu3"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://magaza.atalarmakina.com/sublue-hagul-su-alti-deniz-scooter-pmu623"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://www.batiteknoloji.com/sublue-hagul-su-alti-deniz-scooter-pmu3"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/sublue-hagul-su-alti-deniz-scooter-pmu623"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "Hagul EZ",
+  "title": "Hagul EZ Su Altı Scooter | Sublue Türkiye",
+  "h1": "Hagul EZ Su Altı Scooter"
+ },
+ {
+  "slug": "altivs",
+  "cat": "su-alti-scooter",
+  "name": "ALTIVS APX",
+  "type": "Profesyonel Su Altı Scooter",
+  "card": "/wp-content/uploads/2024/09/config-end.webp",
+  "hero": "/wp-content/uploads/2024/09/index-s3-scaled-1.webp",
+  "tagline": "Derine dal, yüksel, asla taviz verme.",
+  "intro": "ALTIVS APX; güçlü motoru, hidrodinamik gövdesi ve ergonomik tutuşuyla mercan resiflerinden su altı mağaralarına kadar ciddi keşifler için geliştirildi. Benzerlerine göre belirgin biçimde kompakt olan APX, 23 kg ağırlığıyla tek kişi tarafından kaldırılabilir ve 7 metrelik bir teknede bile rahatça taşınır.",
+  "badges": [
+   "23 kg",
+   "Kompakt",
+   "Tetik-bırak dur"
+  ],
+  "specs": [
+   {
+    "k": "Ağırlık",
+    "v": "23 kg"
+   },
+   {
+    "k": "Taşıma",
+    "v": "7 m teknede bile taşınabilir"
+   },
+   {
+    "k": "Güvenlik",
+    "v": "Tetiği bırakınca anında durur"
+   },
+   {
+    "k": "Yüzerlik",
+    "v": "Mikro-pozitif"
+   },
+   {
+    "k": "Ekipman",
+    "v": "Aksiyon kamera, aydınlatma, kamera kovanı, denge ağırlığı uyumlu"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Büyük güç, küçük gövde",
+    "d": "Yüksek enerji yoğunluklu pil hücresi ve motor, çelik yerine yüksek dayanımlı plastikler ve sade bir mimari: ALTIVS'i hem güçlü hem taşınabilir yapan formül bu.",
+    "img": "/wp-content/uploads/2024/09/index-s2-1024x507-1.webp"
+   },
+   {
+    "t": "Kolay kullanım, üst düzey güvenlik",
+    "d": "Bir tehlike sezdiğinizde tek yapmanız gereken tetiği bırakmak; ALTIVS anında durur. Mikro-pozitif yüzerliği sayesinde elinizden kaçsa bile batmaz, kaybolmaz.",
+    "img": "/wp-content/uploads/2024/09/index-s4-scaled-1.webp"
+   },
+   {
+    "t": "Kamera ve ekipmanlarla uyumlu",
+    "d": "Aksiyon kameraları, aydınlatma sistemleri, su altı kamera kovanları ve denge ağırlıklarıyla donatılabilir; çekim ve keşfi tek cihazda birleştirir.",
+    "img": "/wp-content/uploads/2024/09/index-s52-1024x813-1.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/uploads/2024/09/index-s51-768x772-1.webp",
+   "/wp-content/uploads/2024/09/img1.webp"
+  ],
+  "video": "/wp-content/uploads/2024/09/altivs-video.mp4",
+  "for": [
+   "Teknik ve mağara dalgıçları",
+   "Dalış merkezleri",
+   "Tekne ile dalış yapanlar"
+  ],
+  "faq": [
+   {
+    "q": "ALTIVS tek kişiyle taşınabilir mi?",
+    "a": "Evet. 23 kg ağırlığıyla tek kişi tarafından kaldırılabilecek şekilde tasarlanmıştır."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=altivs",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "oldTitle": "Altivs",
+  "title": "Altivs Su Altı Scooter | Sublue Türkiye",
+  "h1": "ALTIVS APX Su Altı Scooter"
+ },
+ {
+  "slug": "swii-kickboard",
+  "cat": "su-alti-scooter",
+  "name": "Swii Elektronik Kickboard",
+  "type": "Elektrikli Yüzme Tahtası",
+  "card": "/assets/img/3c5303681d86-960.webp",
+  "hero": "/assets/img/824fd45999da-1600.webp",
+  "tagline": "Yüzme öğrenmenin en eğlenceli yolu.",
+  "intro": "Swii, klasik yüzme tahtasına motor, akıl ve renk katıyor. Yüksek yüzerliği yeni başlayanlara güven verir, gizli pervaneleri güvenliği artırır, uygulamadaki çocuk kilidi ise ebeveynlerin içini rahatlatır. Yüzme eğitiminde de, ailece havuz eğlencesinde de herkes için uygun.",
+  "badges": [
+   "100 kg kapasite",
+   "45 dk pil",
+   "2 hız",
+   "Çocuk kilidi"
+  ],
+  "specs": [
+   {
+    "k": "Hız",
+    "v": "0,6 m/s / 1 m/s"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "45 dakikaya kadar (çıkarılabilir pil)"
+   },
+   {
+    "k": "Taşıma kapasitesi",
+    "v": "100 kg"
+   },
+   {
+    "k": "Güvenlik",
+    "v": "Gizli çift pervane, 0,2 sn'de otomatik kapanma"
+   },
+   {
+    "k": "Malzeme",
+    "v": "Cilt dostu EVA köpük"
+   },
+   {
+    "k": "Ekran",
+    "v": "4 renk seçenekli LED"
+   },
+   {
+    "k": "Uygulama",
+    "v": "Çocuk kilidi, hız, ışık ve kendi kendini temizleme ayarı"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Yüzmeye yeni başlayanlar için birebir",
+    "d": "Swii, suyla tanışmayı korkutucu olmaktan çıkarır. Ayak hareketlerini kolaylaştırır, dengeyi öğretir; yavaş modda güven, hızlı modda heyecan kazandırır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/swii1.webp"
+   },
+   {
+    "t": "Durmak mı? Sadece bırakın",
+    "d": "İki elinizle tutup tuşlara bastığınızda ilerler, herhangi bir tuşu bıraktığınızda durur. Dönüşler sezgisel, kullanım çocuk oyuncağı.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/swii2.webp"
+   },
+   {
+    "t": "Pervaneler gizli, güvenlik önde",
+    "d": "Çift pervane, tahtanın arka alt kısmında, tuşlardan uzakta konumlanır. Pervaneye yabancı bir cisim dolanırsa sistem 0,2 saniyede kendini kapatır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/swii3.webp"
+   },
+   {
+    "t": "Ergonomik, cilt dostu, rengarenk",
+    "d": "Kavisli ön kısım başınızı doğal olarak yukarıda tutar. Yumuşak EVA köpük gövde cilt dostudur ve aşınmaya dayanıklıdır. Farklı renk seçenekleri ve kişiselleştirilebilir LED ekran ile her yaşa hitap eder.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/swii4.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/e378c9373c47-960.webp",
+   "/assets/img/17dceabb5fdb-960.webp",
+   "/assets/img/670fd59f37ad-960.webp",
+   "/assets/img/cc85d3d7bee6-960.webp",
+   "/assets/img/15cf8942208c-960.webp",
+   "/assets/img/f0b374fbe65f-960.webp",
+   "/assets/img/603721fb9d45-960.webp",
+   "/assets/img/49b83e23c531-960.webp",
+   "/assets/img/3355a4384698-960.webp",
+   "/assets/img/d075f29a3f47-960.webp",
+   "/assets/img/7bebefa04f25-960.webp",
+   "/assets/img/3d2e9239b79f-960.webp",
+   "/assets/img/0f44a9fb6795-960.webp",
+   "/assets/img/bb17bc547e47-960.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/swii5.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/red99-1.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/yellow99.webp",
+   "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/green99.webp"
+  ],
+  "gallery_title": null,
+  "video": "/wp-content/themes/sublue_2024/products-pages/su-alti-scooter/swii-kickboard/assets/imgs/As-the-market-leader-in-underwater-scooters-and-drones-Sublue-dualmoMix-series-are-the-standeard-in-consumer-scooters-technology.mp4",
+  "for": [
+   "Yüzme öğrenen çocuklar ve yetişkinler",
+   "Yüzme eğitmenleri",
+   "Havuzlu evler ve oteller"
+  ],
+  "faq": [
+   {
+    "q": "Swii hangi yaştan itibaren uygundur?",
+    "a": "8 yaş üstü çocuklar veli eşliğinde kullanabilir; daha küçük çocuklar için yetkilendirilmiş bir cankurtaran gözetimi gerekir. Uygulamadaki çocuk kilidi ek kontrol sağlar."
+   },
+   {
+    "q": "Pil değiştirilebilir mi?",
+    "a": "Evet, pil çıkarılabilir. Yedek pil ile kullanım süresini uzatabilirsiniz."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=swii",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "oldTitle": "Swii Elektronik Kickboard",
+  "title": "Swii Elektronik Kickboard Sublue | Sublue Türkiye",
+  "h1": "Swii Elektronik Kickboard"
+ },
+ {
+  "slug": "whiteshark-mini-h",
+  "cat": "arama-kurtarma-dronelari",
+  "name": "WhiteShark Mini H",
+  "type": "Su Altı Drone",
+  "card": "/wp-content/uploads/2024/09/r1.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-1024x521.webp",
+  "tagline": "Avucunuzda bir su altı robotu: 100 metre, HD kamera, 6 pervane.",
+  "intro": "WhiteShark Mini H, tek kişinin taşıyıp suya bırakabileceği kompakt bir su altı drone'u. 100 metreye kadar dalar, ±1 cm hassasiyetle derinlik sabitler ve kablolu bağlantısı sayesinde dalgalı, rüzgarlı ortamda bile akıcı görüntü aktarır. Tekne gövdesi kontrolünden balık çiftliği izlemeye kadar pek çok iş için pratik bir çözüm.",
+  "badges": [
+   "100 m",
+   "6 pervane",
+   "HD kamera",
+   "64 GB"
+  ],
+  "specs": [
+   {
+    "k": "Dalış derinliği",
+    "v": "100 metre"
+   },
+   {
+    "k": "İtki",
+    "v": "Patentli 3+2+1 düzenli 6 pervane"
+   },
+   {
+    "k": "Derinlik sabitleme",
+    "v": "Tek tuşla, ±1 cm hassasiyet"
+   },
+   {
+    "k": "Kamera",
+    "v": "HD, dikey ±50° tek eksenli pan-tilt"
+   },
+   {
+    "k": "Depolama",
+    "v": "64 GB dahili (genişletilebilir)"
+   },
+   {
+    "k": "Kontrol",
+    "v": "Konsol tipi kumanda, kablolu bağlantı"
+   }
+  ],
+  "sections": [
+   {
+    "t": "6 pervane, tam hareket özgürlüğü",
+    "d": "Patentli 3+2+1 pervane düzeni güçlü ve kararlı itki sağlar. Yana kayma, alçalma, ileri-geri ve yatma hareketleri sayesinde istediğiniz açıyı yakalarsınız.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/six.gif"
+   },
+   {
+    "t": "Hedefe kilitlenin",
+    "d": "Tek tuşla derinlik sabitleme ±1 cm hassasiyetle çalışır; drone yerinde durur, siz çekime odaklanırsınız. ±50° eğilebilen kamera geniş bir görüş sunar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/white.gif"
+   },
+   {
+    "t": "Daha derin, daha kararlı",
+    "d": "Endüstriyel sızdırmazlık teknolojisi 100 metreye kadar çalışmayı garanti eder. Kablolu kontrol kutusu stabil sinyal ve akıcı görüntü sağlar; harici güç kaynağı kesintisiz çalışma imkânı verir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/img_new.webp"
+   }
+  ],
+  "uses": [
+   "Yat ve balıkçılık",
+   "Su ürünleri yetiştiriciliği izleme",
+   "Dalış arkadaşı",
+   "Seyahat ve arkeolojik keşif",
+   "Yüzme havuzu bakımı",
+   "Gemi gövdesi ve ekipman kontrolü"
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-pb-im-photo-two.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/img_new2.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-one-1024x600.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-two-1024x600.webp"
+  ],
+  "for": [
+   "Tekne ve yat sahipleri",
+   "Balık çiftlikleri",
+   "Araştırma ve eğitim kurumları"
+  ],
+  "faq": [
+   {
+    "q": "Kablosuz mu çalışır?",
+    "a": "Hayır; su altında kablosuz sinyal zayıf olduğundan Mini H kontrol kutusuna kablo ile bağlanır. Bu sayede görüntü stabil ve gecikmesizdir."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=whiteshark",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "oldTitle": "WhiteShark Mini H",
+  "title": "WhiteShark Mini H Su Altı Drone | Sublue Türkiye",
+  "h1": "WhiteShark Mini H Su Altı Drone"
+ },
+ {
+  "slug": "hetun-v-c",
+  "cat": "arama-kurtarma-dronelari",
+  "name": "HeTun V-C",
+  "type": "Ticari Su Altı ROV",
+  "card": "/wp-content/uploads/2024/09/r2.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-a.webp",
+  "tagline": "Ticari su altı operasyonları için: 150 metre, 6400 lümen, 4×7 kg itki.",
+  "intro": "HeTun V-C, ticari sınıf performansı ulaşılabilir bir pakette sunan kontrol sınıfı bir ROV. 3 knot hıza ve 150 metre çalışma derinliğine sahip; denizcilik, su ürünleri, baraj ve hidro yapılar, güvenlik ve turizm gibi alanlarda dalgıç riskini azaltırken işi hızlandırır. Yarım metreyi biraz aşan boyutuyla küçük ekiplerce, neredeyse her platformdan suya indirilebilir.",
+  "badges": [
+   "150 m",
+   "3 knot",
+   "6400 lm",
+   "Modüler"
+  ],
+  "specs": [
+   {
+    "k": "Çalışma derinliği",
+    "v": "150 metre"
+   },
+   {
+    "k": "Hız",
+    "v": "3 knot"
+   },
+   {
+    "k": "İtki",
+    "v": "4 × 7 kg Sublue TD itici"
+   },
+   {
+    "k": "Kamera",
+    "v": "0,001 lux düşük ışık performanslı yıldız sınıfı kamera"
+   },
+   {
+    "k": "Aydınlatma",
+    "v": "4 bağımsız LED dizisi, toplam 6400 lümen"
+   },
+   {
+    "k": "Kontrol",
+    "v": "PCU konsol + ROP yazılımı"
+   },
+   {
+    "k": "Kablo",
+    "v": "150 m umbilikal kablo"
+   },
+   {
+    "k": "Kutu içeriği",
+    "v": "HeTun V-C, 150 m kablo, uçuş kasası, PCU konsol"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Küçük ekip, büyük iş",
+    "d": "Hafif malzemeler ve kompakt boyut sayesinde HeTun V-C'yi birkaç kişi kurup çalıştırabilir. Ek vinç veya özel ekipman gerekmeden küçük teknelerden bile operasyon yapılır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-b.webp"
+   },
+   {
+    "t": "ROP akıllı kontrol sistemi",
+    "d": "Pilot, entegre konsol ve kontrol kolu ile ROV'u yönetir. ROP yazılımı canlı videoyu, sensör verilerini ve tüm ayarları tek ekranda sunar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-c.webp"
+   },
+   {
+    "t": "Akıntıda bile sabit",
+    "d": "Dört adet 7 kg'lık Sublue TD itici, güçlü akıntı ve dalgada hassas kontrol ve stabil bir platform sağlar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-d.webp"
+   },
+   {
+    "t": "Karanlıkta da net görüntü",
+    "d": "0,001 lux düşük ışık seviyesinde çalışan ana kamera ve toplam 6400 lümenlik dört LED dizisi, derin ve bulanık sularda bile kullanılabilir görüntü sağlar.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-e.webp"
+   },
+   {
+    "t": "Modüler yapı, düşük bakım maliyeti",
+    "d": "Farklı görevler için sonar, manipülatör, USBL gibi araçlar entegre edilebilir. Modüler tasarım bakım ve onarımı hızlı ve ekonomik kılar. Hafif ve korozyona dayanıklı umbilikal kablo, gecikmesiz canlı yayın ve güç taşır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/ht-pb-im-photo-six.webp"
+   }
+  ],
+  "uses": [
+   "Denizcilik: gemi ve tekne muayenesi",
+   "Su ürünleri: ağ, demirleme ve stok kontrolü",
+   "Hidro: baraj, rezervuar, türbin muayenesi",
+   "Güvenlik ve acil durum: arama kurtarma, liman güvenliği",
+   "Eğlence ve turizm: yat ve tur operatörleri"
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/150m-Umbilical-cable.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/Flightcase.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/PCU-Console.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/SDOF-Manipulator.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/Gamepad-controller.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/Sonar-M750D.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/USBL.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/hetun-v-c/assets/imgs/200m-Cable-Axis.webp"
+  ],
+  "gallery_title": "Kutu içeriği ve opsiyonel aksesuarlar: 150 m kablo, uçuş kasası, PCU konsol, manipülatör, kontrol kolu, Sonar M750D, USBL, 200 m kablo makarası",
+  "for": [
+   "Liman ve denizcilik işletmeleri",
+   "Su ürünleri tesisleri",
+   "Arama kurtarma ekipleri",
+   "Baraj ve enerji tesisleri"
+  ],
+  "faq": [
+   {
+    "q": "Kurumsal teklif alabilir miyim?",
+    "a": "Evet. Konfigürasyon ve aksesuar ihtiyacınızı WhatsApp veya telefonla iletin; size özel teklif hazırlayalım."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=su+altı",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "quote": true,
+  "oldTitle": "HeTun V-C",
+  "title": "HeTun V-C Su Altı Drone | Sublue Türkiye",
+  "h1": "HeTun V-C Su Altı Drone"
+ },
+ {
+  "slug": "h1-waterproof",
+  "cat": "goruntuleme",
+  "name": "H1 Akıllı Su Geçirmez Telefon Kılıfı",
+  "type": "Su Altı Görüntüleme",
+  "card": "/assets/img/51e19da6fc76-960.webp",
+  "hero": "/assets/img/96cccee5d7bf-1600.webp",
+  "tagline": "Telefonunuzu 10 metreye dayanıklı bir su altı kamerasına dönüştürün.",
+  "intro": "H1, telefonunuzu Bluetooth ile kontrol edilen bir su altı kamerasına çevirir. Fiziksel tuşlarla 10 metreye kadar fotoğraf ve 4K video çekebilir, tek dokunuşla AI renk düzeltmesi yaparak su altının soluklaşan renklerini geri getirebilirsiniz. Piyasadaki akıllı telefonların %99'u ile uyumludur.",
+  "badges": [
+   "10 m",
+   "4K",
+   "8 saat pil",
+   "AI renk"
+  ],
+  "specs": [
+   {
+    "k": "Su geçirmezlik",
+    "v": "10 metre"
+   },
+   {
+    "k": "Video",
+    "v": "4K / 1080p, 30 fps"
+   },
+   {
+    "k": "Pil",
+    "v": "8 saate kadar, manyetik şarj"
+   },
+   {
+    "k": "Bağlantı",
+    "v": "Bluetooth 5.0"
+   },
+   {
+    "k": "Uyumluluk",
+    "v": "Android ve iOS, telefonların %99'u"
+   },
+   {
+    "k": "Malzeme",
+    "v": "DURABIO™ biyo-kökenli polikarbonat, antibakteriyel, BPA içermez"
+   },
+   {
+    "k": "Uygulama",
+    "v": "SublueGo: profesyonel mod, önizleme, dijital pusula"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Telefonunuz, su altı kameranız",
+    "d": "Bluetooth bağlantısı ve fiziksel tuşlar sayesinde dokunmatik ekran çalışmayan su altında bile tüm çekim fonksiyonlarına erişirsiniz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-4k-im-bg-en-e1691973582970.webp"
+   },
+   {
+    "t": "Tek dokunuşla AI renk düzeltme",
+    "d": "Su altında kırmızılar kaybolur, kontrast düşer. H1'in algoritması insan görüşünü taklit ederek renkleri gerçek zamanlı geri getirir; sonradan uğraşmanıza gerek kalmaz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-pattern-im-photo.webp"
+   },
+   {
+    "t": "Profesyonel çekim modları",
+    "d": "Manuel odak, enstantane, ISO, pozlama telafisi ve beyaz dengesi. Ön kamerayla su altı selfie'si, geniş açı ve yakınlaştırma seçenekleri.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-zoom-im-photo-out.webp"
+   },
+   {
+    "t": "Sağlam, şeffaf, çevre dostu",
+    "d": "Mitsubishi Chemical'ın %92'ye varan ışık geçirgenliğine sahip DURABIO™ malzemesi darbeye ve çizilmeye dayanıklıdır. Antibakteriyel ve BPA içermez. Ayrık hücre tasarımı ve küçük açıklık, kum ve saç gibi sızdırmazlık risklerini azaltır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/eco.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/9add6bad5ddc-960.webp",
+   "/assets/img/812525cf396f-960.webp",
+   "/assets/img/3d81f7b11a2b-960.webp",
+   "/assets/img/d97392a82045-960.webp",
+   "/assets/img/0c2373847d11-960.webp",
+   "/assets/img/396a2e4a25ce-960.webp",
+   "/assets/img/e44e2f9cbdda-960.webp",
+   "/assets/img/acf5c576c4e0-960.webp",
+   "/assets/img/1f83b7930ed5-960.webp",
+   "/assets/img/f527b606f231-960.webp",
+   "/assets/img/ddf8b1cc8b77-960.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-turn-im-photo4.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-turn-im-photo2-1.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-turn-im-photo6.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-turn-im-photo7.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-open-im-tray-new.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-part-im-shell.webp"
+  ],
+  "videos": [
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/3454343543.mp4",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-pages-turn-im-photo2.mp4",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/3244324.mp4",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/432234.mp4"
+  ],
+  "for": [
+   "Şnorkel ve plaj tatilcileri",
+   "Scooter kullanıcıları (MixPro, Navbow⁺ ile uyumlu)",
+   "Sosyal medya içerik üreticileri"
+  ],
+  "faq": [
+   {
+    "q": "Telefonum sığar mı?",
+    "a": "Büyük ekran tasarımı sayesinde piyasadaki akıllı telefonların %99'u ile uyumludur. Emin olmak için telefon modelinizi WhatsApp'tan bize yazabilirsiniz."
+   },
+   {
+    "q": "Scooter'a takılabilir mi?",
+    "a": "Evet; Sublue scooterlarla birlikte kullanılabilir."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=su+altı",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "H1 Akıllı Su Geçirmez Telefon Kılıfı",
+  "title": "H1 Akıllı Su Geçirmez Telefon Kılıfı Sublue | Sublue Türkiye",
+  "h1": "H1 Akıllı Su Geçirmez Telefon Kılıfı"
+ },
+ {
+  "slug": "h1-plus-waterproof",
+  "cat": "goruntuleme",
+  "name": "H1+ Akıllı Su Geçirmez Telefon Kılıfı",
+  "type": "Su Altı Görüntüleme",
+  "card": "/assets/img/4dfc217151bf-960.webp",
+  "hero": "/assets/img/978cc465034d-1600.webp",
+  "tagline": "Sadece kılıf değil: derinlik, sıcaklık ve süreyi görüntünüze işleyen akıllı kamera.",
+  "intro": "H1+, H1'in tüm özelliklerine dahili derinlik ve sıcaklık sensörü ekler. Derinlik, sıcaklık ve aktivite süresi ekranda canlı görünür, istersen fotoğraf ve videoların üzerine işlenir. 10 metreyi aştığınızda güçlü titreşimle uyarır; SublueGo uygulaması ise dalışlarınızı aktivite günlüğüne dönüştürüp sosyal medyada paylaşmanızı sağlar.",
+  "badges": [
+   "Derinlik + sıcaklık",
+   "10 m",
+   "4K",
+   "8 saat"
+  ],
+  "specs": [
+   {
+    "k": "Su geçirmezlik",
+    "v": "10 metre (aşıldığında titreşimli uyarı)"
+   },
+   {
+    "k": "Sensörler",
+    "v": "Derinlik, sıcaklık, aktivite süresi"
+   },
+   {
+    "k": "Video",
+    "v": "4K / 1080p, 30 fps"
+   },
+   {
+    "k": "Pil",
+    "v": "8 saate kadar, manyetik şarj"
+   },
+   {
+    "k": "Bağlantı",
+    "v": "Bluetooth 5.0"
+   },
+   {
+    "k": "Uyumluluk",
+    "v": "Android ve iOS, telefonların %99'u"
+   },
+   {
+    "k": "Malzeme",
+    "v": "DURABIO™, antibakteriyel"
+   },
+   {
+    "k": "Uygulama",
+    "v": "SublueGo: aktivite günlüğü ve sosyal paylaşım"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Saniyeler içinde su altı kamerası",
+    "d": "Telefonu yerleştirin, Bluetooth ile eşleyin, çekmeye başlayın. Manyetik şarj ve 8 saatlik pil sayesinde gün boyu hazır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-camera-im-4k.webp"
+   },
+   {
+    "t": "Her karenin derinliği ve sıcaklığı",
+    "d": "Dahili sensörler derinliği, su sıcaklığını ve aktivite süresini canlı gösterir; bu veriler fotoğraf ve videolara işlenerek her anın izini taşır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-camera-im-10m.webp"
+   },
+   {
+    "t": "AI renk restorasyonu",
+    "d": "Gerçek zamanlı algoritma, su altındaki renk kaybını, detay eksikliğini ve düşük kontrastı dengeler. Montaja gerek kalmadan paylaşılmaya hazır görüntüler.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-film-im-wide.webp"
+   },
+   {
+    "t": "Güçlü çekim teknikleri",
+    "d": "Fiziksel tuşlar, geniş açı, zamanlayıcı modları ve video çekerken fotoğraf alma. Profesyonel modda manuel ayarlarla yaratıcılığınızı konuşturun.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-film-im-photo1.webp"
+   }
+  ],
+  "gallery": [
+   "/assets/img/b31fa15e36bb-960.webp",
+   "/assets/img/40ee75160ce3-960.webp",
+   "/assets/img/c44469ba3040-960.webp",
+   "/assets/img/a23f2ba8b3be-960.webp",
+   "/assets/img/ef7fcb008487-960.webp",
+   "/assets/img/5ec970a58c4e-960.webp",
+   "/assets/img/cb8a382e8a0a-960.webp",
+   "/assets/img/d4cb61f08f46-960.webp",
+   "/assets/img/183026efaca9-960.webp",
+   "/assets/img/6ae347e24926-960.webp",
+   "/assets/img/7be2df7e61c4-960.webp",
+   "/assets/img/0dfc65bb885f-960.webp",
+   "/assets/img/1dd6dcc4b274-960.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-film-im-photo2.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-plus-waterproof/assets/imgs/h-plus-camera-im-8h.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-open-im-shell-b-new.webp",
+   "/wp-content/themes/sublue_2024/products-pages/goruntuleme/h1-waterproof/assets/imgs/h-one-part-im-pedestal-b.webp"
+  ],
+  "for": [
+   "Dalış verilerini kaydetmek isteyenler",
+   "Serbest dalış ve şnorkel yapanlar",
+   "İçerik üreticileri"
+  ],
+  "faq": [
+   {
+    "q": "H1 ile H1+ farkı nedir?",
+    "a": "H1+ dahili derinlik ve sıcaklık sensörüne, veri bindirme ve aktivite günlüğü özelliklerine ve 10 m uyarı titreşimine sahiptir. Çekim kalitesi ve su geçirmezlik iki modelde aynıdır."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=su+altı",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "H1+ Akıllı Su Geçirmez Telefon Kılıfı",
+  "title": "H1+ Akıllı Su Geçirmez Telefon Kılıfı Sublue | Sublue Türkiye",
+  "h1": "H1+ Akıllı Su Geçirmez Telefon Kılıfı"
+ },
+ {
+  "slug": "bluenexus",
+  "cat": "havuz-temizleme",
+  "name": "BlueNexus",
+  "type": "Kablosuz Akıllı Havuz Robotu",
+  "card": "/assets/img/9558f9224c35-960.webp",
+  "hero": "/assets/img/07fcbce4720f-1600.webp",
+  "tagline": "Havuzunuzu haritalar, planlar, temizler. Kablosuz.",
+  "intro": "BlueNexus; zemini, duvarları ve su hattını uçtan uca temizleyen, duvara tırmanabilen kablosuz bir havuz robotu. GEOGURU 3D haritalama sistemiyle havuzunuzu tarar, rotasını kendisi planlar ve bir milimetre bile atlamadan çalışır. Kordon olmadığı için dolanma, kablo hasarı ve çocuklu evlerde güvenlik endişesi de yok.",
+  "badges": [
+   "Kablosuz",
+   "17 m³/sa",
+   "5 mod",
+   "OTA"
+  ],
+  "specs": [
+   {
+    "k": "Bağlantı",
+    "v": "Kablosuz, lityum pil"
+   },
+   {
+    "k": "Navigasyon",
+    "v": "GEOGURU 3D havuz haritalama"
+   },
+   {
+    "k": "Sensör",
+    "v": "7 tipte 12'den fazla sensör"
+   },
+   {
+    "k": "Emiş",
+    "v": "100 W motor, 17 m³/saat'e kadar"
+   },
+   {
+    "k": "Temizlik modları",
+    "v": "5"
+   },
+   {
+    "k": "Filtre",
+    "v": "Büyük kapasiteli, granül filtreleme, döner fırça"
+   },
+   {
+    "k": "Uygulama",
+    "v": "Akıllı uygulama ve OTA yazılım güncellemesi"
+   },
+   {
+    "k": "Uyumluluk",
+    "v": "Tüm havuz tiplerine uygun"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Kordon yok, kısıtlama yok",
+    "d": "Kablosuz tasarım, hareket özgürlüğü sağlarken kablo dolanması ve hasarı riskini ortadan kaldırır. Özellikle çocuklu ve yaşlı bireylerin olduğu evlerde havuz bakımı daha güvenli hale gelir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/havuz-temizleme/bluenexus/assets/imgs/sublue-cordless.gif"
+   },
+   {
+    "t": "GEOGURU: havuzunuzu tanır",
+    "d": "Tescilli 3D haritalama ve su altı navigasyon sistemi havuzu tarar, en verimli rotayı çizer. 12'den fazla sensör engellerden kaçar, havuz yüzeyini çizmez.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/havuz-temizleme/bluenexus/assets/imgs/sublue-geoguru-kivnf6.gif"
+   },
+   {
+    "t": "Güçlü emiş, ince filtreleme",
+    "d": "100 W emiş motoru saatte 17 m³'e kadar su işler. Döner fırça ve granül filtre sistemi; yaprak, kum ve ince partikülleri yakalar, havuza geri dönmesini engeller.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/havuz-temizleme/bluenexus/assets/imgs/sublue-suction.gif"
+   }
+  ],
+  "gallery": [
+   "/assets/img/f80179faa7b6-960.webp",
+   "/assets/img/81b69a610e19-960.webp",
+   "/assets/img/cc6a4ca285b7-960.webp"
+  ],
+  "video_embed": "https://www.youtube.com/embed/wcWjhcximU4",
+  "for": [
+   "Havuzlu villa ve evler",
+   "Oteller ve siteler",
+   "Bakıma zaman ayırmak istemeyenler"
+  ],
+  "faq": [
+   {
+    "q": "Hangi havuzlarda çalışır?",
+    "a": "Zemin, duvar ve su hattı dahil tüm havuz tiplerinde çalışacak şekilde tasarlanmıştır. Havuz boyutunuzu bize iletirseniz uygunluğunu teyit ederiz."
+   },
+   {
+    "q": "Yazılımı güncellenir mi?",
+    "a": "Evet, OTA ile uzaktan güncellenir; yeni özellikler uygulama üzerinden gelir."
+   }
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=blue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "gallery_title": null,
+  "oldTitle": "BlueNexus",
+  "title": "BlueNexus Akıllı Havuz Robotu | Sublue Türkiye",
+  "h1": "BlueNexus"
+ },
+ {
+  "slug": "fotografik-temel-aparati",
+  "cat": "aksesuarlar",
+  "name": "Fotoğraf Makinesi Platformu",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/a1.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fotografik-temel-aparati/assets/imgs/photo1.webp",
+  "tagline": "Scooter'ınızı bir su altı çekim setine dönüştürün.",
+  "intro": "Sublue fotoğraf platformu, scooter'ınıza standart bir ekipman arayüzü kazandırır. Kamera, ışık grupları ve yüzer kolları üzerine monte ederek elleriniz serbest, görüntüleriniz stabil şekilde çekim yaparsınız.",
+  "badges": [
+   "250 g",
+   "Hızlı montaj",
+   "Geniş uyumluluk"
+  ],
+  "specs": [
+   {
+    "k": "Ölçüler",
+    "v": "410 × 165 × 15–20 mm"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "250 g"
+   },
+   {
+    "k": "Renk",
+    "v": "Siyah"
+   },
+   {
+    "k": "Standart set",
+    "v": "Hızlı montaj plakası, 1/4\" vidalar, naylon contalar, alyan vida ve anahtar, adaptör, destek sütunu, açık ağız anahtar, 1/4\" kamera vidası"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Su altı mobil fotoğrafçılığında yeni deneyim",
+    "d": "Platform, fotoğraf ışığı, kamera ışığı ve yüzer kol gibi ekipmanları taşıyabilir. Sahneye göre istediğiniz kombinasyonu kurun.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fotografik-temel-aparati/assets/imgs/photo2.webp"
+   },
+   {
+    "t": "Anı kaçırmayın",
+    "d": "Kamera platforma sabitlendiğinde ekipmanı taşımak için efor harcamazsınız; daha hızlı hareket eder, daha net kareler yakalarsınız.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fotografik-temel-aparati/assets/imgs/photo1.webp"
+   }
+  ],
+  "note": "Opsiyonel parçalar: aksiyon kamera zamanlayıcı aparatı, hızlı tak-çıkar taban, uzun çubuk vidalar, 360° döner taban, top kafa, dalış doldurma ışığı, vurgu ışığı, çift top kelebek klips, alt destek tabanı, yüzer kol, saklama çantası.",
+  "gallery": [],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "navbow",
+   "navbow-plus",
+   "altivs"
+  ],
+  "faq": [],
+  "oldTitle": "Fotoğraf Makinesi Platformu",
+  "title": "Fotoğraf Makinesi Platformu Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Fotoğraf Makinesi Platformu"
+ },
+ {
+  "slug": "dalis-kayisi",
+  "cat": "aksesuarlar",
+  "name": "Çapraz Dalış Askısı",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/a2.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/dalis-kayisi/assets/imgs/photo1-1.webp",
+  "tagline": "Tek elle sürüşte dengeyi bedeninize aktarın.",
+  "intro": "Çapraz dalış askısı, scooter'ın D-halkasındaki çekme ipini belinize bağlayarak stabil bir üçgen oluşturur. Böylece çekiş kuvveti kolunuza değil gövdenize biner; tek elle kullanım hem daha az yorucu hem daha dengeli olur.",
+  "badges": [
+   "350 g",
+   "Ayarlanabilir",
+   "Nefes alan ped"
+  ],
+  "specs": [
+   {
+    "k": "Ölçüler",
+    "v": "110 × 80 × 350 mm"
+   },
+   {
+    "k": "Bel halkası",
+    "v": "75–130 cm"
+   },
+   {
+    "k": "Bacak halkası",
+    "v": "50–70 cm"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "350 g"
+   },
+   {
+    "k": "Renk",
+    "v": "Siyah"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Üçgeni sabitle, gücü dengele",
+    "d": "Çekme ipi, scooter'ın D-halkası üzerinden bele takılan askıya bağlanır. Oluşan üçgen, tek elle sürüşte gücü dengeli dağıtır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/dalis-kayisi/assets/imgs/photo2-1.webp"
+   },
+   {
+    "t": "Rahat malzeme, doğru sıkılık",
+    "d": "Özel dokuma naylon, kalın astar ve nefes alan pedler vücuda uyum sağlar. Askı, sıkmadan ayarlanır ve yerinde kalır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/dalis-kayisi/assets/imgs/photo3.webp"
+   }
+  ],
+  "gallery": [],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "navbow",
+   "navbow-plus"
+  ],
+  "faq": [],
+  "oldTitle": "Çapraz Dalış Askısı",
+  "title": "Çapraz Dalış Askısı Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Çapraz Dalış Askısı"
+ },
+ {
+  "slug": "su-gecirmez-canta",
+  "cat": "aksesuarlar",
+  "name": "Su Geçirmez Çanta",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/a3.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo1-1-1.webp",
+  "tagline": "30 litre, IPX6, suda yüzen sırt çantası.",
+  "intro": "Scooter'ınızı, pillerinizi, kameranızı ve dalış kıyafetinizi tek çantada taşıyın. Yüksek yoğunluklu naylon-TPU kumaşı aşınmaya dayanıklı, IPX6 koruması yağmur, dalga, kum ve toza karşı güvence verir. Suya düşse bile yüzer.",
+  "badges": [
+   "30 L",
+   "IPX6",
+   "Yüzer",
+   "1 kg"
+  ],
+  "specs": [
+   {
+    "k": "Hacim",
+    "v": "30 litre"
+   },
+   {
+    "k": "Koruma",
+    "v": "IPX6"
+   },
+   {
+    "k": "Ölçüler",
+    "v": "300 × 180 × 600 mm"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "1 kg"
+   },
+   {
+    "k": "Renk",
+    "v": "Gri"
+   },
+   {
+    "k": "Malzeme",
+    "v": "Yüksek yoğunluklu naylon kompozit TPU"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Dayanıklı yüksek teknoloji kumaş",
+    "d": "Naylon kompozit TPU malzeme hafif, basınca ve aşınmaya dirençlidir; farklı ortamlarda şeklini korur.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo2-1-1.webp"
+   },
+   {
+    "t": "Islak-kuru ayrımı",
+    "d": "Yan ve dış cepler sık kullanılan küçük eşyalar için; fermuarlı cep anahtar, bozuk para ve gözlüğü çizilmekten korur.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo4.webp"
+   },
+   {
+    "t": "Rahat taşıma",
+    "d": "Kalın omuz pedleri ve nefes alan sırt yüzeyi yükü ve sürtünmeyi azaltır; plaja yürüyüş zahmetsizleşir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo5.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo3-1.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/su-gecirmez-canta/assets/imgs/photo6.webp"
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "faq": [],
+  "oldTitle": "Su Geçirmez Çanta",
+  "title": "Su Geçirmez Çanta Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Su Geçirmez Çanta"
+ },
+ {
+  "slug": "fast-charge-a",
+  "cat": "aksesuarlar",
+  "name": "Hızlı Şarj Cihazı A (Mix / MixPro)",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/a4.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-a/assets/imgs/fastb-pb-im-photo1.webp",
+  "tagline": "Mix ve MixPro için 117 W, yaklaşık 2 saatte tam şarj.",
+  "intro": "Gün içinde ikinci tura çıkmak isteyenler için: 117 W gücündeki Hızlı Şarj A, şarj hızını ikiye katlar. ABS+PC gövde darbeye ve sıcaklığa dayanıklıdır, 6 aşamalı koruma sistemi güvenli şarj sağlar.",
+  "badges": [
+   "117 W",
+   "~2 saat",
+   "6 kat koruma"
+  ],
+  "specs": [
+   {
+    "k": "Uyumluluk",
+    "v": "WhiteShark Mix / MixPro"
+   },
+   {
+    "k": "Giriş",
+    "v": "AC 100–240 V, 50/60 Hz, 2,5 A maks."
+   },
+   {
+    "k": "Çıkış",
+    "v": "DC 12,6 V, 7,0 A"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "766 g"
+   },
+   {
+    "k": "Gövde",
+    "v": "ABS+PC"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Daha az bekleme, daha çok su",
+    "d": "117 W yüksek güç ile şarj süresi kısalır; öğleden sonra seansına yetişirsiniz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-a/assets/imgs/fastb-pb-im-photo2.webp"
+   },
+   {
+    "t": "Sağlam ve güvenli",
+    "d": "Yüksek/düşük sıcaklık ve düşme testlerinden geçmiş ABS+PC gövde. Altı güvenlik sertifikası ve akıllı koruma sistemi.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-a/assets/imgs/en-fastb-pb-im-phtoto4-e1691988026117.webp"
+   }
+  ],
+  "gallery": [],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "whiteshark-mixpro",
+   "sublue-mix"
+  ],
+  "faq": [],
+  "oldTitle": "Hızlı Şarj A (MixPro için)",
+  "title": "Hızlı Şarj A (MixPro için) Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Hızlı Şarj Cihazı A (Mix / MixPro)"
+ },
+ {
+  "slug": "fast-charge-b",
+  "cat": "aksesuarlar",
+  "name": "Hızlı Şarj Cihazı B (Navbow / Tini / Swii)",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/a5.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-b/assets/imgs/en-fastb-pb-im-photo1.webp",
+  "tagline": "Navbow, Navbow⁺, Tini ve Swii için 117 W hızlı şarj.",
+  "intro": "Hızlı Şarj B, Navbow ailesi, Tini ve Swii için geliştirildi. 117 W güçle şarj hızını ikiye katlar; 100–240 V geniş giriş aralığı sayesinde yurt içinde ve yurt dışında aynı cihazla şarj edersiniz.",
+  "badges": [
+   "117 W",
+   "100–240 V",
+   "6 kat koruma"
+  ],
+  "specs": [
+   {
+    "k": "Uyumluluk",
+    "v": "Navbow / Navbow⁺ / Tini / Swii"
+   },
+   {
+    "k": "Giriş",
+    "v": "AC 100–240 V, 50/60 Hz, 2,5 A maks."
+   },
+   {
+    "k": "Çıkış",
+    "v": "DC 12,6 V, 7,0 A"
+   },
+   {
+    "k": "Ağırlık",
+    "v": "766 g"
+   },
+   {
+    "k": "Gövde",
+    "v": "ABS+PC"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Seyahat dostu",
+    "d": "Geniş voltaj aralığı ile dünyanın her yerinde kullanılabilir; hafif tasarımı çantada yer kaplamaz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-b/assets/imgs/fastb-pb-im-photo2-2.webp"
+   },
+   {
+    "t": "Kalite ve dayanıklılık",
+    "d": "Düşmeye ve sıcaklık değişimine dayanıklı ABS+PC gövde; altı aşamalı güvenlik ile hızlı ve güvenli şarj.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-b/assets/imgs/fastb-pb-im-photo3.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/fast-charge-b/assets/imgs/en-fastb-pb-im-photo4-1-e1691988432475.webp"
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "navbow",
+   "tini",
+   "swii-kickboard"
+  ],
+  "faq": [],
+  "oldTitle": "Hızlı Şarj B (Navbow, Tini, Swii Cihazları için)",
+  "title": "Hızlı Şarj B (Navbow, Tini, Swii Cihazları için) Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Hızlı Şarj Cihazı B (Navbow / Tini / Swii)"
+ },
+ {
+  "slug": "kaydirmaz-etiket",
+  "cat": "aksesuarlar",
+  "name": "Kaydırmaz Etiket (Mix / MixPro)",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/Mix-MixPro-Grip.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/kaydirmaz-etiket/assets/imgs/photo1.webp",
+  "tagline": "Daha sıkı kavrayış, daha rahat avuç içi.",
+  "intro": "Mix ve MixPro tutamaklarına özel silikon kaydırmaz etiket, dokulu yüzeyiyle kavrayışı güçlendirir ve uzun şnorkel turlarında ellerinizi korur. 3M yapışkanı sağlam tutar, değiştirirken iz bırakmaz.",
+  "badges": [
+   "3M yapışkan",
+   "Silikon",
+   "2 renk"
+  ],
+  "specs": [
+   {
+    "k": "Uyumluluk",
+    "v": "WhiteShark Mix / MixPro"
+   },
+   {
+    "k": "Ölçüler",
+    "v": "95 × 70 × 1,3 mm"
+   },
+   {
+    "k": "Renk",
+    "v": "Gri, Kırmızı"
+   },
+   {
+    "k": "Malzeme",
+    "v": "Yüksek sıcaklıkta vulkanize silikon (HTV)"
+   },
+   {
+    "k": "Yapışkan",
+    "v": "3M"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Daha kolay kavrayın",
+    "d": "Girintili-çıkıntılı doku sürtünmeyi artırır; ıslak elle bile tutamak avucunuzdan kaymaz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/kaydirmaz-etiket/assets/imgs/photo2.webp"
+   },
+   {
+    "t": "Kaliteli, dayanıklı malzeme",
+    "d": "Toksik olmayan, sıcaklığa ve yaşlanmaya dayanıklı silikon jel; nem ve tozdan etkilenmez.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/kaydirmaz-etiket/assets/imgs/photo3.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/kaydirmaz-etiket/assets/imgs/en-photo4.webp"
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "whiteshark-mixpro",
+   "sublue-mix"
+  ],
+  "faq": [],
+  "oldTitle": "Kaydırmaz Etiket",
+  "title": "Kaydırmaz Etiket Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Kaydırmaz Etiket (Mix / MixPro)"
+ },
+ {
+  "slug": "tini-sisme-kickboard",
+  "cat": "aksesuarlar",
+  "name": "Tini Şişme Kickboard",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/Tini-Inflatable.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-a.webp",
+  "tagline": "Havuzun en tatlı köşesi: Tini ile güçlenen şişme yüzme tahtası.",
+  "intro": "Denizanası formundaki bu şişme tahta, Tini motoruyla birleşince su yüzeyinde zahmetsizce süzülen bir aile oyuncağına dönüşür. İki bağımsız hava odası ve geniş destek alanı 120 kg'a kadar taşır; çocuklar tek tuşla rahatça kullanır.",
+  "badges": [
+   "120 kg",
+   "1,4 m/s",
+   "2 bağımsız oda",
+   "2 başlatma modu"
+  ],
+  "specs": [
+   {
+    "k": "Ölçüler",
+    "v": "1050 × 800 × 220 mm"
+   },
+   {
+    "k": "Kapasite",
+    "v": "≤ 120 kg"
+   },
+   {
+    "k": "Hız",
+    "v": "1,1 / 1,4 m/s (Tini ile)"
+   },
+   {
+    "k": "Motor ağırlığı",
+    "v": "1,29 kg"
+   },
+   {
+    "k": "Kumanda ölçüsü",
+    "v": "Ø80 × 140 mm"
+   },
+   {
+    "k": "Kutu içeriği",
+    "v": "Kumanda, manyetik emniyet ipi, hava pompası, kullanım kılavuzu"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Konfor ile denge bir arada",
+    "d": "Geniş destek yüzeyi rahatça uzanmanızı sağlar; bağımsız iki hava odası ekstra güven verir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-b.webp"
+   },
+   {
+    "t": "Çocuklar için kolay, ebeveynler için güvenli",
+    "d": "Mod 1: başlatma tuşuna basılı tutarak gidin, elinizi çekince durun. Mod 2: manyetik emniyet ipiyle bir tıkla başlatın; ip koparsa cihaz durur.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-c.webp"
+   },
+   {
+    "t": "Hızlı kurulum, kolay saklama",
+    "d": "Kızaklı montaj sayesinde Tini saniyeler içinde takılıp çıkarılır. Küçük ve hafif olduğu için sırt çantasında, hatta uçakta taşınır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-d.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-e.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-im-photo-f.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-im-photo-g.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-sisme/assets/imgs/Inflatable-im-photo-h-scaled.webp"
+  ],
+  "note": "Bu ürün WhiteShark Tini motoru ile kullanılır; Tini ayrıca satılır.",
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "tini",
+   "fast-charge-b",
+   "su-gecirmez-canta"
+  ],
+  "faq": [],
+  "oldTitle": "Tini Şişme Kickboard",
+  "title": "Tini Şişme Kickboard Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Tini Şişme Kickboard"
+ },
+ {
+  "slug": "paddleboard",
+  "cat": "aksesuarlar",
+  "name": "Paddleboard Akülü Çevrim Kiti",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/Paddleboard-Power.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo1.webp",
+  "tagline": "Kürek çekmeden SUP: tek Tini ile 4,5 km/s, çift Tini ile 7 km/s.",
+  "intro": "Bu kit, şişme paddleboard'unuzu motorlu bir tekneye çevirir. Taşıma çerçevesi kuyruğa alet gerektirmeden sabitlenir, Tini kızağa takılır, kablosuz kumandayla tek tuşta yola çıkarsınız.",
+  "badges": [
+   "4,5 km/s",
+   "7 km/s (çift)",
+   "45–75 dk",
+   "Kablosuz"
+  ],
+  "specs": [
+   {
+    "k": "Hız (tek motor)",
+    "v": "4,5 km/s"
+   },
+   {
+    "k": "Hız (çift motor)",
+    "v": "7 km/s"
+   },
+   {
+    "k": "Pil süresi",
+    "v": "45 dk (standart), 75 dk (158 Wh)"
+   },
+   {
+    "k": "Kontrol",
+    "v": "Kablosuz, tek tuş başlat/dur, 2 hız"
+   },
+   {
+    "k": "Montaj",
+    "v": "Aletsiz, kızaklı"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Aletsiz hızlı montaj",
+    "d": "Taşıma çerçevesi kuyruğa sabitlenir; Tini kızaklı yuvaya saniyeler içinde takılır.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo2.webp"
+   },
+   {
+    "t": "Kablosuz, tek tuş",
+    "d": "Kablosuz kumanda stabil sinyalle çalışır. Basınca gider, bırakınca durur; hızlı-yavaş geçişi tek tuşla.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo4.webp"
+   },
+   {
+    "t": "Tek motor: 4,5 km/s",
+    "d": "Kit + 1 adet WhiteShark Tini ile rahat bir seyir.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo6.webp"
+   },
+   {
+    "t": "Çift motor: 7 km/s",
+    "d": "Kit + 2 adet Tini + çift itici desteği + bağlayıcı ile iki kat güç.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo8.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo3.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo5.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-pb-im-photo7.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/paddleboard/assets/imgs/paddle-p8-im-bracket.webp"
+  ],
+  "note": "Kit WhiteShark Tini ile kullanılır; Tini ayrıca satılır. Şişme paddleboard'larla uyumludur.",
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "tini",
+   "tini-destek-tutamaci",
+   "fast-charge-b"
+  ],
+  "faq": [],
+  "oldTitle": "Paddleboard Akülü Çevrim Kiti",
+  "title": "Paddleboard Akülü Çevrim Kiti Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Paddleboard Akülü Çevrim Kiti"
+ },
+ {
+  "slug": "tini-destek-tutamaci",
+  "cat": "aksesuarlar",
+  "name": "Tini Çoklu Motor Braketi",
+  "type": "Aksesuar",
+  "card": "/wp-content/uploads/2024/09/Tini-Support.webp",
+  "hero": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo1-2.webp",
+  "tagline": "İki ya da üç Tini'yi birleştirin; hızı ve süreyi artırın.",
+  "intro": "Alüminyum alaşım braketlerle Tini'yi çift veya üçlü itici sistemine dönüştürün. Çiftte 2 m/s'ye, üçlüde 2,4 m/s'ye kadar hız ve 75 dakikaya varan kullanım süresi. Aksiyon kamerası bağlantı noktası da cabası.",
+  "badges": [
+   "2,4 m/s (üçlü)",
+   "75 dk",
+   "Alüminyum"
+  ],
+  "specs": [
+   {
+    "k": "Çift braket hızı",
+    "v": "1,6 m/s (düşük) / 2 m/s (yüksek)"
+   },
+   {
+    "k": "Üçlü braket hızı",
+    "v": "2 m/s (düşük) / 2,4 m/s (yüksek)"
+   },
+   {
+    "k": "Ölçüler",
+    "v": "Çift: 488 × 83 mm · Üçlü: 634,2 × 191,1 mm"
+   },
+   {
+    "k": "Malzeme",
+    "v": "Alüminyum alaşım"
+   },
+   {
+    "k": "Ek",
+    "v": "Aksiyon kamerası bağlantı noktası"
+   }
+  ],
+  "sections": [
+   {
+    "t": "Çift motor braketi",
+    "d": "İki Tini'yi sıkıca birleştirir, kolayca sökülür. Dengeleme modülüyle uyumludur; akıllı telefon bağlayarak çekim de yapabilirsiniz.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo2-2.webp"
+   },
+   {
+    "t": "Üçlü motor braketi",
+    "d": "Üç Tini ile en yüksek hız ve 75 dakikaya uzayan pil süresi: hız tutkunları için.",
+    "img": "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo3-2.webp"
+   }
+  ],
+  "gallery": [
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo5-1.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo4-1.webp",
+   "/wp-content/themes/sublue_2024/products-pages/aksesuarlar/tini-destek-tutamaci/assets/imgs/photo6-1.webp"
+  ],
+  "buy": "https://batimarine.com/ara?controller=search&s=sublue",
+  "stores": [
+   {
+    "key": "sualti",
+    "name": "Su Altı Scooter",
+    "domain": "www.sualtiscooter.com",
+    "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+    "url": "https://www.sualtiscooter.com"
+   },
+   {
+    "key": "marine",
+    "name": "Batı Marine",
+    "domain": "www.batimarine.com",
+    "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+    "url": "https://batimarine.com/679-su-alti-scooter"
+   },
+   {
+    "key": "teknoloji",
+    "name": "Batı Teknoloji",
+    "domain": "www.batiteknoloji.com",
+    "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+    "url": "https://batiteknoloji.com/mobilite-1842?q=Marka-Sublue"
+   },
+   {
+    "key": "atalar",
+    "name": "Atalar Makina",
+    "domain": "www.atalarmakina.com",
+    "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+    "url": "https://magaza.atalarmakina.com/su-alti-scooter-pmk83?ob=0&marka=Su+Alt%FD+Scooter&marka=Sublue"
+   }
+  ],
+  "related": [
+   "tini",
+   "paddleboard"
+  ],
+  "faq": [],
+  "oldTitle": "Tini Taşıma Plakası",
+  "title": "Tini Taşıma Plakası Sublue Aksesuar | Sublue Türkiye",
+  "h1": "Tini Çoklu Motor Braketi"
+ }
+]

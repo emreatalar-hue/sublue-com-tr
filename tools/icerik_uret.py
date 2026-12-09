@@ -1,0 +1,57 @@
+# -*- coding: utf-8 -*-
+"""content/urunler.json (sublue.com.tr) üretir.
+Kaynaklar: tools/metinler.py (özgün metinler), tools/izmir_urunler.json (teknik veri, görsel, varyant, video),
+tools/eski_urunler.json (eski sublue.com.tr verisi: drone/aksesuar görselleri ve teknik tablo).
+Çalıştırma: python3 tools/icerik_uret.py"""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from metinler import P
+
+D = os.path.dirname(__file__)
+IZ = {p['slug']: p for p in json.load(open(os.path.join(D, 'izmir_urunler.json')))['products']}
+IZM = json.load(open(os.path.join(D, 'izmir_urunler.json')))
+ESKI = {p['slug']: p for p in json.load(open(os.path.join(D, 'eski_urunler.json')))}
+EK = json.load(open(os.path.join(D, 'ek_veri.json')))  # drone/aksesuar videoları, ek görseller, vurgular
+
+CATS = [
+    {"key": "amiral", "name": "Amiral Gemisi", "desc": "Pompa-jet itkili, yat ve tekne için en güçlü scooter'lar", "page": "su-alti-scooter"},
+    {"key": "performans", "name": "Dalış ve Performans", "desc": "Tüplü dalış ve su altı fotoğrafçılığı için", "page": "su-alti-scooter"},
+    {"key": "aile", "name": "Aile ve Tatil", "desc": "Tüm aile için hafif, kolay scooter'lar", "page": "su-alti-scooter"},
+    {"key": "cocuk", "name": "Başlangıç ve Havuz", "desc": "İlk su altı scooter'ı için güvenli seçim", "page": "su-alti-scooter"},
+    {"key": "goruntuleme", "name": "Su Altı Görüntüleme", "desc": "Telefonunuzu su altı kamerasına dönüştürün", "page": "goruntuleme"},
+    {"key": "havuz", "name": "Havuz Robotları", "desc": "Kablosuz akıllı havuz temizleme robotları", "page": "havuz-temizleme"},
+    {"key": "drone", "name": "Su Altı Drone (ROV)", "desc": "Profesyonel su altı gözlem ve inceleme", "page": "arama-kurtarma-dronelari"},
+    {"key": "aksesuar", "name": "Aksesuarlar", "desc": "Orijinal SUBLUE aksesuarları", "page": "aksesuarlar"},
+]
+
+out = []
+for t in P:
+    s = t['src']
+    if s:
+        z = dict(IZ[s])
+        p = {k: z.get(k) for k in ('card', 'imgs', 'hero', 'highlights', 'colors', 'specs', 'modes', 'box', 'videos', 'instagram', 'igTag', 'variants', 'buy', 'storeHandle')}
+    else:
+        e = ESKI[t['slug']]
+        x = EK.get(t['slug'], {})
+        # imgs_only: SUBLUE resmi mağazasındaki yüksek çözünürlüklü görseller eskilerin yerine geçer
+        imgs = x['imgs_only'] if 'imgs_only' in x else x.get('imgs_once', []) + [e['hero']] + ([] if 'imgs_only' in x else e.get('gallery', []) + [sec['img'] for sec in e.get('sections', []) if sec.get('img') and not sec['img'].endswith('.gif')])
+        seen = set(); imgs = [i for i in imgs if not (i in seen or seen.add(i))]
+        specs = [[a['k'], a['v']] for a in e['specs']]
+        if t['slug'] == 'fast-charge-b':
+            specs = [[a, 'Navbow / Navbow⁺' if a == 'Uyumluluk' else b] for a, b in specs]
+        p = {'card': x.get('card', e['card']), 'imgs': imgs, 'hero': x.get('hero', e['hero']), 'highlights': x.get('highlights') or [[b, ''] for b in e['badges']],
+             'colors': [], 'specs': specs, 'modes': None, 'box': x.get('box'), 'videos': x.get('videos', []), 'instagram': x.get('instagram', []),
+             'igTag': x.get('igTag', 'sublue'), 'variants': x.get('variants'), 'buy': [], 'storeHandle': None, 'uses': e.get('uses')}
+        if t.get('quote'): p['quote'] = True
+    p.update({k: t[k] for k in ('slug', 'cat', 'name', 'h1', 'title', 'tagline', 'summary', 'intro', 'features', 'search')})
+    p['faq'] = [{'q': q, 'a': a} for q, a in t['faq']]
+    assert len(p['faq']) == 5, t['slug']
+    if t['slug'] in EK and 'videos_add' in EK[t['slug']]:
+        have = {v[0] for v in p['videos'] or []}
+        p['videos'] = (p['videos'] or []) + [v for v in EK[t['slug']]['videos_add'] if v[0] not in have]
+    out.append({k: v for k, v in p.items() if v is not None})
+
+doc = {'_aciklama': 'tools/icerik_uret.py ile üretilir; metinler tools/metinler.py içindedir.', 'priceDate': IZM.get('priceDate'),
+       'categories': CATS, 'products': out, 'instagramGeneral': IZM.get('instagramGeneral', [])}
+json.dump(doc, open(os.path.join(D, '..', 'content', 'urunler.json'), 'w'), ensure_ascii=False, indent=1)
+print(len(out), 'ürün yazıldı')

@@ -1,0 +1,52 @@
+/** @type {import('next').NextConfig} */
+const SECURITY = [
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+  { key: 'Strict-Transport-Security', value: 'max-age=31536000' },
+  // İçerik Güvenlik Politikası önce yalnızca "rapor" modunda: hiçbir şeyi engellemez, tarayıcı konsolunda ihlalleri gösterir.
+  // Bir hafta sorunsuz çalışınca anahtar 'Content-Security-Policy' yapılarak zorunlu hâle getirilebilir.
+  { key: 'Content-Security-Policy-Report-Only', value: [
+    "default-src 'self'", "base-uri 'self'", "object-src 'none'", "frame-ancestors 'self'", "form-action 'self'",
+    "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.instagram.com",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: https:",
+    "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.g.doubleclick.net https://www.google.com",
+    "frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.google.com https://maps.google.com",
+    'report-uri /api/csp'].join('; ') },
+];
+
+export default {
+  // Eski WordPress adresleri sonda "/" ile bitiyordu: Google'daki adreslerin aynen kalması için şart
+  trailingSlash: true,
+  poweredByHeader: false,
+  reactStrictMode: true,
+  compress: true,
+  // içerik dosyaları sunucuda çalışma anında okunur
+  outputFileTracingIncludes: { '/**': ['./content/**/*'] },
+  async headers() {
+    return [
+      { source: '/:path*', headers: SECURITY },
+      { source: '/assets/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=604800' }] },
+      // kendi sunucumuzdaki görseller (public/img) değişmez: 1 yıl önbellek
+      { source: '/img/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      { source: '/img/manifest.json', headers: [{ key: 'Cache-Control', value: 'no-store' }, { key: 'X-Robots-Tag', value: 'noindex' }] },
+      { source: '/assets/app.js', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+      { source: '/wp-content/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }] },
+    ];
+  },
+  // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri middleware.js içinde.
+  async redirects() {
+    const kalici = (source, destination) => ({ source, destination, permanent: true });
+    return [
+      kalici('/feed', '/blog/'), kalici('/comments/feed', '/blog/'), kalici('/page/:n', '/blog/'), kalici('/author/sublue/feed', '/author/sublue/'),
+      kalici('/category/:slug/feed', '/category/:slug/'), kalici('/category/:slug/page/:n', '/category/:slug/'),
+      kalici('/wp-sitemap-:rest(.*).xml', '/sitemap.xml'), kalici('/videolar', '/videos/'), kalici('/rehber', '/blog/'),
+      // satıştan kalkan modeller (Tini, Altivs, Swii) ve yalnızca onlara ait aksesuarlar
+      kalici('/tini', '/su-alti-scooter/'), kalici('/altivs', '/su-alti-scooter/'), kalici('/swii-kickboard', '/su-alti-scooter/'),
+      kalici('/tini-destek-tutamaci', '/aksesuarlar/'), kalici('/tini-sisme-kickboard', '/aksesuarlar/'), kalici('/paddleboard', '/aksesuarlar/'),
+      kalici('/:slug/feed', '/:slug/'),
+    ];
+  },
+};

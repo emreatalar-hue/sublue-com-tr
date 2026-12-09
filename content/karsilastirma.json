@@ -1,0 +1,255 @@
+{
+ "_aciklama": "Karşılaştırma tabloları. '—' üreticinin belirtmediği değer.",
+ "scooters": [
+  {
+   "slug": "vapor-pro",
+   "speed": 3.3,
+   "speedText": "12 km/sa (3,3 m/s)",
+   "modes": "4",
+   "thrust": "249 N",
+   "runtime": 60,
+   "runtimeText": "60 dk / batarya (2 batarya dahil)",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 8.7,
+   "weightText": "8,7 kg",
+   "battery": "384,8 Wh ×2",
+   "charge": "1,5 sa (hızlı, dahil)",
+   "screen": "4,3\" LCD",
+   "app": "SublueGo · OTA · oto. temizleme",
+   "camera": "Aksiyon kamerası (dahil)",
+   "airline": "Uçağa alınamaz (160 Wh üstü)"
+  },
+  {
+   "slug": "vapor",
+   "speed": 2.8,
+   "speedText": "10 km/sa (2,8 m/s)",
+   "modes": "3",
+   "thrust": "210 N",
+   "runtime": 60,
+   "runtimeText": "60 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 8.6,
+   "weightText": "8,6 kg",
+   "battery": "384,8 Wh",
+   "charge": "3 sa · 1,5 sa hızlı (opsiyonel)",
+   "screen": "4,3\" LCD",
+   "app": "SublueGo · OTA",
+   "camera": "Aksiyon kamerası (dahil)",
+   "airline": "Uçağa alınamaz (160 Wh üstü)"
+  },
+  {
+   "slug": "navbow-plus",
+   "speed": 2,
+   "speedText": "2 m/s",
+   "modes": "3",
+   "thrust": "137 N",
+   "runtime": 60,
+   "runtimeText": "60 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 4.5,
+   "weightText": "3,4 kg + 1,1 kg batarya",
+   "battery": "158 Wh",
+   "charge": "2 sa (hızlı, dahil)",
+   "screen": "OLED",
+   "app": "SublueGo · oto. temizleme · pusula, derinlik, sıcaklık",
+   "camera": "2 nokta (¼″)",
+   "airline": "Kabinde, havayolu onayıyla*"
+  },
+  {
+   "slug": "navbow",
+   "speed": 2,
+   "speedText": "2 m/s",
+   "modes": "3",
+   "thrust": "137 N",
+   "runtime": 60,
+   "runtimeText": "60 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 4.5,
+   "weightText": "3,4 kg + 1,1 kg batarya",
+   "battery": "158 Wh",
+   "charge": "~3,5 sa (2 sa hızlı opsiyonel)",
+   "screen": "OLED",
+   "app": "SublueGo · oto. temizleme",
+   "camera": "2 nokta (¼″-20)",
+   "airline": "Kabinde, havayolu onayıyla*"
+  },
+  {
+   "slug": "whiteshark-mixpro",
+   "speed": 1.8,
+   "speedText": "1,8 m/s",
+   "modes": "2 (1,2 / 1,8 m/s)",
+   "thrust": "—",
+   "runtime": 60,
+   "runtimeText": "60 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 3.55,
+   "weightText": "3,55 kg",
+   "battery": "122 Wh, çıkarılabilir",
+   "charge": "≤2 sa (hızlı, dahil)",
+   "screen": "—",
+   "app": "—",
+   "camera": "Aksiyon kamerası + telefon tutucu",
+   "airline": "Kabinde, havayolu onayıyla*"
+  },
+  {
+   "slug": "sublue-mix",
+   "speed": 1.5,
+   "speedText": "1,5 m/s",
+   "modes": "1",
+   "thrust": "—",
+   "runtime": 30,
+   "runtimeText": "30 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 3.5,
+   "weightText": "3,5 kg",
+   "battery": "122 Wh, çıkarılabilir",
+   "charge": "~4 sa (2 sa hızlı opsiyonel)",
+   "screen": "—",
+   "app": "—",
+   "camera": "Aksiyon kamerası",
+   "airline": "Kabinde, havayolu onayıyla*"
+  },
+  {
+   "slug": "hagul",
+   "speed": 1.4,
+   "speedText": "1,4 m/s",
+   "modes": "2",
+   "thrust": "—",
+   "runtime": 50,
+   "runtimeText": "50 dk (aralıklı)",
+   "depth": 15,
+   "depthText": "15 m",
+   "weight": 3.5,
+   "weightText": "3,5 kg",
+   "battery": "92,88 Wh, dahili",
+   "charge": "~2,5 sa (manyetik)",
+   "screen": "Çift LED",
+   "app": "—",
+   "camera": "—",
+   "airline": "Kabinde (100 Wh altı)"
+  }
+ ],
+ "pool": {
+  "cols": [
+   "bn-pro",
+   "bluenexus"
+  ],
+  "rows": [
+   [
+    "Önerilen havuz alanı",
+    "≤400 m²",
+    "≤200 m²"
+   ],
+   [
+    "Emiş gücü",
+    "18 m³/saat",
+    "17 m³/saat"
+   ],
+   [
+    "Motor",
+    "100 W",
+    "100 W"
+   ],
+   [
+    "Filtre",
+    "Çift katman 70 / 180 μm, 4,5 L",
+    "180 μm (70 μm opsiyonel), 4,5 L"
+   ],
+   [
+    "Haritalama",
+    "GeoGuru™, 7 tür sensör (ultrasonik + kızılötesi)",
+    "GEOGURU™, 7 türde 12 sensör"
+   ],
+   [
+    "Çalışma süresi",
+    "3 sa",
+    "3 sa"
+   ],
+   [
+    "Şarj süresi",
+    "~3,5 sa",
+    "~3,5 sa"
+   ],
+   [
+    "Batarya",
+    "28600 mAh",
+    "28600 mAh"
+   ],
+   [
+    "Temizlik modları",
+    "5 mod",
+    "5 mod"
+   ],
+   [
+    "Hareket",
+    "Paletli tekerlek, 3 cm engel aşma",
+    "4 çeker, duvar tırmanma"
+   ],
+   [
+    "Tuzlu su",
+    "Opsiyonel ağırlıkla",
+    "—"
+   ],
+   [
+    "Ağırlık",
+    "11,5 kg",
+    "11,5 kg"
+   ],
+   [
+    "Uygulama",
+    "WiFi · SUBLUE ROBOT",
+    "WiFi · Sublue Robot"
+   ]
+  ]
+ },
+ "cases": {
+  "cols": [
+   "h1",
+   "h1-plus"
+  ],
+  "rows": [
+   [
+    "Video",
+    "4K / 1080p, 30 fps",
+    "4K / 1080p, 30 fps"
+   ],
+   [
+    "Su geçirmezlik",
+    "10 m",
+    "10 m"
+   ],
+   [
+    "AI renk düzeltme",
+    "Var",
+    "Var"
+   ],
+   [
+    "Derinlik ve sıcaklık",
+    "—",
+    "Gerçek zamanlı, görüntüye eklenir"
+   ],
+   [
+    "Dalış günlüğü",
+    "—",
+    "Var (SublueGo)"
+   ],
+   [
+    "Kumanda",
+    "BLE 5.0, ~8 sa",
+    "Bluetooth 5.0, ~8 sa"
+   ],
+   [
+    "Geçirgenlik",
+    "%92",
+    "%92"
+   ]
+  ]
+ },
+ "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pompa-jet (pump-jet) itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"/vapor/\">VAPOR</a> veya <a href=\"/vapor-pro/\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"/navbow/\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"/navbow-plus/\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"/sublue-mix/\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"/whiteshark-mixpro/\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Çift tetikli, bırakınca duran <a href=\"/hagul/\">Hagul EZ</a> ya da tek tuşla çalışan <a href=\"/sublue-mix/\">WhiteShark Mix</a>. Emin değilseniz <a href=\"/hangi-scooter/\">testi çözün</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"/bluenexus-pro/\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"/bluenexus/\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"/h1-waterproof/\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"/h1-plus-waterproof/\">H1+</a>.</p></div>\n</div>"
+}

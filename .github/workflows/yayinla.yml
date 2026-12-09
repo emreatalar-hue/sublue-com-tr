@@ -1,0 +1,67 @@
+# main dalına her gönderimde: bağımlılıklar → güvenlik denetimi → tüm testler → next build.
+# Hepsi geçerse Easypanel'e "yeniden yayınla" sinyali gönderilir; Easypanel kodu GitHub'dan çekip Dockerfile ile derler ve yayınlar.
+# Testlerden biri düşerse sinyal gönderilmez, site önceki hâliyle çalışmaya devam eder.
+#
+# Gerekli GitHub Secret (Settings > Secrets and variables > Actions > New repository secret):
+#   EASYPANEL_DEPLOY_URL   Easypanel → servis → Dağıtımlar (Deployments) bölümündeki "Deploy Webhook" adresi
+# Önemli: Easypanel'de "Otomatik Dağıtım / Auto Deploy" KAPALI olmalı; aksi hâlde testler beklenmeden yayınlanır.
+name: Yayınla
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      # bilinen güvenlik açığı: kritik seviyede yayın durur
+      - run: npm audit --omit=dev --audit-level=critical
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - run: npm run test:browser
+      - run: npm run build
+        env: { NO_PRICE_TIMER: "1" }
+      # canlıdaki komutun aynısıyla sunucuyu çalıştır ve gerçek isteklerle dene (derlenmiş site gerçekten yanıt veriyor mu?)
+      - name: Canlı sunucu denemesi (next start)
+        run: |
+          mkdir -p /tmp/veri
+          DATA_DIR=/tmp/veri PORT=3000 HOSTNAME=0.0.0.0 NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
+          for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /vapor/ /blog/ /su-alti-scooter-akusu-ve-performans/ /su-alti-scooter/ /hangi-scooter/ /sss/ /sitemap.xml /assets/app.js /api/fiyat; do
+            for h in sublue.com.tr 127.0.0.1:3000; do
+              k=$(curl -s -o /tmp/yanit -w '%{http_code}' -H "Host: $h" -H "X-Forwarded-Proto: https" -H "X-Forwarded-For: 203.0.113.7" "http://127.0.0.1:3000$u")
+              echo "$k  Host=$h  $u"; [ "$k" = "200" ] || { hata=1; head -c 300 /tmp/yanit; echo; }
+            done
+          done
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.sublue.com.tr" http://127.0.0.1:3000/sss); echo "$code  www yönlendirmesi"; [ "$code" = "301" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/rehber/scooter-sozlugu | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "eski rehber adresi → $loc"; [ "$loc" = "https://sublue.com.tr/rehber/su-alti-scooter-nedir#sozluk" ] || hata=1
+          echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
+          exit $hata
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)
+    concurrency: { group: yayin, cancel-in-progress: false }
+    steps:
+      # Easypanel main'in en son hâlini derler: test edilen commit artık en son değilse yayını yeni çalışma yapar
+      - id: uc
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          head=$(gh api repos/${{ github.repository }}/commits/main --jq .sha)
+          if [ "$head" != "${{ github.sha }}" ]; then echo "::notice::main ilerledi; yayını en son commit'in test çalışması yapacak."; echo "atla=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Easypanel'e yayın sinyali
+        if: steps.uc.outputs.atla != '1'
+        env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
+        run: |
+          if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
+          curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."

@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+.next
+.onizleme
+data
+tests
+*.md
+!README.md
+.env
+.env.*
+!.env.ornek
