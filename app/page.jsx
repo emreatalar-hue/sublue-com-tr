@@ -147,7 +147,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
                       <div className="chips">{chips(p).map((b) => <span key={b}>{b}</span>)}</div>
                       {p.cat === 'drone' || p.cat === 'aksesuar'
                         ? <span className="pcard-p mut">{p.cat === 'drone' ? 'Teklif alın' : 'Orijinal aksesuar'}</span>
-                        : <span className={`pcard-p${ins ? '' : ' mut'}`}>{f ? `${f}'den başlayan` : ''}{f && ' · '}{ins ? 'Stokta' : 'Stoğa girince haber verelim'}</span>}
+                        : <span className={`pcard-p${ins ? '' : ' mut'}`}>{f ? `${f}'den başlayan` : ''}{f && ' · '}{ins ? 'Stokta' : p.notSold ? 'Bilgi ve talep için yazın' : 'Stoğa girince haber verelim'}</span>}
                       <span className="pcard-cta">İncele <Arrow /></span>
                     </div>
                   </a>

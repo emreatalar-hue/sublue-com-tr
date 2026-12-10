@@ -335,7 +335,7 @@ export function Card({ p, cat }) {
     <a className="card" href={`/${p.slug}/`}>
       <div className="card-img"><img loading="lazy" decoding="async" src={img(p.card, 480)} srcSet={srcset(p.card)} sizes="(max-width: 600px) 92vw, (max-width: 1024px) 45vw, 360px" alt={p.name} /></div>
       <div className="card-body">
-        {p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="pill">{p.cat === 'drone' ? 'Teklif alın' : 'Orijinal aksesuar'}</span> : <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta' : 'Stokta yok'}</span>}
+        {p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="pill">{p.cat === 'drone' ? 'Teklif alın' : 'Orijinal aksesuar'}</span> : <span className={`pill${ins ? ' on' : ''}`}>{ins ? 'Stokta' : p.notSold ? 'Bilgi ve talep' : 'Stokta yok'}</span>}
         <h3>{short(p)}</h3><PriceFrom p={p} cat={cat} /><p className="tagl">{p.tagline}</p><p>{p.summary || ''}</p><span className="more">İncele →</span>
       </div>
     </a>

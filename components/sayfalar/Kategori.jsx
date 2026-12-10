@@ -82,7 +82,7 @@ export default function Kategori({ kategori }) {
                   <th scope="row"><a href={`/${p.slug}/`}>{p.name}</a></th>
                   <td>{CATN[p.cat]}</td>
                   <td>{ps.length ? <>{new Set(ps).size > 1 ? `${tl(Math.min(...ps))}'den başlayan` : tl(ps[0])}</> : 'Bize sorun'}</td>
-                  <td>{ins ? 'Stokta' : 'Stokta yok · talep edin'}</td>
+                  <td>{ins ? 'Stokta' : p.notSold ? 'Bilgi ve talep için yazın' : 'Stokta yok · talep edin'}</td>
                 </tr>
               );
             })}</tbody>

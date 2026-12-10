@@ -174,7 +174,7 @@ test('statik kontroller: tüm sayfalar, kırık link/anchor yok, tek h1, alt, JS
   for (const u of H.sitemap()) { const pth = new URL(u.url).pathname; if (!pages[pth.replace(/(.)\/$/, '$1')]) errs.push('sitemap: sayfa yok ' + pth); }
   fs.rmSync(OUT, { recursive: true, force: true });
   // yeni rehber yazısı eklendikçe sayfa sayısı artar (otomatik görev testleri bozmasın)
-  // Türkiye'de satılmayan ürünlerin bilgi sayfaları (noindex) sitemap'te yer almaz
+  // NOT_SOLD (sitemap dışı bırakılan ürünler) şu an boş
   const { NOT_SOLD } = await import('../lib/site.js');
   assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1 + NOT_SOLD.size, 'sitemap + 404 + bilgi sayfaları');
   assert.ok(Object.keys(pages).length >= 50);
