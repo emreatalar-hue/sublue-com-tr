@@ -14,9 +14,13 @@ const QUIZ = ['vapor-pro', 'vapor', 'navbow', 'whiteshark-mixpro', 'sublue-mix',
 const HOME = ['vapor', 'whiteshark-mixpro', 'navbow', 'hagul'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(path, type = 'text') {
-  const r = await fetch(BASE + path + (path.includes('?') ? '&' : '?') + 'denetim=' + Date.now(), { headers: { 'User-Agent': 'sublue-fiyat-denetimi' }, redirect: 'follow' });
-  if (!r.ok) throw new Error(`${path} → HTTP ${r.status}`);
+async function get(path, type = 'text', deneme = 2) {
+  let r;
+  try { r = await fetch(BASE + path + (path.includes('?') ? '&' : '?') + 'denetim=' + Date.now(), { headers: { 'User-Agent': 'sublue-fiyat-denetimi' }, redirect: 'follow' }); } catch (e) { r = { ok: false, status: e.message }; }
+  if (!r.ok) {   // geçici 502/ağ hatası: bir kez daha dene
+    if (deneme > 1) { await sleep(15000); return get(path, type, deneme - 1); }
+    throw new Error(`${path} → HTTP ${r.status}`);
+  }
   return type === 'json' ? r.json() : r.text();
 }
 
@@ -43,10 +47,11 @@ async function check() {
 
   // "Hangi scooter" testi: sayfadaki window.QZ verisi
   const quiz = await get('/hangi-scooter/');
-  const m = /window\.QZ=(\{.*?\});\(function\(\)/s.exec(quiz);
-  if (!m) sorun.push('/hangi-scooter/: test verisi (window.QZ) bulunamadı');
+  const m = /<script>window\.QZ=(\{.*?\});\(function\(\)/s.exec(quiz);
+  let d = null;
+  try { d = m ? JSON.parse(m[1]).d || {} : null; } catch { d = null; }
+  if (!d) sorun.push('/hangi-scooter/: test verisi (window.QZ) okunamadı');
   else {
-    const d = JSON.parse(m[1]).d || {};
     for (const s of QUIZ) {
       if (!d[s]) continue;
       const want = fromPrice(cat, s);

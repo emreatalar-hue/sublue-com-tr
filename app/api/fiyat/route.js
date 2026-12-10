@@ -20,7 +20,7 @@ export async function GET(req) {
   if (q.has('sayfalar')) {
     const k = q.get('sayfalar');
     if (!(keyOk(k) || internalOk(k))) return text(403, 'Yetkisiz');
-    revalidatePath('/', 'layout');
+    try { revalidatePath('/', 'layout'); } catch (e) { return text(500, 'Yenilenemedi: ' + e.message); }
     return Response.json({ ok: true, yenilendi: new Date().toISOString() }, { headers: { 'Cache-Control': 'no-store' } });
   }
   const force = q.has('yenile') && keyOk(q.get('yenile'));
