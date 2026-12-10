@@ -81,14 +81,15 @@ async function check() {
   return { sorun, live };
 }
 
-let { sorun, live } = await check();
+const guvenli = async () => { try { return await check(); } catch (e) { return { sorun: ['Site okunamadı: ' + e.message], live: null }; } };
+let { sorun, live } = await guvenli();
 console.log(`Fiyat verisi: ${live && live.updated} · ${Object.keys((live && live.items) || {}).length} kayıt`);
 if (sorun.length && KEY) {
   console.log('Fark bulundu, sayfalar yeniden üretiliyor:\n- ' + sorun.join('\n- '));
   const r = await fetch(`${BASE}/api/fiyat?sayfalar=${encodeURIComponent(KEY)}`);
   console.log('Yenileme isteği:', r.status);
   // ISR: yenilemeden sonraki ilk istek yeni sayfayı üretir; iki tur bekleyip yeniden denenir
-  for (let i = 0; i < 2 && sorun.length; i++) { await sleep(20000); ({ sorun } = await check()); }
+  for (let i = 0; i < 2 && sorun.length; i++) { await sleep(20000); ({ sorun } = await guvenli()); }
 }
 if (sorun.length) {
   console.log('::error::Fiyat tutarsızlığı:\n- ' + sorun.join('\n- '));
