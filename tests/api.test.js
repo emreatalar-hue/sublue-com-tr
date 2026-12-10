@@ -43,7 +43,9 @@ test('sayfalar, 404, sağlık, sitemap/robots/manifest', async () => {
   r = await req('/hangi-scooter/'); assert.strictEqual(r.status, 200);
   r = await req('/olmayan-sayfa/'); assert.strictEqual(r.status, 404); assert.match(await r.text(), /Sayfa bulunamadı/);
   for (const eski of ['/tini/', '/altivs/', '/swii-kickboard/']) assert.strictEqual((await req(eski)).status, 404, eski + ' sayfası kalkmış olmalı (next.config 301 verir)');
-  assert.deepStrictEqual(await (await req('/saglik')).json(), { ok: true });
+  const sg = await (await req('/saglik')).json();
+  assert.strictEqual(sg.ok, true);
+  assert.ok(!Number.isNaN(Date.parse(sg.basladi)), 'saglik: başlama zamanı');
   const sm = await (await req('/sitemap.xml')).text(); assert.strictEqual((sm.match(/<loc>/g) || []).length, H.sitemap().length); assert.ok(H.sitemap().length >= 50); assert.ok(!sm.includes('.html'));
   for (const u of H.sitemap()) assert.ok(new URL(u.url).pathname.endsWith('/') || u.url.endsWith('.xml'), 'sitemap adresi "/" ile bitmeli: ' + u.url);
   assert.match(await (await req('/robots.txt')).text(), /Sitemap: https:\/\/sublue\.com\.tr\/sitemap\.xml/);

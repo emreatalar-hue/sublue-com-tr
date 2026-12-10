@@ -68,7 +68,7 @@ Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve 
 | `POST /api/talep` | Form: `ad`, `tel`, `urun`, `renk`, `kvkk`, `website` (bot tuzağı) → `{ok, error}` |
 | `GET /api/gorsel?durum=KEY` | Görsel bakım raporu: kırık görseller, resmi mağazadaki yeni fotoğraflar |
 | `GET /api/gorsel?kontrol=KEY` | Görsel kontrolünü hemen çalıştır |
-| `GET /saglik` | `{ok: true}` |
+| `GET /saglik` | `{ ok: true, basladi: "<sunucunun başlama zamanı>" }` |
 
 `/api/fiyat.php` ve `/api/talep.php` geriye dönük uyumluluk için çalışır.
 
