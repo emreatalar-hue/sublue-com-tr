@@ -49,10 +49,10 @@ P = [
 # ============================================================ PERFORMANS
 {"slug": "navbow-plus", "src": "navbow-plus", "cat": "performans", "search": "navbow",
  "name": "SUBLUE Navbow+", "h1": "WhiteShark Navbow⁺ Su Altı Scooter",
- "title": "SUBLUE Navbow+ – Türkiye'de Satılmıyor, Muadili Navbow | Sublue Türkiye",
+ "title": "WhiteShark Navbow Plus Su Altı Scooter – Pusulalı Dalış Scooter'ı | Sublue Türkiye",
  "tagline": "Dalgıcın akıllı yol arkadaşı: pusula, derinlik ve sıcaklık ekranda.",
- "summary": "Navbow+ Türkiye'ye getirilmedi ve satılmıyor. Özellikleri ve Türkiye'de satılan muadili Navbow hakkında bilgi.",
- "intro": "Navbow+, profesyonel dalgıçlar ve su altı fotoğrafçıları için navigasyonu scooter'ın içine taşır. Dahili dijital pusula, derinlik ve sıcaklık sensörleri verileri anlık olarak gösterir; görüşün azaldığı sularda bile rotanızdan şaşmazsınız. 137 N itki, 2 m/s'ye kadar üç hız modu ve 40 metre derinlik değerleriyle Navbow ailesinin bilinen gücünü korur. 158 Wh bataryası normal kullanımda 60 dakikaya kadar dayanır. Navbow+ Türkiye'ye getirilmedi ve Türkiye'de satılmamaktadır; bu sayfa yalnızca bilgi amaçlıdır. Aynı gövde, hız ve itkiye sahip Navbow, Erke Marine güvencesiyle Türkiye'de satılmaktadır.",
+ "summary": "Dijital pusula, derinlik ve sıcaklık sensörlü dalış scooter'ı. 2 m/s, 137 N, 40 m, 60 dk.",
+ "intro": "Navbow+, profesyonel dalgıçlar ve su altı fotoğrafçıları için navigasyonu scooter'ın içine taşır. Dahili dijital pusula, derinlik ve sıcaklık sensörleri verileri anlık olarak gösterir; görüşün azaldığı sularda bile rotanızdan şaşmazsınız. 137 N itki, 2 m/s'ye kadar üç hız modu ve 40 metre derinlik değerleriyle Navbow ailesinin bilinen gücünü korur. 158 Wh bataryası normal kullanımda 60 dakikaya kadar dayanır.",
  "features": [
   ["Pusulayla dalış", "±10° hassasiyetli dijital pusula statik ve hareket halinde yön bilgisi verir. Bulanık suda veya gece dalışında geri dönüş rotanızı kaybetmezsiniz."],
   ["Derinlik ve sıcaklık her an gözünüzün önünde", "±0,5 m derinlik ve ±2 °C sıcaklık sensörleri ekranda canlı veri sunar; dalış planınızı sayılarla takip edersiniz."],
@@ -65,7 +65,7 @@ P = [
   ["Uçakla seyahatte yanıma alabilir miyim?", "158 Wh bataryası yalnızca kabin bagajında, önceden havayolu onayıyla taşınabilir; kişi başı en fazla iki batarya kuralı geçerlidir. Uçuştan önce havayolunuza danışın."],
   ["Kamera ve ışık takabilir miyim?", "Evet. İki evrensel ¼″ montaj noktasına aksiyon kamerası, ışık veya opsiyonel fotoğraf taban plakası takılabilir."],
   ["Tek elle kullanılabilir mi?", "Evet. Kutudaki D-halka tokası ve tek el kullanım ipiyle Navbow+'ı tek elle yönlendirirsiniz; diğer eliniz kulak dengelemesi ve çekim için serbest kalır."],
-  ["Navbow+ Türkiye'de satılıyor mu?", "Hayır. Navbow+ Türkiye'ye getirilmedi; Türkiye'de satışı, garantisi ve yetkili servisi yoktur. Aynı gövde, hız (2 m/s), itki (137 N) ve 60 dakikalık süreye sahip Navbow ise Erke Marine güvencesiyle 2 yıl garantili olarak satılmaktadır."]]},
+  ["Bilgi ve fiyat için nasıl ulaşırım?", "Navbow+ hakkında bilgi, fiyat ve teslim süresi için WhatsApp'tan ya da telefonla bize yazabilirsiniz; size en uygun modeli birlikte belirleriz."]]},
 {"slug": "navbow", "src": "navbow", "cat": "performans", "search": "navbow",
  "name": "SUBLUE Navbow", "h1": "WhiteShark Navbow Su Altı Scooter",
  "title": "WhiteShark Navbow Su Altı Scooter – 2 m/s, 40 m Dalış | Sublue Türkiye",

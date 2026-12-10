@@ -40,6 +40,25 @@
    "airline": "Uçağa alınamaz (160 Wh üstü)"
   },
   {
+   "slug": "navbow-plus",
+   "speed": 2,
+   "speedText": "2 m/s",
+   "modes": "3",
+   "thrust": "137 N",
+   "runtime": 60,
+   "runtimeText": "60 dk",
+   "depth": 40,
+   "depthText": "40 m",
+   "weight": 4.5,
+   "weightText": "3,4 kg + 1,1 kg batarya",
+   "battery": "158 Wh",
+   "charge": "2 sa (hızlı, dahil)",
+   "screen": "OLED",
+   "app": "SublueGo · oto. temizleme · pusula, derinlik, sıcaklık",
+   "camera": "2 nokta (¼″)",
+   "airline": "Kabinde, havayolu onayıyla*"
+  },
+  {
    "slug": "navbow",
    "speed": 2,
    "speedText": "2 m/s",

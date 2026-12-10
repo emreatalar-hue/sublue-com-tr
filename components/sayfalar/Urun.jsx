@@ -11,7 +11,7 @@ const SCHEMA_CAT = { amiral: 'Su altı scooter', performans: 'Su altı scooter',
 export function urunMeta(slug) {
   const p = liveCatalog().PM[slug];
   if (!p) return {};
-  return meta('', `/${slug}/`, p.title || `${p.name} | Sublue Türkiye`, p.summary || [...p.intro].slice(0, 155).join(''), { image: ogImage(p.imgs[0] || p.card, p.name), noindex: !!p.notSold });
+  return meta('', `/${slug}/`, p.title || `${p.name} | Sublue Türkiye`, p.summary || [...p.intro].slice(0, 155).join(''), { image: ogImage(p.imgs[0] || p.card, p.name) });
 }
 
 export default function Urun({ slug }) {
@@ -62,7 +62,7 @@ export default function Urun({ slug }) {
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.h1 || p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">
-          {p.notSold ? <span className="bdg out">● Türkiye&apos;de satılmıyor · bilgi sayfası</span>
+          {p.notSold ? <span className="bdg">● Bilgi ve talep için bize yazın</span>
             : p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="bdg">● Fiyat ve stok için bize yazın</span> : <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>}
           {!p.notSold && <span className="bdg"><Shield /> 2 yıl garanti · Erke Marine güvencesi</span>}
         </div>
@@ -81,9 +81,10 @@ export default function Urun({ slug }) {
               <button key={c} type="button" className="cchip" data-gi={colorIndex(p, c)} aria-pressed="false">{c}</button>))}</div>
             : <div className="colors"><span>Renkler / Versiyonlar:</span> {p.colors.join(' · ')}</div>)}
           {p.notSold
-            ? <div className="nsold" role="note"><b>{short(p)} Türkiye&apos;ye getirilmedi ve satılmamaktadır.</b>
-              <p>Bu sayfa yalnızca bilgi amaçlıdır; Türkiye&apos;de satışı, garantisi ve yetkili servisi yoktur.{alt && <> Aynı gövde, hız ve itkiye sahip <a href={`/${alt.slug}/`}>{short(alt)}</a> Erke Marine güvencesiyle 2 yıl garantili olarak satılmaktadır.</>}</p>
-              {alt && <a className="btn" href={`/${alt.slug}/`}>{short(alt).replace('SUBLUE ', '')} modelini inceleyin</a>}</div>
+            ? <div className="nsold" role="note"><b>{short(p)} hakkında bilgi ve talep için bize yazın.</b>
+              <p>Model, fiyat ve teslim bilgisi için WhatsApp&apos;tan ulaşabilirsiniz.{alt && <> Benzer kullanım için <a href={`/${alt.slug}/`}>{short(alt)}</a> modeline de göz atabilirsiniz.</>}</p>
+              <a className="btn" href={wa(`Merhaba, ${short(p)} hakkında bilgi almak istiyorum.`)} {...ext}>WhatsApp&apos;tan Yazın</a>
+              {alt && <a className="btn btn-alt" href={`/${alt.slug}/`}>{short(alt).replace('SUBLUE ', '')} modelini inceleyin</a>}</div>
             : <><div className="buy"><BuyBlock p={p} cat={cat} /></div><StoreLinks p={p} /></>}
           <Share p={p} />
         </div>

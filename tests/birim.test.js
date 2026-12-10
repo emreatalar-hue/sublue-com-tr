@@ -249,6 +249,6 @@ test('beslemeye yeni eklenen SUBLUE renk/paketi ilgili ürüne otomatik eklenir,
   assert.ok(!Object.values(a).flat().some((v) => v.pmu === 'pmu906'), 'başka alan adındaki bağlantı alınmaz');
   const c = catalog({ updated: 'x', items: {}, extra });
   assert.ok(c.VARIANTS['vapor-pro'] && c.isIn(c.PM['vapor-pro']), 'variantı olmayan ürün beslemede çıkınca satın alınabilir olur');
-  assert.ok(!c.isIn(c.PM['navbow-plus']) && !c.PRODUCTS.some((p) => p.slug === 'navbow-plus'), 'Türkiye\'de satılmayan ürün beslemede çıksa da satılmaz, listelenmez');
+  assert.ok(!c.isIn(c.PM['navbow-plus']) && c.PRODUCTS.some((p) => p.slug === 'navbow-plus'), 'satın alma kutusu olmayan ürün (notSold) listelenir ama beslemede çıksa da satın alınamaz');
   assert.ok(c.VARIANTS.navbow.some((v) => v.pmu === 'pmu901'));
 });

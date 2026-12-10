@@ -22,7 +22,7 @@ export default function Kategori({ kategori }) {
   const k = find(kategori);
   if (!k) notFound();
   const cat = liveCatalog();
-  const prods = (k.products || []).map((s) => cat.PM[s]).filter((p) => p && !p.notSold);
+  const prods = (k.products || []).map((s) => cat.PM[s]).filter(Boolean);
   // ürünler kategori sırasına göre gruplanır; her grup kendi başlığıyla (ör. /su-alti-scooter#amiral)
   const groups = CATEGORIES.map((c) => [c, prods.filter((p) => p.cat === c.key)]).filter(([, ps]) => ps.length);
   const shown = groups.flatMap(([, ps]) => ps); // ItemList sayfadaki sırayla aynı

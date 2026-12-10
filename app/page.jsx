@@ -136,7 +136,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
           {KPAGES.map((k) => (
             <div key={k.slug} className="catrow">
               <div className="catrow-h"><h3>{k.h1}</h3><a href={`/${k.slug}/`}>Tümünü gör <Arrow /></a></div>
-              <div className="grid">{k.products.map((s) => cat.PM[s]).filter((p) => p && !p.notSold).map((p) => {
+              <div className="grid">{k.products.map((s) => cat.PM[s]).filter(Boolean).map((p) => {
                 const f = from(p);
                 const ins = cat.isIn(p);
                 return (
