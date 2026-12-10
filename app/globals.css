@@ -805,3 +805,10 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 .ck.ck-mini .ck-b .btn{flex:0 0 auto;padding:5px 12px}
 @media(max-width:760px){.ck.ck-mini{left:8px!important;right:8px!important;width:auto;max-width:none}}
 .h1v .sec.dark .vgrid figcaption{color:#cfe0f2}
+/* çerez bildirimi açıkken yüzen düğmeler ve yapışkan satış çubuğu üst üste binmesin */
+body.sb-on .ck.ck-mini{bottom:calc(var(--sbh,70px) + 8px)!important}
+@media(min-width:761px){
+ body:has(.ck:not([hidden])) .wa-float,body:has(.ck:not([hidden])) .totop{bottom:72px}
+ body.sb-on:has(.ck:not([hidden])) .wa-float,body.sb-on:has(.ck:not([hidden])) .totop{bottom:calc(var(--sbh,70px) + 64px)}
+}
+@media(max-width:760px){body:has(.ck:not([hidden])) .totop{bottom:72px}}
