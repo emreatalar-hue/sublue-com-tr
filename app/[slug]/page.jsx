@@ -6,7 +6,7 @@ import Kategori, { kategoriMeta } from '@/components/sayfalar/Kategori';
 import Yazi, { yaziMeta } from '@/components/sayfalar/Yazi';
 
 export const revalidate = 600; // fiyat/stok değişince en geç 10 dk içinde yenilenir
-export const dynamicParams = false; // tanımsız adres → 404
+// dynamicParams=false + revalidatePath('/', 'layout') birlikte Next 15'te bu sayfaları 404'e düşürüyor; tanımsız adres zaten aşağıda notFound() ile 404
 
 const tur = (slug) => (SLUGS.includes(slug) ? 'urun' : KPAGES.some((k) => k.slug === slug) ? 'kategori' : GUIDES.some((g) => g.slug === slug) ? 'yazi' : null);
 

@@ -32,7 +32,7 @@ jobs:
       - name: Canlı sunucu denemesi (next start)
         run: |
           mkdir -p /tmp/veri
-          DATA_DIR=/tmp/veri PORT=3000 HOSTNAME=0.0.0.0 NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
+          DATA_DIR=/tmp/veri SUBLUE_KEY=ci-anahtar-1234567890 PORT=3000 HOSTNAME=0.0.0.0 NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
           for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
           hata=0
           for u in /saglik / /vapor/ /blog/ /su-alti-scooter-akusu-ve-performans/ /su-alti-scooter/ /hangi-scooter/ /sss/ /sitemap.xml /assets/app.js /api/fiyat; do
@@ -48,6 +48,12 @@ jobs:
           echo "sonda / olmayan adres → $loc"; [ "$loc" = "https://sublue.com.tr/vapor/" ] || hata=1
           k=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/tini/ | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
           echo "kaldırılan ürün /tini/ → $k"; case "$k" in */su-alti-scooter/) ;; *) hata=1;; esac
+          # fiyat değişince yapılan sayfa yenilemesinden (revalidatePath) sonra da tüm sayfa türleri açılmalı
+          k=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:3000/api/fiyat?sayfalar=ci-anahtar-1234567890"); echo "$k  sayfa yenileme"; [ "$k" = "200" ] || hata=1
+          for tur in 1 2; do for u in / /vapor/ /su-alti-scooter/ /aksesuarlar/ /su-alti-scooter-akusu-ve-performans/ /hangi-scooter/; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000$u"); echo "$k  yenileme sonrası ($tur) $u"; [ "$k" = "200" ] || hata=1
+          done; sleep 2; done
+          k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" "http://127.0.0.1:3000/boyle-bir-sayfa-yok/"); echo "$k  tanımsız adres"; [ "$k" = "404" ] || hata=1
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
   # Easypanel'in yapacağı derlemenin provası: aynı Dockerfile, 1024 MB bellek sınırı. Burada düşerse yayın sinyali gönderilmez.
