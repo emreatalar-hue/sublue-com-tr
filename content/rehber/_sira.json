@@ -1,6 +1,7 @@
 {
  "_aciklama": "Blog yazılarının sırası (en yeni üstte). Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı listenin başına ekleyin.",
  "order": [
+  "havuz-robotu-kisin-nasil-saklanir",
   "kis-tatilinde-sicak-sulara-su-alti-scooter-rehberi",
   "su-alti-scooterlari-hakkinda-bilmeniz-gereken-her-sey-baslangic-rehberi",
   "su-alti-scooter-akusu-ve-performans",
