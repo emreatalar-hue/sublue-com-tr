@@ -1,4 +1,4 @@
-# main dalına her gönderimde: bağımlılıklar → güvenlik denetimi → tüm testler → next build.
+# main dalına her gönderimde: bağımlılıklar → güvenlik denetimi → tüm testler → next build → Easypanel provası (Docker, 1024 MB).
 # Hepsi geçerse Easypanel'e "yeniden yayınla" sinyali gönderilir; Easypanel kodu GitHub'dan çekip Dockerfile ile derler ve yayınlar.
 # Testlerden biri düşerse sinyal gönderilmez, site önceki hâliyle çalışmaya devam eder.
 #
@@ -50,8 +50,35 @@ jobs:
           echo "kaldırılan ürün /tini/ → $k"; case "$k" in */su-alti-scooter/) ;; *) hata=1;; esac
           echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
           exit $hata
+  # Easypanel'in yapacağı derlemenin provası: aynı Dockerfile, 1024 MB bellek sınırı. Burada düşerse yayın sinyali gönderilmez.
+  easypanel-provasi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: next build 1024 MB sınırlı kapta (bellek yetmezse 137 ile düşer)
+        run: |
+          docker run --rm -m 1024m --memory-swap 1024m -v "$PWD":/src:ro node:22-bookworm-slim bash -ec '
+            mkdir /app && cd /src && tar --exclude=./node_modules --exclude=./.next --exclude=./.git -cf - . | tar -xf - -C /app && cd /app
+            npm ci --omit=dev --no-audit --no-fund > /dev/null
+            NEXT_TELEMETRY_DISABLED=1 NO_PRICE_TIMER=1 NODE_OPTIONS=--max-old-space-size=768 npm run build
+            echo "Derlemenin tepe belleği: $(( $(cat /sys/fs/cgroup/memory.peak 2>/dev/null || echo 0) / 1048576 )) MB / 1024 MB"'
+      - name: Dockerfile derlemesi (Easypanel'in yaptığının aynısı)
+        run: docker build --progress=plain -t sublue:prova .
+      - name: Görüntüyü 1024 MB sınırla çalıştır ve dene
+        run: |
+          docker run -d --name prova -m 1024m --memory-swap 1024m -p 3000:3000 sublue:prova
+          for i in $(seq 1 60); do curl -fs -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /vapor/ /navbow-plus/ /blog/ /su-alti-scooter/ /hangi-scooter/ /sss/ /sitemap.xml /assets/app.js; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000$u"); echo "$k  $u"; [ "$k" = "200" ] || hata=1
+          done
+          docker stats --no-stream prova
+          oom=$(docker inspect -f '{{.State.OOMKilled}}' prova); echo "Bellek yetmezliğiyle kapandı mı: $oom"; [ "$oom" = "false" ] || hata=1
+          docker logs prova 2>&1 | tail -20
+          exit $hata
   deploy:
-    needs: test
+    needs: [test, easypanel-provasi]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)

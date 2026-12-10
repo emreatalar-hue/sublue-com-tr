@@ -27,6 +27,9 @@ export default {
   compress: true,
   // içerik dosyaları sunucuda çalışma anında okunur
   outputFileTracingIncludes: { '/**': ['./content/**/*'] },
+  // Easypanel sunucusunda derleme 1024 MB bellekte kalsın: sayfalar tek işçiyle üretilir, webpack bellek tasarrufu açık.
+  // (Bellek sınırı NODE_OPTIONS ile Dockerfile'da; CI'daki "Easypanel provası" aynı derlemeyi 1024 MB'lık kapta dener.)
+  experimental: { cpus: 1, workerThreads: false, webpackMemoryOptimizations: true },
   async headers() {
     return [
       { source: '/:path*', headers: SECURITY },

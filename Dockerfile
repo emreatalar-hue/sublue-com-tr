@@ -9,7 +9,8 @@ RUN if [ -f package-lock.json ]; then npm ci --omit=dev --no-audit --no-fund; el
 
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
-ENV NEXT_TELEMETRY_DISABLED=1 NO_PRICE_TIMER=1
+# Bellek: derleme toplamda 1024 MB'ı aşmasın (Node yığını 768 MB + kod/arabellekler). next.config.mjs → experimental.cpus=1
+ENV NEXT_TELEMETRY_DISABLED=1 NO_PRICE_TIMER=1 NODE_OPTIONS=--max-old-space-size=768
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # Google Analytics kimliği derlemede de okunur (Easypanel ortam değişkeni GA_ID)
@@ -22,7 +23,8 @@ RUN npm run build
 
 FROM node:22-bookworm-slim AS run
 WORKDIR /app
-ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0 DATA_DIR=/app/data
+# Çalışırken de 1024 MB içinde kalır (Easypanel → Kaynaklar'da bellek sınırı 1024 MB verilebilir)
+ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0 DATA_DIR=/app/data NODE_OPTIONS=--max-old-space-size=768
 COPY --from=deps  --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/.next ./.next
 COPY --from=build --chown=node:node /app/public ./public
