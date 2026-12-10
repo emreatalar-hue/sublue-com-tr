@@ -22,7 +22,7 @@ export default function Kategori({ kategori }) {
   const k = find(kategori);
   if (!k) notFound();
   const cat = liveCatalog();
-  const prods = (k.products || []).map((s) => cat.PM[s]).filter(Boolean);
+  const prods = (k.products || []).map((s) => cat.PM[s]).filter((p) => p && !p.notSold);
   // ürünler kategori sırasına göre gruplanır; her grup kendi başlığıyla (ör. /su-alti-scooter#amiral)
   const groups = CATEGORIES.map((c) => [c, prods.filter((p) => p.cat === c.key)]).filter(([, ps]) => ps.length);
   const shown = groups.flatMap(([, ps]) => ps); // ItemList sayfadaki sırayla aynı
@@ -41,7 +41,7 @@ export default function Kategori({ kategori }) {
   return (
     <Shell cat={cat} waMsg={`Merhaba, ${k.h1} hakkında bilgi almak istiyorum.`}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › {k.h1}</nav>
-      <section className="wrap sec narrow kintro">
+      <section className="wrap sec narrow full kintro">
         <h1>{k.h1}</h1>
         <div className="kbody" dangerouslySetInnerHTML={{ __html: cleanLinks(k.intro || '') }} />
       </section>
@@ -69,7 +69,7 @@ export default function Kategori({ kategori }) {
       )}
       {k.priceH2 && shown.length > 0 && (
         // canlı fiyat listesi: sualtiscooter.com beslemesinden (30 dk'da bir), elle yazılmış fiyat yok
-        <section className="wrap sec narrow ksec" id="fiyatlar">
+        <section className="wrap sec narrow full ksec" id="fiyatlar">
           <h2>{k.priceH2}</h2>
           <div className="tbl-wrap"><table className="ptab">
             <thead><tr><th scope="col">Model</th><th scope="col">Sınıf</th><th scope="col">Güncel fiyat</th><th scope="col">Durum</th></tr></thead>
@@ -91,13 +91,13 @@ export default function Kategori({ kategori }) {
         </section>
       )}
       {(k.sections || []).map((s) => (
-        <section key={s.id} className="wrap sec narrow ksec" id={s.id}>
+        <section key={s.id} className="wrap sec narrow full ksec" id={s.id}>
           <h2>{s.h2}</h2>
           <div className="kbody" dangerouslySetInnerHTML={{ __html: cleanLinks(s.html || '') }} />
         </section>
       ))}
       {faq.length > 0 && (
-        <section className="wrap sec narrow pfaq" aria-labelledby="kfaq-h">
+        <section className="wrap sec narrow full pfaq" aria-labelledby="kfaq-h">
           <h2 id="kfaq-h">Sık sorulan sorular</h2>
           {faq.map((x, i) => <details key={i} open={i === 0}><summary>{x.q}</summary><p>{x.a}</p></details>)}
         </section>

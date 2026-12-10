@@ -3,7 +3,7 @@
 Kaynaklar: tools/metinler.py (özgün metinler), tools/izmir_urunler.json (teknik veri, görsel, varyant, video),
 tools/eski_urunler.json (eski sublue.com.tr verisi: drone/aksesuar görselleri ve teknik tablo).
 Çalıştırma: python3 tools/icerik_uret.py"""
-import json, os, sys
+import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from metinler import P
 
@@ -38,7 +38,7 @@ for t in P:
         seen = set(); imgs = [i for i in imgs if not (i in seen or seen.add(i))]
         specs = [[a['k'], a['v']] for a in e['specs']]
         if t['slug'] == 'fast-charge-b':
-            specs = [[a, 'Navbow / Navbow⁺' if a == 'Uyumluluk' else b] for a, b in specs]
+            specs = [[a, 'Navbow' if a == 'Uyumluluk' else b] for a, b in specs]
         p = {'card': x.get('card', e['card']), 'imgs': imgs, 'hero': x.get('hero', e['hero']), 'highlights': x.get('highlights') or [[b, ''] for b in e['badges']],
              'colors': [], 'specs': specs, 'modes': None, 'box': x.get('box'), 'videos': x.get('videos', []), 'instagram': x.get('instagram', []),
              'igTag': x.get('igTag', 'sublue'), 'variants': x.get('variants'), 'buy': [], 'storeHandle': None, 'uses': e.get('uses')}
@@ -52,12 +52,32 @@ for t in P:
     x = EK.get(t['slug'], {})
     if 'videos_remove' in x:  # ör. Navbow+: Türkçe videolar aslında Navbow'a ait (Navbow+ Türkiye'de satılmadı)
         p['videos'] = [v for v in p['videos'] or [] if v[0] not in set(x['videos_remove'])]
+    if p.get('videos'):  # kutu açılışı videoları listenin sonunda (mağazada kapalı kutu açılmaz; bunlar kanal/müşteri videoları)
+        kutu = lambda v: bool(re.search(r'kutu a[çc]|unbox|from box', v[1], re.I))
+        p['videos'] = [v for v in p['videos'] if not kutu(v)] + [v for v in p['videos'] if kutu(v)]
+    if x.get('not_sold'):  # Türkiye'de satılmayan ürün: bilgi sayfası (satın alma, garanti, yorum, Instagram yok; menü/kategori/sitemap dışı)
+        p['notSold'] = True
+        p['altSlug'] = x.get('not_sold_alt')
+        p['instagram'] = []
     if 'imgs_drop' in x:  # kaynağında yalnızca küçük boyutu olan (≤800 px) görseller galeride bulanık görünür
         p['imgs'] = [u for u in p['imgs'] if u not in set(x['imgs_drop'])]
+    if 'imgs_first' in x or 'imgs_last' in x:  # sıra: gerçek ürün fotoğrafları önde, yapay zekâ/yaşam görselleri sonda
+        ilk, son = x.get('imgs_first', []), x.get('imgs_last', [])
+        p['imgs'] = [u for u in ilk if u in p['imgs']] + [u for u in p['imgs'] if u not in ilk and u not in son] + [u for u in son if u in p['imgs']]
+    if 'swatch_fix' in x and p.get('variants'):  # renk çipi fotoğraftaki renkle aynı olsun
+        p['variants'] = [{**v, 'swatch': x['swatch_fix'].get(v['name'], v.get('swatch'))} for v in p['variants']]
+    if 'card_set' in x:
+        p['card'] = x['card_set']
+    if 'hero_set' in x:
+        p['hero'] = x['hero_set']
     if 'color_imgs' in x:  # renk seçilince galeride o rengin fotoğrafı açılır; anahtar renk adında geçen kelime
         p['colorImgs'] = x['color_imgs']
-        yeni = [u for u in dict.fromkeys(u for _, u in x['color_imgs']) if u not in p['imgs']]
-        p['imgs'] = p['imgs'][:16 - len(yeni)] + yeni  # galeri en fazla 16 görsel; renk fotoğrafları korunur
+        renk = list(dict.fromkeys(u for _, u in x['color_imgs']))
+        diger = [u for u in p['imgs'] if u not in renk]
+        # galeri en fazla 16 görsel; renk fotoğrafları kırpılmaz, kendi yerlerinde (yoksa sonda) kalır
+        fazla = max(0, len(diger) + len(renk) - 16)
+        atil = set(diger[len(diger) - fazla:]) if fazla else set()
+        p['imgs'] = [u for u in p['imgs'] if u not in atil] + [u for u in renk if u not in p['imgs']]
     out.append({k: v for k, v in p.items() if v is not None})
 
 doc = {'_aciklama': 'tools/icerik_uret.py ile üretilir; metinler tools/metinler.py içindedir.', 'priceDate': IZM.get('priceDate'),

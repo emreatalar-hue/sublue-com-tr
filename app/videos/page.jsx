@@ -9,7 +9,7 @@ export const metadata = meta('', '/videos/', 'Videolar | Sublue Su Altı Scooter
 
 export default function Videolar() {
   const cat = liveCatalog();
-  const ps = cat.PRODUCTS.filter((p) => (p.videos || []).length);
+  const ps = cat.ALL.filter((p) => (p.videos || []).length);
   return (
     <Shell cat={cat}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Videolar</nav>

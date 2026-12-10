@@ -38,7 +38,10 @@
   ],
   "imgs_drop": [
    "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/img_new.webp",
-   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/img_new2.webp"
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/img_new2.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-1024x521.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-one-1024x600.webp",
+   "/wp-content/themes/sublue_2024/products-pages/arama-kurtarma-dronelari/whiteshark-mini-h/assets/imgs/bmini-b-two-1024x600.webp"
   ]
  },
  "hetun-v-c": {
@@ -149,7 +152,15 @@
    "ChatGPTImage2026_4_28_12_11_14_3.png"
   ],
   "card": "ChatGPTImage2026_4_28_12_21_35_4.png",
-  "hero": "ChatGPTImage2026_4_28_12_21_35_4.png"
+  "hero": "ChatGPTImage2026_4_28_12_21_35_4.png",
+  "imgs_first": [
+   "186d6941297fb2c0713f8a922c270a4c.jpg",
+   "24.jpg",
+   "22_3ec4e7bb-684a-4b06-b856-7b1e62aac500.jpg",
+   "23.jpg"
+  ],
+  "card_set": "186d6941297fb2c0713f8a922c270a4c.jpg",
+  "hero_set": "186d6941297fb2c0713f8a922c270a4c.jpg"
  },
  "su-gecirmez-canta": {
   "highlights": [
@@ -182,7 +193,18 @@
    "21579064c196e302336ee80629f01448.jpg"
   ],
   "card": "ChatGPTImage2026_4_23_14_45_37_4.png",
-  "hero": "ChatGPTImage2026_4_23_14_45_37_4.png"
+  "hero": "ChatGPTImage2026_4_23_14_45_37_4.png",
+  "imgs_first": [
+   "21579064c196e302336ee80629f01448.jpg",
+   "1_579af105-d1a5-437d-92ef-820824844069.jpg",
+   "4_8049a6d1-c8de-4026-9cd0-efcdbb2764db.jpg",
+   "2_9cfa3e06-f015-44dc-b783-93bea8cd394c.jpg"
+  ],
+  "imgs_drop": [
+   "1_e380bd16-7192-4edd-b088-fb735d4592f8.png"
+  ],
+  "card_set": "21579064c196e302336ee80629f01448.jpg",
+  "hero_set": "21579064c196e302336ee80629f01448.jpg"
  },
  "fast-charge-a": {
   "highlights": [
@@ -215,7 +237,14 @@
    "DSC_3292.jpg"
   ],
   "card": "mix_80a9f536-273e-4d0f-b6d5-ae2bff9f55fe.jpg",
-  "hero": "mix_80a9f536-273e-4d0f-b6d5-ae2bff9f55fe.jpg"
+  "hero": "mix_80a9f536-273e-4d0f-b6d5-ae2bff9f55fe.jpg",
+  "imgs_drop": [
+   "2_5f75bfa4-1ea7-42c9-b861-0a13c95d45dc.jpg",
+   "3_152a10e6-f6d0-456a-aab7-fbec7f73a669.jpg",
+   "4_8b5a5015-627d-437e-9a79-c501da865c62.jpg",
+   "5_30c3f43b-10eb-4f86-9fdc-1ca9ccde1c2f.jpg",
+   "DSC_3292.jpg"
+  ]
  },
  "fast-charge-b": {
   "highlights": [
@@ -244,7 +273,11 @@
    "5_c439b09e-2cc7-42c5-8e9b-ed3620752c7b.jpg"
   ],
   "card": "3_9fa10d37-e8f1-42b7-8a1b-3ac21fe6f42d.jpg",
-  "hero": "3_9fa10d37-e8f1-42b7-8a1b-3ac21fe6f42d.jpg"
+  "hero": "3_9fa10d37-e8f1-42b7-8a1b-3ac21fe6f42d.jpg",
+  "imgs_drop": [
+   "4_c557e2f6-9328-43e7-8314-a64e1c3a2c7b.jpg",
+   "5_c439b09e-2cc7-42c5-8e9b-ed3620752c7b.jpg"
+  ]
  },
  "kaydirmaz-etiket": {
   "highlights": [
@@ -273,7 +306,10 @@
    "c2c6f13a61487019e0b60d2c269f375e.jpg"
   ],
   "card": "mix_e4f8335e-c1d7-46b2-8db5-d1b22079585f.png",
-  "hero": "mix_e4f8335e-c1d7-46b2-8db5-d1b22079585f.png"
+  "hero": "mix_e4f8335e-c1d7-46b2-8db5-d1b22079585f.png",
+  "imgs_drop": [
+   "c2c6f13a61487019e0b60d2c269f375e.jpg"
+  ]
  },
  "bluenexus-pro": {
   "videos_add": [
@@ -343,12 +379,15 @@
   "color_imgs": [
    [
     "gümüş",
-    "ChatGPTImage2026_8_21_15_14_51.png"
+    "xx1.png"
    ],
    [
     "yeşil",
     "Sublue-May-Underwater-04.jpg"
    ]
+  ],
+  "imgs_drop": [
+   "ChatGPTImage2026_8_21_15_14_51.png"
   ]
  },
  "vapor": {
@@ -395,7 +434,10 @@
     "gri",
     "vapor-grey_19571c6f-6b4d-47ed-94b4-926ccd88607b.jpg"
    ]
-  ]
+  ],
+  "swatch_fix": {
+   "Aqua Mavi": "#5fd3c9"
+  }
  },
  "navbow-plus": {
   "videos_add": [
@@ -412,23 +454,26 @@
     ""
    ]
   ],
-  "color_imgs": [
-   [
-    "turuncu",
-    "2021-10-09-11-17-07-29-select-EOS-R6.jpg"
-   ],
-   [
-    "gri",
-    "2021-10-09-13-34-57-36-select-EOS-R6.jpg"
-   ]
-  ],
   "videos_remove": [
-   "hblGA8VO_R4",
-   "Gvg8wX4Akm4",
+   "4g9LEkcDWm0",
    "6jzO9GEAaZ0",
-   "qQmhpj0L8Eg",
-   "4g9LEkcDWm0"
-  ]
+   "Gvg8wX4Akm4",
+   "TBkvdI5vc0o",
+   "bB_aWyyRpZI",
+   "fDQZ29EWQLw",
+   "hblGA8VO_R4",
+   "qQmhpj0L8Eg"
+  ],
+  "not_sold": true,
+  "not_sold_alt": "navbow",
+  "imgs_drop": [
+   "2021-10-09-11-18-12-01-selectEOSR6.jpg",
+   "2021-10-09-11-27-00-01-selectEOSR6.jpg",
+   "2021-10-09-11-17-07-29-select-EOS-R6.jpg",
+   "2021-10-09-13-34-57-36-select-EOS-R6.jpg"
+  ],
+  "card_set": "Navbow_2_2adb3111-881a-47f6-a2b3-7c29e389819f.jpg",
+  "hero_set": "Navbow_2_2adb3111-881a-47f6-a2b3-7c29e389819f.jpg"
  },
  "navbow": {
   "videos_add": [
@@ -460,7 +505,11 @@
     "yeşil",
     "Navbow_3_bd767abf-8ab6-496b-96fe-19de48017dcd.jpg"
    ]
-  ]
+  ],
+  "swatch_fix": {
+   "Alev Kırmızı": "linear-gradient(135deg,#d0202a 50%,#111 50%)",
+   "Alev Kırmızı ve Yedek Akü Paketi": "linear-gradient(135deg,#d0202a 50%,#9aa0a6 50%)"
+  }
  },
  "whiteshark-mixpro": {
   "videos_add": [
@@ -526,6 +575,9 @@
     "beyaz",
     "DSC02711_6c9cf390-780d-489c-9f78-2ad6334ac12f.jpg"
    ]
+  ],
+  "imgs_last": [
+   "DSC02499_1780e51c-def2-425d-9404-9bcecb7c1f8b.jpg"
   ]
  },
  "hagul": {

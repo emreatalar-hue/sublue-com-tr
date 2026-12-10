@@ -40,25 +40,6 @@
    "airline": "Uçağa alınamaz (160 Wh üstü)"
   },
   {
-   "slug": "navbow-plus",
-   "speed": 2,
-   "speedText": "2 m/s",
-   "modes": "3",
-   "thrust": "137 N",
-   "runtime": 60,
-   "runtimeText": "60 dk",
-   "depth": 40,
-   "depthText": "40 m",
-   "weight": 4.5,
-   "weightText": "3,4 kg + 1,1 kg batarya",
-   "battery": "158 Wh",
-   "charge": "2 sa (hızlı, dahil)",
-   "screen": "OLED",
-   "app": "SublueGo · oto. temizleme · pusula, derinlik, sıcaklık",
-   "camera": "2 nokta (¼″)",
-   "airline": "Kabinde, havayolu onayıyla*"
-  },
-  {
    "slug": "navbow",
    "speed": 2,
    "speedText": "2 m/s",
@@ -251,5 +232,5 @@
    ]
   ]
  },
- "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pompa-jet (pump-jet) itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"/vapor/\">VAPOR</a> veya <a href=\"/vapor-pro/\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu uyumlu batarya ile <a href=\"/navbow/\">Navbow</a>; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı için <a href=\"/navbow-plus/\">Navbow+</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"/sublue-mix/\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"/whiteshark-mixpro/\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Çift tetikli, bırakınca duran <a href=\"/hagul/\">Hagul EZ</a> ya da tek tuşla çalışan <a href=\"/sublue-mix/\">WhiteShark Mix</a>. Emin değilseniz <a href=\"/hangi-scooter/\">testi çözün</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"/bluenexus-pro/\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"/bluenexus/\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"/h1-waterproof/\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"/h1-plus-waterproof/\">H1+</a>.</p></div>\n</div>"
+ "guideHtml": "<div class=\"feats\">\n<div class=\"feat\"><h3>Tekne / yat sahibiyseniz</h3><p>Pompa-jet (pump-jet) itki, 10–12 km/sa hız ve 60 dakika süre ile <a href=\"/vapor/\">VAPOR</a> veya <a href=\"/vapor-pro/\">VAPOR Pro</a>. VAPOR Pro'da dört hız modu ve çift batarya var.</p></div>\n<div class=\"feat\"><h3>Dalış ve su altı çekimi</h3><p>Kamera montajı, 2 m/s hız ve havayolu onayıyla kabinde taşınabilen batarya ile <a href=\"/navbow/\">Navbow</a>.</p></div>\n<div class=\"feat\"><h3>Aile ve tatil</h3><p>3,5 kg civarı hafif gövde ile <a href=\"/sublue-mix/\">Mix</a>; daha hızlı (1,8 m/s) ve daha uzun süreli (60 dk) <a href=\"/whiteshark-mixpro/\">MixPro</a>.</p></div>\n<div class=\"feat\"><h3>Çocuklar ve yeni başlayanlar</h3><p>Çift tetikli, bırakınca duran <a href=\"/hagul/\">Hagul EZ</a> ya da tek tuşla çalışan <a href=\"/sublue-mix/\">WhiteShark Mix</a>. Emin değilseniz <a href=\"/hangi-scooter/\">testi çözün</a>.</p></div>\n<div class=\"feat\"><h3>Havuz sahipleri</h3><p>Büyük havuzlar ve tuzlu su için <a href=\"/bluenexus-pro/\">BN Pro</a>; 200 m²'ye kadar havuzlar için <a href=\"/bluenexus/\">BlueNexus</a>.</p></div>\n<div class=\"feat\"><h3>Telefonla çekim</h3><p>Su altı fotoğraf ve 4K video için <a href=\"/h1-waterproof/\">H1</a>; dalış verisi ve günlük isteyenler için <a href=\"/h1-plus-waterproof/\">H1+</a>.</p></div>\n</div>"
 }

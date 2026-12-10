@@ -11,7 +11,7 @@ const SCHEMA_CAT = { amiral: 'Su altı scooter', performans: 'Su altı scooter',
 export function urunMeta(slug) {
   const p = liveCatalog().PM[slug];
   if (!p) return {};
-  return meta('', `/${slug}/`, p.title || `${p.name} | Sublue Türkiye`, p.summary || [...p.intro].slice(0, 155).join(''), { image: ogImage(p.imgs[0] || p.card, p.name) });
+  return meta('', `/${slug}/`, p.title || `${p.name} | Sublue Türkiye`, p.summary || [...p.intro].slice(0, 155).join(''), { image: ogImage(p.imgs[0] || p.card, p.name), noindex: !!p.notSold });
 }
 
 export default function Urun({ slug }) {
@@ -52,8 +52,9 @@ export default function Urun({ slug }) {
       {p.box && <div className="boxl"><h3><Ic n="box" /> Kutu içeriği</h3><ul>{p.box.map((x, i) => <li key={i}><Ic n="check" size={18} /> {x}</li>)}</ul></div>}
     </div>],
     ...(nv ? [['video', `Videolar (${nv})`, <Videos p={p} />]] : []),
-    ['instagram', 'Instagram', <Insta p={p} general={IG_GENERAL} />],
+    ...(p.notSold ? [] : [['instagram', 'Instagram', <Insta p={p} general={IG_GENERAL} />]]),
   ];
+  const alt = p.notSold && p.altSlug ? cat.PM[p.altSlug] : null;
 
   return (
     <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
@@ -61,8 +62,9 @@ export default function Urun({ slug }) {
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.h1 || p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
         <div className="badges">
-          {p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="bdg">● Fiyat ve stok için bize yazın</span> : <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>}
-          <span className="bdg"><Shield /> 2 yıl garanti · Erke Marine güvencesi</span>
+          {p.notSold ? <span className="bdg out">● Türkiye&apos;de satılmıyor · bilgi sayfası</span>
+            : p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="bdg">● Fiyat ve stok için bize yazın</span> : <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>}
+          {!p.notSold && <span className="bdg"><Shield /> 2 yıl garanti · Erke Marine güvencesi</span>}
         </div>
       </section>
       <section className="wrap pd">
@@ -78,8 +80,11 @@ export default function Urun({ slug }) {
             ? <div className="colors cchips" role="group" aria-label="Renk fotoğrafları"><span>Renkler:</span> {p.colors.map((c) => (
               <button key={c} type="button" className="cchip" data-gi={colorIndex(p, c)} aria-pressed="false">{c}</button>))}</div>
             : <div className="colors"><span>Renkler / Versiyonlar:</span> {p.colors.join(' · ')}</div>)}
-          <div className="buy"><BuyBlock p={p} cat={cat} /></div>
-          <StoreLinks p={p} />
+          {p.notSold
+            ? <div className="nsold" role="note"><b>{short(p)} Türkiye&apos;ye getirilmedi ve satılmamaktadır.</b>
+              <p>Bu sayfa yalnızca bilgi amaçlıdır; Türkiye&apos;de satışı, garantisi ve yetkili servisi yoktur.{alt && <> Aynı gövde, hız ve itkiye sahip <a href={`/${alt.slug}/`}>{short(alt)}</a> Erke Marine güvencesiyle 2 yıl garantili olarak satılmaktadır.</>}</p>
+              {alt && <a className="btn" href={`/${alt.slug}/`}>{short(alt).replace('SUBLUE ', '')} modelini inceleyin</a>}</div>
+            : <><div className="buy"><BuyBlock p={p} cat={cat} /></div><StoreLinks p={p} /></>}
           <Share p={p} />
         </div>
         {faq.length > 0 && (
@@ -90,23 +95,23 @@ export default function Urun({ slug }) {
           </section>
         )}
       </section>
-      <section className="wrap sec"><Modes p={p} /></section>
+      {p.modes && <section className="wrap sec"><Modes p={p} /></section>}
       <section className="wrap sec ptabs">
         <div className="tabbar" role="tablist">{tabs.map(([k, lbl], i) => <button key={k} type="button" role="tab" data-t={k} className={i === 0 ? 'on' : undefined}>{lbl}</button>)}</div>
         {tabs.map(([k, lbl, c]) => <div key={k} className="pane" id={`t-${k}`} data-t={k}><h2 className="pane-h">{lbl}</h2>{c}</div>)}
       </section>
-      <Yorumlar p={p} />
-      <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>
+      {!p.notSold && <Yorumlar p={p} />}
+      {!p.notSold && <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>}
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       {rel.length > 0 && <section className="wrap sec"><h2>Aynı kategoride</h2><div className="grid">{rel.map((q) => <Card key={q.slug} p={q} cat={cat} />)}</div></section>}
-      <section className="wrap sec reveal">
+      {!p.notSold && <section className="wrap sec reveal">
         <div className="svc"><div><h2><Ic n="shield" /> Servis ve teknik destek</h2><p>{short(p)} için bakım, onarım, yedek parça ve garanti işlemleri Türkiye ithalatçısı Erke Marine yetkili servisinde yapılır. Garanti süresi 2 yıldır.</p></div>
           <a className="btn btn-alt" href={SERVIS} {...ext}>Servis</a></div>
-      </section>
+      </section>}
       <RecentlyViewed />
-      <StickyBar p={p} cat={cat} />
+      {!p.notSold && <StickyBar p={p} cat={cat} />}
       <InlineScript code={`window.CUR=${js({ slug: p.slug, n: p.name, u: `${p.slug}/`, t: p.tagline })};`} />
-      {pld.offers && <JsonLd data={pld} />}<JsonLd data={bc} />{faqLd && <JsonLd data={faqLd} />}
+      {pld.offers && !p.notSold && <JsonLd data={pld} />}<JsonLd data={bc} />{faqLd && <JsonLd data={faqLd} />}
     </Shell>
   );
 }

@@ -13,7 +13,7 @@ export default function Sss() {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: allq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
   return (
     <Shell cat={cat}>
-      <section className="wrap sec narrow">
+      <section className="wrap sec narrow full">
         <h1>Sıkça Sorulan Sorular</h1>
         <p className="lead">{allq.length} soru ve cevap. Aradığınızı bulamazsanız WhatsApp&apos;tan yazın.</p>
         <input className="fq-s" type="text" placeholder="Sorularda ara: garanti, şarj, kargo…" aria-label="Sorularda ara" />

@@ -6,23 +6,23 @@
    "items": [
     {
      "q": "Hangi SUBLUE scooter bana uygun?",
-     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow; derinlik, pusula ve sıcaklık verisi ile derinlik alarmı isteyenler için Navbow+ öne çıkar. Ana sayfadaki Model Bulucu'yu kullanabilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow öne çıkar. 30 saniyelik \"Hangi Scooter?\" testini (/hangi-scooter/) çözebilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
     },
     {
      "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
      "a": "Her ikisi de pompa-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa hıza (VAPOR'da 10 km/sa), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
     },
     {
-     "q": "Navbow ile Navbow+ arasındaki fark nedir?",
-     "a": "İki model aynı gövde, hız (1 / 1,5 / 2 m/s), 137 N itki ve 60 dakika çalışma süresine sahiptir. Navbow+ ek olarak dahili pusula, derinlik ve sıcaklık sensörleri, uygulamaya kaydedilen dalış verileri, ayarlanabilir derinlik ve batarya alarmları ve kutudan çıkan 2 saatlik hızlı şarj cihazı sunar."
+     "q": "Navbow+ Türkiye'de satılıyor mu?",
+     "a": "Hayır. Navbow+ Türkiye'ye getirilmedi; Türkiye'de satışı, garantisi ve yetkili servisi yoktur. Aynı gövde, 2 m/s hız, 137 N itki ve 60 dakikalık çalışma süresine sahip Navbow, Erke Marine güvencesiyle 2 yıl garantili olarak satılmaktadır."
     },
     {
      "q": "Mix ile MixPro arasındaki fark nedir?",
-     "a": "Sattığımız WhiteShark Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar çalışır; havuz ve plaj için hafif ve kolaydır. WhiteShark MixPro iki hız modu (1,2 / 1,8 m/s), 60 dakikaya kadar çalışma süresi, kutudan çıkan hızlı şarj cihazı ve telefon tutucu sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır. Daha yeni Mix 2026 ve MixPro 2026 modelleri ek hız modlarıyla farklı ürünlerdir."
+     "a": "Sitemizdeki WhiteShark Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar çalışır; havuz ve plaj için hafif ve kolaydır. WhiteShark MixPro iki hız modu (1,2 / 1,8 m/s), 60 dakikaya kadar çalışma süresi, kutudan çıkan hızlı şarj cihazı ve telefon tutucu sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır. Daha yeni Mix 2026 ve MixPro 2026 modelleri ek hız modlarıyla farklı ürünlerdir."
     },
     {
      "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
-     "a": "Hagul EZ, düğmelerden biri bırakıldığında anında duran çift tetikli tasarımı, 1,1 / 1,4 m/s hızları ve 15 m derinliğiyle çocuklar (8 yaş üstü, yetişkin gözetiminde) ve yeni başlayanlar için en uygun modeldir. Ailece kullanım için WhiteShark Mix ve MixPro da tek tuşla çalışır."
+     "a": "Hagul EZ, düğmelerden biri bırakıldığında anında duran çift tetikli tasarımı, 1,1 / 1,4 m/s hızları ve 15 m derinliğiyle çocuklar (8 yaş üstü, yetişkin gözetiminde) ve yeni başlayanlar için en uygun modeldir. Ailece kullanım için WhiteShark Mix ve MixPro da kolay kullanımlıdır."
     }
    ]
   },
@@ -34,12 +34,8 @@
      "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi seçtiğiniz renk/paketin sualtiscooter.com'daki sayfasına yönlendirir; sipariş ve ödeme orada güvenle tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
     },
     {
-     "q": "Kargo ne kadar sürer?",
-     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir. Kargo ücreti ve teslim süresi sipariş sırasında sualtiscooter.com'da gösterilir."
-    },
-    {
-     "q": "Kargo ne zaman çıkar?",
-     "a": "Hafta içi 14.00'e kadar verilen siparişler aynı gün kargoya verilir. Tüm ürünler orijinal, açılmamış kapalı kutusunda gönderilir."
+     "q": "Kargo ne zaman çıkar, ne kadar sürer?",
+     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir. Kargo ücreti ve teslim süresi sipariş sırasında sualtiscooter.com'da gösterilir. Tüm ürünler orijinal, açılmamış kapalı kutusunda gönderilir."
     },
     {
      "q": "Ürün stokta yoksa ne yapmalıyım?",
@@ -60,11 +56,11 @@
     },
     {
      "q": "Servis ve teknik destek için kime başvurmalıyım?",
-     "a": "Bakım, onarım, yedek parça ve garanti işlemleri için menüdeki “Servis” bağlantısından yetkili servise ulaşabilirsiniz. Hızlı ön bilgi için WhatsApp hattımıza (+90 532 171 48 64) yazabilirsiniz."
+     "a": "Bakım, onarım, yedek parça ve garanti işlemleri için sayfanın altındaki “Yetkili Servis” bağlantısından yetkili servise ulaşabilirsiniz. Hızlı ön bilgi için WhatsApp hattımıza (+90 532 171 48 64) yazabilirsiniz."
     },
     {
      "q": "Yedek batarya ve aksesuar bulabilir miyim?",
-     "a": "Evet. VAPOR / VAPOR Pro, Navbow / Navbow+ ve Mix / MixPro yedek bataryaları ile şarj cihazı, sırt çantası ve çekim aksesuarlarını Aksesuarlar sayfasında bulabilirsiniz. Stokta olmayan aksesuarlar için WhatsApp'tan talep bırakabilirsiniz."
+     "a": "Evet. VAPOR / VAPOR Pro, Navbow ve Mix / MixPro yedek bataryaları ile şarj cihazı, sırt çantası ve çekim aksesuarlarını Aksesuarlar sayfasında bulabilirsiniz. Stokta olmayan aksesuarlar için WhatsApp'tan talep bırakabilirsiniz."
     }
    ]
   },
@@ -73,7 +69,7 @@
    "items": [
     {
      "q": "Scooter'lar ne kadar derine inebilir?",
-     "a": "VAPOR Pro, VAPOR, Navbow, Navbow+, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix'te şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. Navbow+ ve VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
+     "a": "VAPOR Pro, VAPOR, Navbow, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix'te şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
     },
     {
      "q": "Deniz suyunda kullandıktan sonra bakım nasıl yapılır?",
@@ -81,11 +77,11 @@
     },
     {
      "q": "Kamera takabilir miyim?",
-     "a": "Navbow ve Navbow+ üzerinde aksiyon kamerası, ışık ve şamandıra takılabilen iki adet ¼″ montaj noktası vardır; fotoğraf taban plakası ve aksesuar kitiyle daha gelişmiş düzenekler kurabilirsiniz. VAPOR ve VAPOR Pro kutudan aksiyon kamerası bağlantısıyla çıkar. Mix ve MixPro aksiyon kamerası montajını destekler; MixPro'da telefon tutucu da kutudan çıkar. Telefonunuzla çekim için H1 ve H1+ su geçirmez kılıfları 10 metreye kadar 4K video çeker."
+     "a": "Navbow üzerinde aksiyon kamerası, ışık ve şamandıra takılabilen iki adet ¼″ montaj noktası vardır; fotoğraf taban plakası ve aksesuar kitiyle daha gelişmiş düzenekler kurabilirsiniz. VAPOR ve VAPOR Pro kutudan aksiyon kamerası bağlantısıyla çıkar. Mix ve MixPro aksiyon kamerası montajını destekler; MixPro'da telefon tutucu da kutudan çıkar. Telefonunuzla çekim için H1 ve H1+ su geçirmez kılıfları 10 metreye kadar 4K video çeker."
     },
     {
      "q": "Scooter elimden kaçarsa batar mı?",
-     "a": "VAPOR ve VAPOR Pro deniz suyunda hafif pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Navbow ve Navbow+'ın yüzerliği denge çubuğuyla ayarlanır. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
+     "a": "VAPOR ve VAPOR Pro deniz suyunda hafif pozitif yüzerliğe sahiptir; bırakıldığında yüzeye çıkar. Navbow'un yüzerliği denge çubuğuyla ayarlanır. Mix ve MixPro çıkarılabilir şamandıra ile pozitif yüzerlik sağlar. Tüm modellerde kayıp önleyici güvenlik ipini kullanmanızı öneririz."
     }
    ]
   },
@@ -94,11 +90,11 @@
    "items": [
     {
      "q": "Bir şarjla ne kadar kullanılır?",
-     "a": "Süre seçilen hız moduna, akıntıya ve kullanıcının ağırlığına göre değişir; uzun dalışlar için yedek batarya önerilir."
+     "a": "Üretici verilerine göre normal kullanımda VAPOR, Navbow ve MixPro 60 dakikaya, Hagul EZ 50 dakikaya, Mix 30 dakikaya kadar çalışır; iki bataryayla gelen VAPOR Pro'da toplam süre 120 dakikadır. Süre seçilen hız moduna, akıntıya ve kullanıcının ağırlığına göre değişir; uzun dalışlar için yedek batarya önerilir."
     },
     {
      "q": "Şarj süresi ne kadar?",
-     "a": "VAPOR / VAPOR Pro hızlı şarjla yaklaşık 1 saatte %85'e, 1,5 saatte %100'e dolar (hızlı şarj cihazı VAPOR Pro'da dahil, VAPOR'da opsiyonel); VAPOR standart şarjla 3 saatte dolar. Navbow serisi 2 saatlik hızlı şarjı destekler (Navbow+ ile birlikte gelir), standart şarjla yaklaşık 3,5 saattir. MixPro dahil hızlı şarjla 2 saate kadar, Mix standart şarjla yaklaşık 4 saat (opsiyonel hızlı şarjla 2 saat), Hagul EZ yaklaşık 2,5 saat, havuz robotları yaklaşık 3,5 saattir."
+     "a": "VAPOR / VAPOR Pro hızlı şarjla yaklaşık 1 saatte %85'e, 1,5 saatte %100'e dolar (hızlı şarj cihazı VAPOR Pro'da dahil, VAPOR'da opsiyonel); VAPOR standart şarjla 3 saatte dolar. Navbow, opsiyonel hızlı şarj cihazıyla yaklaşık 2 saatte dolar, standart şarjla yaklaşık 3,5 saattir. MixPro dahil hızlı şarjla 2 saate kadar, Mix standart şarjla yaklaşık 4 saat (opsiyonel hızlı şarjla 2 saat), Hagul EZ yaklaşık 2,5 saat, havuz robotları yaklaşık 3,5 saattir."
     },
     {
      "q": "Uçakta yanımda götürebilir miyim?",
@@ -132,7 +128,7 @@
     },
     {
      "q": "Sizi ziyaret edebilir miyim?",
-     "a": "Adresimiz: Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir. Mağazamıza davetlisiniz: model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz; satılan tüm ürünler orijinal, açılmamış kapalı kutusundadır. Gelmeden önce WhatsApp'tan (+90 532 171 48 64) yazarsanız ilgilendiğiniz modeli hazır ederiz. Yol tarifi İletişim sayfasında."
+     "a": "Adresimiz: Mansuroğlu Mah. 288 Sokak No:31A, Bayraklı / İzmir. Mağazamıza davetlisiniz: model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz; satılan tüm ürünler orijinal, açılmamış kapalı kutusundadır. Gelmeden önce WhatsApp'tan (+90 532 171 48 64) yazarsanız ilgilendiğiniz modeli hazırlarız. Yol tarifi İletişim sayfasında."
     }
    ]
   }

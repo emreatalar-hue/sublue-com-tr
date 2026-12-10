@@ -14,34 +14,33 @@ const Q = [
   ['Scooter\'ı en çok nerede kullanacaksınız?', 'yer', [
     ['havuz', 'Havuz ve sakin koylar', { hagul: 3, 'sublue-mix': 3, 'whiteshark-mixpro': 2 }],
     ['snorkel', 'Denizde şnorkel', { 'whiteshark-mixpro': 3, navbow: 2, 'sublue-mix': 2, vapor: 1 }],
-    ['dalis', 'Tüplü dalış / serbest dalış', { 'navbow-plus': 3, navbow: 3, vapor: 1 }],
-    ['tekne', 'Tekne, yat, açık deniz', { 'vapor-pro': 3, vapor: 3, 'navbow-plus': 1 }]]],
+    ['dalis', 'Tüplü dalış / serbest dalış', { navbow: 3, vapor: 1, 'whiteshark-mixpro': 1 }],
+    ['tekne', 'Tekne, yat, açık deniz', { 'vapor-pro': 3, vapor: 3, navbow: 1 }]]],
   ['Kim kullanacak?', 'kim', [
     ['cocuk', 'Çocuklar (yetişkin gözetiminde)', { hagul: 3, 'sublue-mix': 2 }],
     ['aile', 'Tüm aile, sırayla', { 'whiteshark-mixpro': 3, 'sublue-mix': 2, vapor: 1 }],
     ['yetiskin', 'Yetişkin, ilk kez deneyecek', { 'whiteshark-mixpro': 2, navbow: 2, hagul: 1 }],
-    ['deneyimli', 'Deneyimli yüzücü / dalgıç', { 'navbow-plus': 2, 'vapor-pro': 2, vapor: 2, navbow: 1 }]]],
+    ['deneyimli', 'Deneyimli yüzücü / dalgıç', { 'vapor-pro': 2, vapor: 2, navbow: 2 }]]],
   ['Sizin için en önemlisi?', 'oncelik', [
     ['hiz', 'Hız ve güç', { 'vapor-pro': 3, vapor: 2 }],
     ['hafif', 'Hafiflik, kolay taşıma', { 'sublue-mix': 2, 'whiteshark-mixpro': 2, hagul: 2, navbow: 1 }],
-    ['sure', 'Uzun kullanım süresi', { 'vapor-pro': 3, 'whiteshark-mixpro': 2, navbow: 2, 'navbow-plus': 2 }],
-    ['veri', 'Pusula, derinlik, ekran', { 'navbow-plus': 3, vapor: 1, 'vapor-pro': 1 }]]],
+    ['sure', 'Uzun kullanım süresi', { 'vapor-pro': 3, 'whiteshark-mixpro': 2, navbow: 2, vapor: 1 }],
+    ['veri', 'Ekranda hız, derinlik ve batarya bilgisi', { vapor: 3, 'vapor-pro': 2 }]]],
   ['Uçakla seyahatte yanınıza alacak mısınız?', 'ucak', [
-    ['evet', 'Evet, sık sık', { 'whiteshark-mixpro': 3, 'sublue-mix': 2, navbow: 2, 'navbow-plus': 2, hagul: 1, vapor: -5, 'vapor-pro': -5 }],
+    ['evet', 'Evet, sık sık', { 'whiteshark-mixpro': 3, 'sublue-mix': 2, navbow: 2, hagul: 2, vapor: -5, 'vapor-pro': -5 }],
     ['hayir', 'Hayır, araç ya da tekneyle taşıyacağım', { vapor: 1, 'vapor-pro': 1 }]]],
   ['Bütçeniz hangi aralıkta?', 'butce', [
     ['giris', 'Giriş seviyesi', { hagul: 3, 'sublue-mix': 3 }],
     ['orta', 'Orta segment', { 'whiteshark-mixpro': 3, navbow: 2 }],
-    ['ust', 'Üst segment', { 'navbow-plus': 2, vapor: 3 }],
+    ['ust', 'Üst segment', { vapor: 3, navbow: 2 }],
     ['pro', 'En iyisi olsun', { 'vapor-pro': 4, vapor: 1 }]]],
 ];
 const WHY = {
   'vapor-pro': 'Serinin en güçlüsü: 12 km/sa, 249 N, iki bataryayla 120 dakika. Tekne ve açık deniz için.',
   vapor: 'Pompa-jet gücü, 10 km/sa hız ve 4,3 inç ekran. Akıntılı koylarda bile güçlü.',
-  'navbow-plus': 'Pusula, derinlik ve sıcaklık sensörlü dalış scooter\'ı. Hafif, sessiz, uçakla taşınabilir.',
-  navbow: 'Sessiz motorlu, hafif dalış ve fotoğraf scooter\'ı. 60 dakikaya kadar kullanım.',
+  navbow: 'Sessiz motorlu, hafif dalış ve fotoğraf scooter\'ı. 60 dakikaya kadar kullanım; batarya havayolu onayıyla kabinde taşınır.',
   'whiteshark-mixpro': 'Ailenin ortak oyuncağı: iki hız, 60 dakika, telefon tutucu. Tatil bagajına sığar.',
-  'sublue-mix': 'Tek tuşla çalışan hafif ve renkli başlangıç modeli. Havuz ve koylar için ideal.',
+  'sublue-mix': 'Kolay kullanımlı, hafif ve renkli başlangıç modeli. Havuz ve koylar için ideal.',
   hagul: 'Çift tetikli güvenli kontrol; bırakınca durur. İlk scooter ve havuz keyfi için.',
 };
 
@@ -58,7 +57,7 @@ export default function Test() {
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
     { '@type': 'Question', name: 'Yeni başlayanlar için hangi su altı scooter uygun?', acceptedAnswer: { '@type': 'Answer', text: 'Havuz ve sakin sularda Hagul EZ veya WhiteShark Mix, ailece kullanımda WhiteShark MixPro en kolay alışılan modellerdir.' } },
     { '@type': 'Question', name: 'En güçlü SUBLUE su altı scooter hangisi?', acceptedAnswer: { '@type': 'Answer', text: 'VAPOR Pro: 12 km/sa hız, 249 N itki ve kutudan çıkan iki bataryayla 120 dakikaya kadar kullanım.' } },
-    { '@type': 'Question', name: 'Uçakla taşınabilen su altı scooter hangisi?', acceptedAnswer: { '@type': 'Answer', text: '160 Wh altı bataryalı modeller (Navbow, Navbow+, MixPro, Mix) havayolu onayıyla kabin bagajında taşınabilir. VAPOR serisi uçakla taşınamaz.' } }] };
+    { '@type': 'Question', name: 'Uçakla taşınabilen su altı scooter hangisi?', acceptedAnswer: { '@type': 'Answer', text: '160 Wh altı bataryalı modeller (Navbow, MixPro, Mix) havayolu onayıyla kabin bagajında taşınabilir; bataryası 100 Wh altında olan Hagul EZ için genellikle onay gerekmez. VAPOR serisi uçakla taşınamaz. Uçuştan önce havayolunuza danışın.' } }] };
   return (
     <Shell cat={cat} waMsg="Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum.">
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Hangi Scooter Bana Uygun?</nav>

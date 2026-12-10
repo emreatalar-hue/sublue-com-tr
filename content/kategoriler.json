@@ -5,11 +5,10 @@
    "slug": "su-alti-scooter",
    "h1": "Su Altı Scooter",
    "title": "Su Altı Scooter Modelleri ve Fiyatları | Sublue Türkiye",
-   "desc": "SUBLUE su altı scooter modelleri: VAPOR Pro, Vapor, Navbow+, Navbow, MixPro, Mix ve Hagul EZ. Güncel fiyat, stok, karşılaştırma ve 2 yıl garanti.",
+   "desc": "SUBLUE su altı scooter modelleri: VAPOR Pro, VAPOR, Navbow, MixPro, Mix ve Hagul EZ. Güncel fiyat, stok, karşılaştırma ve 2 yıl garanti.",
    "products": [
     "vapor-pro",
     "vapor",
-    "navbow-plus",
     "navbow",
     "whiteshark-mixpro",
     "sublue-mix",
@@ -27,7 +26,7 @@
    "faq": [
     {
      "q": "Su altı scooter kaç metreye iner?",
-     "a": "Modele göre değişir: Hagul EZ 15 m, Mix, MixPro, Navbow, Navbow+, Vapor ve VAPOR Pro 40 m derinliğe kadar kullanılabilir. Dalış derinliğiniz sertifikanızın izin verdiği sınırı aşmamalıdır."
+     "a": "Modele göre değişir: Hagul EZ 15 m, Mix, MixPro, Navbow, VAPOR ve VAPOR Pro 40 m derinliğe kadar kullanılabilir. Dalış derinliğiniz sertifikanızın izin verdiği sınırı aşmamalıdır."
     },
     {
      "q": "Su altı scooter fiyatları neye göre değişir?",
@@ -74,7 +73,7 @@
     "h1-plus-waterproof",
     "h1-waterproof"
    ],
-   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi akıllı kılıflar telefonunuzu 10 metreye kadar korur, Bluetooth kumandayla dokunmatik ekrana gerek bırakmadan çekim yaptırır ve SublueGo uygulamasının yapay zekâ renk düzeltmesiyle su altında kaybolan renkleri geri getirir.</p>"
+   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi akıllı kılıflar telefonunuzu 10 metreye kadar korur, Bluetooth kumandayla dokunmatik ekrana gerek kalmadan çekim yapmanızı sağlar ve SublueGo uygulamasının yapay zekâ renk düzeltmesiyle su altında kaybolan renkleri geri getirir.</p>"
   },
   {
    "slug": "havuz-temizleme",

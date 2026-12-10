@@ -1,4 +1,4 @@
-import { SITE, SLUGS, GUIDES, KPAGES, GCATS, PRICE_DATE } from '@/lib/site';
+import { SITE, SLUGS, NOT_SOLD, GUIDES, KPAGES, GCATS, PRICE_DATE } from '@/lib/site';
 // lastmod: yazılarda yayın/güncelleme tarihi; ürünlerde son fiyat tarihi; diğer sayfalarda en yeni içerik tarihi
 const GDATE = Object.fromEntries(GUIDES.map((g) => [`/${g.slug}/`, g.updated || g.date]));
 const newest = (...d) => d.filter(Boolean).sort().pop();
@@ -12,7 +12,7 @@ export default function sitemap() {
     ['/hakkimizda/', SABIT], ['/videos/', SABIT], ['/urun-ozellikleri/', SABIT], ['/guvenlik/', SABIT], ['/author/sublue/', NEWEST_GUIDE],
     ['/gizlilik/', SABIT], ['/cerez-politikasi/', SABIT],
     ...KPAGES.map((k) => [`/${k.slug}/`, newest(PRICE_DATE, k.updated || SABIT)]),
-    ...SLUGS.map((s) => [`/${s}/`, newest(PRICE_DATE, SABIT)]),
+    ...SLUGS.filter((s) => !NOT_SOLD.has(s)).map((s) => [`/${s}/`, newest(PRICE_DATE, SABIT)]),
     ...GCATS.filter(([k]) => GUIDES.some((g) => g.cat === k)).map(([k]) => [`/category/${k}/`, NEWEST_GUIDE]),
     ...Object.entries(GDATE),
   ];

@@ -786,3 +786,22 @@ body.sb-on .wa-float,body.sb-on .totop{bottom:calc(var(--sbh,70px) + 12px)}
 /* bölüm açıklamaları tek satırda kalabilsin: genişlik sınırı yok */
 .h1v .lead{max-width:none}
 .intro p,.phead .pint,.ghero p{max-width:none}
+/* Türkiye'de satılmayan ürünün bilgi kutusu (ör. Navbow+) */
+.nsold{border:1px solid #f0c9a8;background:#fff6ee;border-radius:14px;padding:18px 20px;margin:16px 0}
+.nsold b{display:block;font-size:1.05rem;margin-bottom:6px}.nsold p{margin:0 0 12px}
+/* renk seçilince fotoğraf ekran dışındaysa kısa bildirim */
+.gal-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:60;border:0;border-radius:999px;background:#13284f;color:#fff;font:inherit;font-size:14px;padding:9px 16px;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+/* içerik genişliğinde metin (dar sütun yok) */
+.narrow.full,.h1v .narrow.full{max-width:var(--max,1200px)}
+.pfaq.full{max-width:none}
+.nf .lead{text-align:center;margin-left:auto;margin-right:auto}
+.gidx .wrap{max-width:1200px}
+/* telefonda üst bilgi çubuğu: "Hafta içi" ikiye bölünmesin */
+@media(max-width:600px){.topbar .tb-hours{display:none}}
+/* çerez bildirimi: tek satır, küçük */
+.ck.ck-mini{max-width:330px}
+.ck.ck-mini .ck-in{flex-direction:row!important;align-items:center!important;padding:7px 10px!important}
+.ck.ck-mini p{font-size:11.5px;white-space:nowrap}
+.ck.ck-mini .ck-b .btn{flex:0 0 auto;padding:5px 12px}
+@media(max-width:760px){.ck.ck-mini{left:8px!important;right:8px!important;width:auto;max-width:none}}
+.h1v .sec.dark .vgrid figcaption{color:#cfe0f2}

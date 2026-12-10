@@ -174,7 +174,9 @@ test('statik kontroller: tüm sayfalar, kırık link/anchor yok, tek h1, alt, JS
   for (const u of H.sitemap()) { const pth = new URL(u.url).pathname; if (!pages[pth.replace(/(.)\/$/, '$1')]) errs.push('sitemap: sayfa yok ' + pth); }
   fs.rmSync(OUT, { recursive: true, force: true });
   // yeni rehber yazısı eklendikçe sayfa sayısı artar (otomatik görev testleri bozmasın)
-  assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1, 'sitemap + 404 sayfası');
+  // Türkiye'de satılmayan ürünlerin bilgi sayfaları (noindex) sitemap'te yer almaz
+  const { NOT_SOLD } = await import('../lib/site.js');
+  assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1 + NOT_SOLD.size, 'sitemap + 404 + bilgi sayfaları');
   assert.ok(Object.keys(pages).length >= 50);
   assert.ok(n > 2000, 'iç link sayısı ' + n);
   assert.deepStrictEqual(errs, []);
@@ -235,7 +237,7 @@ test('beslemeye yeni eklenen SUBLUE renk/paketi ilgili ürüne otomatik eklenir,
     pmu901: { title: 'Sublue Navbow Su Altı Sea Scooter MAVİ + Yedek Akü Seti', price: 96000, stock: true, url: u('navbow-mavi-set-pmu901') },
     pmu902: { title: 'Sublue Navbow+ Su Altı Sea Scooter', price: 99000, stock: true, url: u('navbow-plus-pmu902') },
     pmu903: { title: 'Sublue Navbow+ Yedek Akü', price: 25000, stock: true, url: u('navbow-plus-aku-pmu903') },
-    pmu904: { title: 'Sublue Vapor Pro Su Altı Deniz Scooter', price: 250000, stock: false, url: u('vapor-pro-pmu904') },
+    pmu904: { title: 'Sublue Vapor Pro Su Altı Deniz Scooter', price: 250000, stock: true, url: u('vapor-pro-pmu904') },
     pmu905: { title: 'Sublue WhiteShark Mix Pembe Su Altı Deniz Scooter', price: 40000, stock: true, url: u('mix-pembe-pmu905') },
     pmu906: { title: 'Sublue Navbow Su Altı Scooter', price: 70000, stock: true, url: 'https://kotu.example/pmu906' },
   };
@@ -246,6 +248,7 @@ test('beslemeye yeni eklenen SUBLUE renk/paketi ilgili ürüne otomatik eklenir,
   assert.deepStrictEqual(a['sublue-mix'].map((v) => v.n), ['Pembe']);
   assert.ok(!Object.values(a).flat().some((v) => v.pmu === 'pmu906'), 'başka alan adındaki bağlantı alınmaz');
   const c = catalog({ updated: 'x', items: {}, extra });
-  assert.ok(c.VARIANTS['navbow-plus'] && c.isIn(c.PM['navbow-plus']), 'variantı olmayan ürün beslemede çıkınca satın alınabilir olur');
+  assert.ok(c.VARIANTS['vapor-pro'] && c.isIn(c.PM['vapor-pro']), 'variantı olmayan ürün beslemede çıkınca satın alınabilir olur');
+  assert.ok(!c.isIn(c.PM['navbow-plus']) && !c.PRODUCTS.some((p) => p.slug === 'navbow-plus'), 'Türkiye\'de satılmayan ürün beslemede çıksa da satılmaz, listelenmez');
   assert.ok(c.VARIANTS.navbow.some((v) => v.pmu === 'pmu901'));
 });

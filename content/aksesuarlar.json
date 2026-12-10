@@ -7,9 +7,9 @@
    "url": "https://www.sualtiscooter.com/sublue-vapor-su-alti-deniz-scooter-yedek-aku-pmu75"
   },
   {
-   "title": "Navbow / Navbow+ Batarya",
+   "title": "Navbow Batarya",
    "img": "Navbow_-_Navbow_Battery.png",
-   "desc": "Navbow ve Navbow+ için orijinal 10.670 mAh / 158 Wh yedek batarya. 60 dakikaya kadar çalışma, standart şarj cihazıyla yaklaşık 3,5 saatte şarj. 158 Wh bataryalar için havayolu onayı gerekir.",
+   "desc": "Navbow için orijinal 10.670 mAh / 158 Wh yedek batarya. 60 dakikaya kadar çalışma, standart şarj cihazıyla yaklaşık 3,5 saatte şarj. 158 Wh bataryalar için havayolu onayı gerekir.",
    "url": "https://www.sualtiscooter.com/sublue-navbow-yedek-aku-pmu25"
   },
   {
@@ -31,37 +31,19 @@
    "url": null
   },
   {
-   "title": "Navbow / Navbow+ 158 Wh Hızlı Şarj Cihazı",
-   "img": "3_9fa10d37-e8f1-42b7-8a1b-3ac21fe6f42d.jpg",
-   "desc": "158 Wh bataryaları yaklaşık 2 saatte tam şarj eder. 98 Wh bataryalarla uyumlu değildir.",
-   "url": null
-  },
-  {
-   "title": "Mix / MixPro Hızlı Şarj Cihazı",
-   "img": "mix_80a9f536-273e-4d0f-b6d5-ae2bff9f55fe.jpg",
-   "desc": "Mix ve MixPro'nun 122 Wh bataryalarını yaklaşık 2 saatte tam şarj eder.",
-   "url": null
-  },
-  {
-   "title": "Dalış Çapraz Kayışı",
-   "img": "ChatGPTImage2026_4_28_12_21_35_4.png",
-   "desc": "Navbow, Navbow+, VAPOR ve VAPOR Pro için. Aşınmaya dayanıklı poliamid; yükü vücuda dağıtarak eller serbest, daha kontrollü kullanım sağlar.",
-   "url": null
-  },
-  {
-   "title": "Navbow / Navbow+ Aksesuar Kiti",
+   "title": "Navbow Aksesuar Kiti",
    "img": "65.jpg",
    "desc": "Fotoğraf taban plakası, montaj parçaları ve bağlantı donanımı ile kamera, ışık ve aksesuar düzeniniz için çok yönlü temel.",
    "url": null
   },
   {
-   "title": "Navbow / Navbow+ Fotoğraf Taban Plakası",
+   "title": "Navbow Fotoğraf Taban Plakası",
    "img": "67.jpg",
    "desc": "Genişletilmiş montaj düzeni ile kamera, su altı ışığı ve aksesuar kollarını scooter etrafında özgürce yerleştirin.",
    "url": null
   },
   {
-   "title": "Navbow / Navbow+ Genişletilebilir Telefon Tutucu Kiti",
+   "title": "Navbow Genişletilebilir Telefon Tutucu Kiti",
    "img": "3d6ae09dfe61f97f8598aae0b81b6c75.jpg",
    "desc": "83–107 mm genişliğindeki telefonları destekleyen yaylı tutucu.",
    "url": null
@@ -69,7 +51,7 @@
   {
    "title": "Selfie Uzatma Çubuğu",
    "img": "IMG_7094.jpg",
-   "desc": "Mix, MixPro, Navbow ve Navbow+ için. Kamerayı scooter'dan uzaklaştırarak kendinizi, scooter'ı ve su altı manzarasını kadraja alın.",
+   "desc": "Mix, MixPro, Navbow için. Kamerayı scooter'dan uzaklaştırarak kendinizi, scooter'ı ve su altı manzarasını kadraja alın.",
    "url": null
   },
   {
@@ -85,12 +67,6 @@
    "url": null
   },
   {
-   "title": "Su Geçirmez Sırt Çantası 30L",
-   "img": "ChatGPTImage2026_4_23_14_45_37_4.png",
-   "desc": "IPX6 sınıfı, kaynaklı dikişli yüksek yoğunluklu TPU; plaj, havuz, tekne ve seyahat için. Küçük SUBLUE scooter'lara uygundur.",
-   "url": null
-  },
-  {
    "title": "Su Geçirmez Sırt Çantası 52L",
    "img": "52L_1.jpg",
    "desc": "IPX6 sınıfı 52L çanta; scooter, yedek batarya ve dalış günü ihtiyaçlarınız için geniş alan, ıslak-kuru bölme.",
@@ -99,7 +75,7 @@
   {
    "title": "Kayıp Önleyici Güvenlik İpi",
    "img": "80421cfbee79414eb1fdb8e1b7a6a108.jpg",
-   "desc": "Hızlı açılan toka ile tek elle ayrılabilir. Mix, MixPro, Navbow, Navbow+ ve VAPOR ile birlikte gelir; yedek veya ek olarak alınabilir.",
+   "desc": "Hızlı açılan toka ile tek elle ayrılabilir. Mix, MixPro, Navbow ve VAPOR ile birlikte gelir; yedek veya ek olarak alınabilir.",
    "url": null
   }
  ],

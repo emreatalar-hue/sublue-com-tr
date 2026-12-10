@@ -6,7 +6,7 @@ import { Shell, ext } from '@/components/parcalar';
 
 export const revalidate = 600;
 export const metadata = meta('', '/karsilastirma/', 'SUBLUE Karşılaştırma: Scooter, Havuz Robotu ve Kılıf | SUBLUE Türkiye',
-  'SUBLUE VAPOR Pro, VAPOR, Navbow+, Navbow, MixPro, Mix, Hagul EZ, BN Pro, BlueNexus, H1 ve H1+ modellerinin ayrıntılı karşılaştırması.');
+  'SUBLUE VAPOR Pro, VAPOR, Navbow, MixPro, Mix, Hagul EZ, BN Pro, BlueNexus, H1 ve H1+ modellerinin ayrıntılı karşılaştırması.');
 
 const COLS = ['Model', 'En yüksek hız', 'Hız modu', 'İtki', 'Çalışma süresi', 'Derinlik', 'Ağırlık', 'Batarya', 'Şarj', 'Ekran', 'Uygulama', 'Kamera montajı', 'Havayolu', 'Renkler', 'Stok'];
 const NUMC = new Set([1, 4, 5, 6]);

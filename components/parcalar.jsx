@@ -49,7 +49,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
     <>
       <a className="skip" href="#icerik">İçeriğe geç</a>
       <div className="topbar"><div className="wrap">
-        <span><b className="open-now" data-open="" hidden />WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a> · {CONTACT.saat}</span>
+        <span><b className="open-now" data-open="" hidden />WhatsApp: <a href={waLink} {...ext} data-ev="whatsapp_click">{CONTACT.gsm}</a><span className="tb-hours"> · {CONTACT.saat}</span></span>
         <a className="tb-ig" href={INSTAGRAM} {...ext}><IgIcon />@{IG_HANDLE}</a>
       </div></div>
       <header className="hdr">
@@ -109,7 +109,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck ck-mini" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
           <div className="ck-in">
-            <p>Zorunlu çerezler kullanıyoruz; istatistik ve Instagram çerezleri onayınızla yüklenir. <a className="ck-l" href="/cerez-politikasi/">Çerez Politikası</a> · <button type="button" className="ck-x ck-nec">Yalnızca zorunlu</button></p>
+            <p>Çerez kullanıyoruz · <a className="ck-l" href="/cerez-politikasi/">Politika</a> · <button type="button" className="ck-x ck-nec">Yalnızca zorunlu</button></p>
             <div className="ck-b"><button type="button" className="btn sm ck-all">Kabul</button></div>
           </div>
         </div>
