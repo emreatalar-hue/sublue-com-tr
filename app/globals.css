@@ -812,3 +812,4 @@ body.sb-on .ck.ck-mini{bottom:calc(var(--sbh,70px) + 8px)!important}
  body.sb-on:has(.ck:not([hidden])) .wa-float,body.sb-on:has(.ck:not([hidden])) .totop{bottom:calc(var(--sbh,70px) + 64px)}
 }
 @media(max-width:760px){body:has(.ck:not([hidden])) .totop{bottom:72px}}
+@media(max-width:760px){body.sb-on:has(.ck:not([hidden])) .totop,body.sb-on:has(.ck:not([hidden])) .wa-float{bottom:calc(var(--sbh,70px) + 64px)}}
