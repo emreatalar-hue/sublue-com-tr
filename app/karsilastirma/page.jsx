@@ -17,7 +17,7 @@ const GUIDE_HTML = cleanLinks(CMP.guideHtml);
 
 export default function Karsilastirma() {
   const cat = liveCatalog();
-  const stk = (sl) => (cat.IN_STOCK.has(sl) ? <span className="in">Stokta</span> : <span className="out">Yok</span>);
+  const stk = (sl) => (cat.IN_STOCK.has(sl) ? <span className="in">Stokta</span> : cat.PM[sl]?.notSold ? <span>Bilgi ve talep</span> : <span className="out">Yok</span>);
   const nm = (sl) => cat.PM[sl].name.replace('SUBLUE ', '');
   const SC = CMP.scooters;
   const twoCol = (t) => [...t.rows.map(([a, b, c]) => [a, b, c]), ['Stok', stk(t.cols[0]), stk(t.cols[1])]]
