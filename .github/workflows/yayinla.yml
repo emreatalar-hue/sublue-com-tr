@@ -83,7 +83,7 @@ jobs:
     needs: [test, easypanel-provasi]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)
     concurrency: { group: yayin, cancel-in-progress: false }
     steps:
@@ -98,6 +98,23 @@ jobs:
         env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
         run: |
           if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
-          curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."
+          # Easypanel bazen geç yanıt verir. Bağlantı hiç kurulmadıysa hemen yeniden denenir; kurulup yanıt gelmediyse
+          # istek ulaşmış olabilir: önce /saglik "basladi" değişti mi (site yeniden başladı mı) 5 dk izlenir, değişmediyse yeniden denenir.
+          # (Easypanel yeni sinyalde süren derlemeyi iptal ettiği için gereksiz ikinci sinyal gönderilmez.)
+          basladi() { curl -fs --max-time 15 "https://sublue.com.tr/saglik?t=$(date +%s)" | sed -n 's/.*"basladi":"\([^"]*\)".*/\1/p' || true; }
+          once=$(basladi); echo "Yayın öncesi sunucu başlama zamanı: ${once:-?}"
+          ok=0
+          for i in 1 2 3; do
+            set +e; tc=$(curl -sS -f -X POST --connect-timeout 20 --max-time 120 -o /dev/null -w '%{time_connect}' "$URL"); rc=$?; set -e
+            if [ $rc -eq 0 ]; then ok=1; echo "Easypanel yayını başlattı."; break; fi
+            if [ $rc -eq 22 ]; then echo "::error::Easypanel tetikleyicisi HTTP hatası verdi (adres/anahtar yanlış olabilir)."; exit 1; fi
+            echo "::warning::Easypanel yanıt vermedi (deneme $i/3, curl $rc, bağlantı süresi ${tc:-0})"
+            if [ "${tc:-0}" != "0.000000" ] && [ -n "$tc" ] && [ "$tc" != "0" ]; then
+              for k in $(seq 1 20); do sleep 15; simdi=$(basladi); if [ -n "$simdi" ] && [ "$simdi" != "$once" ]; then ok=1; break; fi; done
+              if [ $ok = 1 ]; then echo "Sinyal ulaşmış: site yeniden başladı ($simdi)."; break; fi
+            fi
+            [ $i -lt 3 ] && sleep 30
+          done
+          [ "$ok" = 1 ] || { echo "::error::Easypanel'e yayın sinyali ulaşmadı; site önceki hâliyle çalışıyor. Easypanel'de Dağıt'a basılabilir."; exit 1; }
           # Easypanel yeni bir sinyal gelince süren derlemeyi iptal eder ("context canceled"): sıradaki yayın, bu derleme bitene kadar bekler
           echo "Derlemenin bitmesi için 6 dakika bekleniyor (sıradaki yayın bundan sonra başlar)."; sleep 360
