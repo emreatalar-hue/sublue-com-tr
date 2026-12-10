@@ -105,9 +105,11 @@ jobs:
           once=$(basladi); echo "Yayın öncesi sunucu başlama zamanı: ${once:-?}"
           ok=0
           for i in 1 2 3; do
-            set +e; tc=$(curl -sS -f -X POST --connect-timeout 20 --max-time 120 -o /dev/null -w '%{time_pretransfer}' "$URL"); rc=$?; set -e
-            if [ $rc -eq 0 ]; then ok=1; echo "Easypanel yayını başlattı."; break; fi
-            if [ $rc -eq 22 ]; then echo "::error::Easypanel tetikleyicisi HTTP hatası verdi (adres/anahtar yanlış olabilir)."; exit 1; fi
+            set +e; w=$(curl -sS -X POST --connect-timeout 20 --max-time 120 -o /dev/null -w '%{http_code} %{time_pretransfer}' "$URL"); rc=$?; set -e
+            kod=${w%% *}; tc=${w#* }
+            if [ $rc -eq 0 ] && [ "${kod:0:1}" = 2 ]; then ok=1; echo "Easypanel yayını başlattı."; break; fi
+            if [ $rc -eq 0 ] && [ "${kod:0:1}" = 4 ]; then echo "::error::Easypanel tetikleyicisi HTTP $kod verdi (adres/anahtar yanlış olabilir)."; exit 1; fi
+            [ $rc -eq 0 ] && echo "::warning::Easypanel HTTP $kod verdi (sunucu tarafı geçici hata olabilir)"
             echo "::warning::Easypanel yanıt vermedi (deneme $i/3, curl $rc, bağlantı süresi ${tc:-0})"
             if [ "${tc:-0}" != "0.000000" ] && [ -n "$tc" ] && [ "$tc" != "0" ]; then
               for k in $(seq 1 12); do sleep 15; simdi=$(basladi); if [ -n "$simdi" ] && [ "$simdi" != "$once" ]; then ok=1; break; fi; done
