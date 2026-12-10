@@ -83,6 +83,7 @@ jobs:
     needs: [test, easypanel-provasi]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)
     concurrency: { group: yayin, cancel-in-progress: false }
     steps:
@@ -98,3 +99,5 @@ jobs:
         run: |
           if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
           curl -fsS -X POST --max-time 60 "$URL" -o /dev/null && echo "Easypanel yayını başlattı."
+          # Easypanel yeni bir sinyal gelince süren derlemeyi iptal eder ("context canceled"): sıradaki yayın, bu derleme bitene kadar bekler
+          echo "Derlemenin bitmesi için 6 dakika bekleniyor (sıradaki yayın bundan sonra başlar)."; sleep 360
