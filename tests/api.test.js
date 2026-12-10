@@ -79,10 +79,13 @@ test('/api/fiyat: JSON, .php uyumluluğu, yetki, durum raporu, yenile', async ()
   assert.match(r.headers.get('cache-control'), /max-age=300/);
   assert.strictEqual((await req('/api/fiyat?durum=yanlis')).status, 403);
   assert.strictEqual((await req('/api/fiyat?yenile=yanlis')).status, 403);
+  assert.strictEqual((await req('/api/fiyat?sayfalar=yanlis')).status, 403, 'sayfa yenileme yetkisiz');
   r = await req('/api/fiyat?durum=' + KEY); assert.match(await r.text(), /Ürün sayısı {12}: 17 \/ 17/);
   const before = H.revalidateCalls.length;
   r = await req('/api/fiyat?yenile=' + KEY); assert.strictEqual(r.status, 200);
   assert.strictEqual(H.revalidateCalls.length, before + 1, 'yenile sonrası sayfalar da tazelenmeli');
+  r = await req('/api/fiyat?sayfalar=' + KEY); assert.strictEqual(r.status, 200);
+  assert.strictEqual(H.revalidateCalls.length, before + 2, 'sayfalar= yalnızca sayfaları yeniden üretir');
 });
 
 test('/api/talep: stok bildirimi formu (13 senaryo) + CSV + e-posta', async () => {
