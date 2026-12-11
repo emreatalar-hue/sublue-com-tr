@@ -35,11 +35,7 @@ export function proxy(req) {
     const id = url.searchParams.get('p') || url.searchParams.get('page_id');
     if (id && Object.prototype.hasOwnProperty.call(IDS, id)) return NextResponse.redirect(`${ORIGIN}${IDS[id] ? `/${IDS[id]}/` : '/'}`, 301);
   }
-  if (url.pathname.startsWith('/api/') && url.pathname.endsWith('.php')) {
-    const u = url.clone(); u.pathname = url.pathname.slice(0, -4);
-    return NextResponse.rewrite(u);
-  }
-  if (url.pathname === '/favicon.ico') return NextResponse.rewrite(new URL('/assets/favicon.svg', req.url));
+  // /api/*.php ve /favicon.ico iç yeniden yazımları next.config.mjs → rewrites() içindedir (protokolden bağımsız)
   return NextResponse.next();
 }
 

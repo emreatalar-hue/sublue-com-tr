@@ -45,6 +45,27 @@ export async function prerender(H, dir) {
   return pages;
 }
 
+// next.config.mjs → rewrites().beforeFiles: Next gibi proxy'den sonra, rota/dosya aramasından önce uygulanır.
+// Kalıp dili Next'inkinin küçük bir alt kümesi: sabit metin, `\\.` kaçışı ve `:ad` / `:ad(düzenli ifade)` parametreleri.
+let RW;
+async function yenidenYazimlar() {
+  if (RW) return RW;
+  const cfg = (await import(pathToFileURL(path.join(ROOT, 'next.config.mjs')).href)).default;
+  const r = cfg.rewrites ? await cfg.rewrites() : [];
+  const liste = Array.isArray(r) ? r : (r.beforeFiles || []);
+  RW = liste.map(({ source, destination }) => {
+    let re = '';
+    for (let i = 0; i < source.length;) {
+      const m = /^:(\w+)(?:\(((?:[^()]|\([^()]*\))*)\))?/.exec(source.slice(i));
+      if (m) { re += `(?<${m[1]}>${m[2] || '[^/]+'})`; i += m[0].length; continue; }
+      if (source[i] === '\\') { re += source.slice(i, i + 2); i += 2; continue; }
+      re += source[i].replace(/[.*+?^${}()|[\]\/]/g, '\\$&'); i++;
+    }
+    return { re: new RegExp('^' + re + '$'), destination };
+  });
+  return RW;
+}
+
 /** Next.js'in istek akışını taklit eden mini sunucu: middleware → route handler → sayfa / statik dosya */
 export function server(H, pages, dir) {
   const types = { '.css': 'text/css', '.js': 'application/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
@@ -64,6 +85,12 @@ export function server(H, pages, dir) {
         if (mw.headers.get('location')) return sendResp(mw);
         const rw = mw.headers.get('x-middleware-rewrite');
         if (rw) { pathname = new URL(rw).pathname; request = H.wrapRequest(new Request(rw, { method: request.method, headers, body: ['GET', 'HEAD'].includes(nreq.method) ? undefined : body })); }
+      }
+      for (const { re, destination } of await yenidenYazimlar()) {
+        const m = re.exec(pathname); if (!m) continue;
+        const u = new URL(request.url); u.pathname = destination.replace(/:(\w+)/g, (_, k) => m.groups?.[k] ?? '');
+        pathname = u.pathname; request = H.wrapRequest(new Request(u, { method: request.method, headers, body: ['GET', 'HEAD'].includes(nreq.method) ? undefined : body }));
+        break;
       }
       const route = { '/api/fiyat': H.Fiyat, '/api/talep': H.Talep, '/api/gorsel': H.Gorsel, '/saglik': H.Saglik }[pathname];
       if (route) {

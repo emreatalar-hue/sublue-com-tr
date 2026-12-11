@@ -57,6 +57,16 @@ export default {
       { source: '/wp-content/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }] },
     ];
   },
+  // Eski adresler sunucu içinde yeni karşılıklarına bağlanır (yönlendirme değil). proxy.js'te değil burada: iç yeniden yazım
+  // istek adresinden/X-Forwarded-Proto başlığından bağımsızdır (proxy'deki rewrite https iç isteğe dönüp 500 verebiliyordu).
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: '/api/:ad([^/.]+)\\.php', destination: '/api/:ad' },
+        { source: '/favicon.ico', destination: '/assets/favicon.svg' },
+      ],
+    };
+  },
   // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri proxy.js içinde.
   async redirects() {
     // eski adresler hem "/"lu hem "/"suz gelebilir (eşleşme katıdır): ikisi için de kural üret; .xml kuralı tek kalır
