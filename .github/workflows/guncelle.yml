@@ -49,8 +49,9 @@ jobs:
           mkdir -p /tmp/veri
           DATA_DIR=/tmp/veri NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
           for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
-          for u in /saglik / /urunler/vapor /rehber /sss /sitemap.xml; do
-            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" "http://127.0.0.1:3000$u"); echo "$u → $k"
+          # güncel adresler (trailingSlash: true; eski /urunler/... ve /rehber adresleri 301 verir)
+          for u in /saglik / /vapor/ /blog/ /sss/ /sitemap.xml; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000$u"); echo "$u → $k"
             if [ "$k" != "200" ]; then cat /tmp/sunucu.log; exit 1; fi
           done
       - name: Kaydet ve yayınla
