@@ -1,6 +1,6 @@
 # sublue.com.tr — Next.js
 
-SUBLUE ürün sitesi. **Next.js 15 (App Router) + React 19**, JavaScript. Veritabanı yok.
+SUBLUE ürün sitesi. **Next.js 16 (App Router, Turbopack) + React 19**, JavaScript. Veritabanı yok.
 
 - **Sayfalar** React sunucu bileşenleridir (`app/`, `components/`). Her sayfa derlemede statik üretilir, ardından **ISR** ile en geç 10 dakikada bir canlı fiyat/stok ile yenilenir. Ziyaretçi her zaman hazır HTML alır: hızlıdır ve arama motorları için idealdir.
 - **Canlı fiyat/stok**: sualtiscooter.com XML beslemeleri sunucuda 30 dakikada bir okunur (`instrumentation.js`, cron gerekmez). Fiyat doğrudan sayfanın HTML'ine yazılır, tarayıcıda ayrıca `/api/fiyat` ile tazelenir.
@@ -31,7 +31,7 @@ npm run build && npm start   # yayın modu
 | `app/api/fiyat/route.js` | Canlı fiyat/stok API'si |
 | `app/api/talep/route.js` | Stok bildirimi formu |
 | `app/saglik/route.js` | `/saglik` sağlık kontrolü |
-| `middleware.js` | www → sublue.com.tr, sonda `/` ve `?p=` kısa linkleri (301), `.php` uyumluluğu (eski adres yönlendirmeleri `next.config.mjs` içinde) |
+| `proxy.js` | www → sublue.com.tr, sonda `/` ve `?p=` kısa linkleri (301), `.php` uyumluluğu (eski adres yönlendirmeleri `next.config.mjs` içinde) |
 | `instrumentation.js` | Sunucu açılınca fiyat zamanlayıcısını başlatır |
 | `components/parcalar.jsx` | Ortak bileşenler: `Shell` (üst bar, menü, alt bilgi), `BuyBlock`, `Card`, `Player`, `NotifyForm` … |
 | `components/ikonlar.jsx` | SVG ikonlar, metne göre ikon seçimi |
@@ -56,7 +56,7 @@ npm run test:render    # tüm sayfaları .onizleme/site klasörüne üretir (Nex
 npm run test:browser   # 43 sayfa × 6 genişlik, 7 cihaz profili, etkileşimler (npx playwright install)
 ```
 
-Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve route handler'ları Next.js'in sözleşmesiyle (metadata, `params`, `Request`/`Response`, middleware) gerçek React 19 üzerinde çalıştırır. Bu sayede testler saniyeler içinde biter ve her ortamda çalışır.
+Testler Next.js sunucusuna ihtiyaç duymaz: `tests/onizleme.mjs`, sayfaları ve route handler'ları Next.js'in sözleşmesiyle (metadata, `params`, `Request`/`Response`, proxy) gerçek React 19 üzerinde çalıştırır. Bu sayede testler saniyeler içinde biter ve her ortamda çalışır.
 
 ## API
 

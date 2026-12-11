@@ -1,4 +1,4 @@
-# Next.js / React güvenlik ve hata düzeltme sürümlerini her gün kontrol eder (ana sürüm değişmez: Next 15, React 19).
+# Next.js / React güvenlik ve hata düzeltme sürümlerini her gün kontrol eder (ana sürüm değişmez: Next 16, React 19).
 # Yeni sürüm varsa: package-lock.json güncellenir → testler + derleme + canlı sunucu denemesi → main'e kaydedilir → Easypanel yayını.
 # Testlerden geçmeyen güncelleme kaydedilmez (site eski, çalışan sürümde kalır) ve iş akışı kırmızı görünür.
 name: Güvenlik güncellemesi
@@ -30,7 +30,7 @@ jobs:
           # 3 günlük bekleme: yeni yayımlanmış (henüz topluluk tarafından denenmemiş) paket sürümleri alınmaz
           ONCE=$(date -u -d '3 days ago' +%FT%TZ)
           if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; fi
-          npm install --no-audit --no-fund --before="$ONCE" next@^15 react@^19 react-dom@^19
+          npm install --no-audit --no-fund --before="$ONCE" next@^16 react@^19 react-dom@^19
           npm update --no-audit --no-fund --before="$ONCE"
           git status --short package.json package-lock.json
       - name: Değişiklik var mı?

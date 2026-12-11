@@ -3,7 +3,7 @@
 Çalışma dili Türkçedir; commit mesajları ve raporlar Türkçe yazılır.
 
 ## Yapı
-- Next.js 15 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/sublue-com-tr` → Easypanel. DNS Natro'da.
+- Next.js 16 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/sublue-com-tr` → Easypanel. DNS Natro'da.
 - Yayın akışı: `main`'e her gönderim `.github/workflows/yayinla.yml` iş akışını başlatır (güvenlik denetimi, `npm test`, tarayıcı testleri, `next build`, canlı sunucu denemesi, 1024 MB Easypanel/Docker provası). Hepsi geçerse Easypanel'e yayın sinyali (webhook, `EASYPANEL_DEPLOY_URL`) gönderilir; biri düşerse yayın olmaz, site önceki hâliyle çalışır. Easypanel'in kendi otomatik dağıtımı kapalı olmalıdır. Botların gönderimleri (görseller, güvenlik güncellemesi) yayını `gh workflow run yayinla.yml` ile tetikler.
 
 ## Site kuralları (Emre'nin kararları)

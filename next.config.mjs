@@ -35,14 +35,15 @@ const SECURITY = [
 export default {
   // Eski WordPress adresleri sonda "/" ile bitiyordu: Google'daki adreslerin aynen kalması için şart
   trailingSlash: true,
-  // "/" yönlendirmesini middleware.js yapar: /api/* ve /saglik sonda "/" olmadan çalışır, sayfalar 301 ile "/"lu adrese gider
+  // "/" yönlendirmesini proxy.js yapar: /api/* ve /saglik sonda "/" olmadan çalışır, sayfalar 301 ile "/"lu adrese gider
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
   // içerik dosyaları sunucuda çalışma anında okunur
   outputFileTracingIncludes: { '/**': ['./content/**/*'] },
-  // Easypanel sunucusunda derleme 1024 MB bellekte kalsın: sayfalar tek işçiyle üretilir, webpack bellek tasarrufu açık.
+  // Easypanel sunucusunda derleme 1024 MB bellekte kalsın: sayfalar tek işçiyle üretilir. Next 16 varsayılan olarak Turbopack ile derler;
+  // webpackMemoryOptimizations yalnız `next build --webpack` ile geçerlidir (yedek olarak duruyor).
   // (Bellek sınırı NODE_OPTIONS ile Dockerfile'da; CI'daki "Easypanel provası" aynı derlemeyi 1024 MB'lık kapta dener.)
   experimental: { cpus: 1, workerThreads: false, webpackMemoryOptimizations: true },
   async headers() {
@@ -56,7 +57,7 @@ export default {
       { source: '/wp-content/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000' }] },
     ];
   },
-  // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri middleware.js içinde.
+  // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri proxy.js içinde.
   async redirects() {
     // eski adresler hem "/"lu hem "/"suz gelebilir (eşleşme katıdır): ikisi için de kural üret; .xml kuralı tek kalır
     const kalici = (source, destination) => (source.endsWith('.xml') ? [source] : [source, source + '/']).map((s) => ({ source: s, destination, statusCode: 301 }));

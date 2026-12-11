@@ -24,7 +24,7 @@ import * as Fiyat from '../app/api/fiyat/route.js';
 import * as Talep from '../app/api/talep/route.js';
 import * as Saglik from '../app/saglik/route.js';
 import * as Gorsel from '../app/api/gorsel/route.js';
-import { middleware, config as mwConfig } from '../middleware.js';
+import { proxy as middleware, config as mwConfig } from '../proxy.js';
 import { wrapRequest } from './shim/next-server.js';
 import { calls as revalidateCalls } from './shim/next-cache.js';
 import { register } from '../instrumentation.js';

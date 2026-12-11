@@ -13,7 +13,7 @@ sublue.com.tr'ye uyarlanmış hâlidir. Tüm eski adresler aynen korunur (`trail
 | Diğer | `/blog/`, `/hangi-scooter/`, `/karsilastirma/`, `/sss/`, `/videos/`, `/urun-ozellikleri/`, `/guvenlik/`, `/hakkimizda/`, `/iletisim/`, `/author/sublue/` | `app/` |
 
 Kaldırılan modeller (Tini, Altivs, Swii) ve yalnızca onlara ait aksesuarlar `next.config.mjs` içinde 301 ile
-`/su-alti-scooter/` ve `/aksesuarlar/` adresine yönlenir. `?p=` / `?page_id=` kısa linkleri `middleware.js` içinde.
+`/su-alti-scooter/` ve `/aksesuarlar/` adresine yönlenir. `?p=` / `?page_id=` kısa linkleri `proxy.js` içinde.
 
 ## Ürün metinlerini değiştirmek
 1. `tools/metinler.py` → metin, SSS (her üründe 5 soru), başlık.

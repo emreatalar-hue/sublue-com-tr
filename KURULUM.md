@@ -75,6 +75,6 @@ GA_ID=
 - **Talepler:** `/app/data/talepler.csv` (Easypanel → servis → Console; `;` ayraçlı, Excel'de açılır). KVKK gereği talepler en geç 12 ay içinde silinmelidir.
 - **Kayıtlar:** Easypanel → servis → Logs.
 - **Yedek:** Easypanel'de `data` volume'u için yedekleme açın. Kodun yedeği GitHub'dadır.
-- **Güncellemeler:** Next.js 15.5 (Maintenance LTS) kullanılır; güvenlik güncellemeleri Dependabot ile gelir. Bu sürüm hattının desteği bittiğinde Next.js 16'ya geçiş gerekecek (`middleware.js` → `proxy.js` gibi küçük değişiklikler).
+- **Güncellemeler:** Next.js 16 kullanılır (derleme Turbopack ile; eski `middleware.js` artık `proxy.js`). Güvenlik/yama güncellemeleri "Güvenlik güncellemesi" iş akışıyla (`guncelle.yml`, Next 16 hattında) gelir.
 - **Çalışma süresi izleme:** UptimeRobot gibi bir servise `https://sublue.com.tr/saglik` adresini ekleyin. Docker görüntüsü de aynı adresle kendi sağlık kontrolünü yapar.
 - **Fiyat yenile:** `https://sublue.com.tr/api/fiyat?yenile=SUBLUE_KEY` (stok açtığınızda beklemeden yansıtmak için).

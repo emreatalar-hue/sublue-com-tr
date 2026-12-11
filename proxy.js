@@ -1,5 +1,6 @@
 // www.sublue.com.tr → sublue.com.tr; eski WordPress kısa linkleri (?p=ID, ?page_id=ID) → kalıcı adres (301).
 // HTTPS'e yönlendirmeyi Easypanel yapar. Diğer eski adresler next.config.mjs → redirects().
+// Next.js 16: eski adı middleware.js; proxy her zaman Node.js çalışma ortamında çalışır.
 import { NextResponse } from 'next/server';
 
 const IDS = {
@@ -15,7 +16,7 @@ const IDS = {
   1317: 'su-alti-scooter-fiyatlari-kalite-ve-performansa-gore-secim-yapin',
 };
 
-export function middleware(req) {
+export function proxy(req) {
   const url = req.nextUrl;
   // Yalnızca Host başlığı ve sabit hedef: açık yönlendirme olmaz
   const host = (req.headers.get('host') || '').split(':')[0].toLowerCase();
