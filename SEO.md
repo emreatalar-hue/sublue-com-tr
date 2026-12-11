@@ -8,14 +8,14 @@ Kaynak: Google sonuçlarında üst sıradaki pazar yerleri ve fiyat siteleri (Ak
 
 | Kelime grubu | Öne çıkan aramalar | Hedef sayfa |
 |---|---|---|
-| Genel ürün adı | deniz scooter, sea scooter, su altı scooter, su altı deniz scooterı, dalış scooterı, şnorkel scooter | /su-alti-scooter, ana sayfa |
-| Fiyat niyeti | deniz scooter fiyatları, sea scooter fiyat, su altı scooter fiyat | /su-alti-scooter, ürün sayfaları |
-| Marka + model | sublue navbow fiyat, sublue vapor, sublue mix, sublue hagul, navbow + yedek akü | ürün sayfaları |
-| Çocuk / aile | çocuk deniz scooter, aile su oyuncağı | /urunler/hagul-ez, /urunler/swii, rehber/cocuklar-ve-aile |
-| Havuz | kablosuz havuz temizleme robotu, havuz temizlik makinesi, şarjlı / akülü havuz temizlik makinesi, havuz süpürge robotu | /havuz-robotu, /urunler/bn-pro, /urunler/bluenexus |
-| Telefon kılıfı | su geçirmez telefon kılıfı, su altı kılıfı, IPX8 kılıf | /su-alti-goruntuleme, /urunler/h1, /urunler/h1-plus |
-| Yerel | İzmir sea scooter, İzmir su altı scooter, aynı gün teslim | /izmir-su-alti-scooter |
-| Bilgi | en iyi sea scooter, deniz scooter nasıl kullanılır, uçakta batarya | rehberler |
+| Genel ürün adı | deniz scooter, sea scooter, su altı scooter, su altı deniz scooterı, dalış scooterı, şnorkel scooter | /su-alti-scooter/, / (ana sayfa) |
+| Fiyat niyeti | deniz scooter fiyatları, sea scooter fiyat, su altı scooter fiyat | /su-alti-scooter/ (#fiyatlar), /karsilastirma/, ürün sayfaları |
+| Marka + model | sublue navbow fiyat, sublue vapor, sublue mix, sublue hagul, navbow + yedek akü | /navbow/, /navbow-plus/, /vapor/, /vapor-pro/, /sublue-mix/, /hagul/ |
+| Çocuk / aile | çocuk deniz scooter, aile su oyuncağı | /hagul/, /whiteshark-mixpro/, /yilbasi-hediyesi-su-alti-scooter-secimi/ |
+| Havuz | kablosuz havuz temizleme robotu, havuz temizlik makinesi, şarjlı / akülü havuz temizlik makinesi, havuz süpürge robotu | /havuz-temizleme/, /bluenexus-pro/, /bluenexus/, /havuz-robotu-kisin-nasil-saklanir/ |
+| Telefon kılıfı | su geçirmez telefon kılıfı, su altı kılıfı, IPX8 kılıf | /goruntuleme/, /h1-waterproof/, /h1-plus-waterproof/ |
+| Yerel | İzmir sea scooter, İzmir su altı scooter, aynı gün teslim | /iletisim/ (ayrı İzmir sayfası yok) |
+| Bilgi | en iyi sea scooter, deniz scooter nasıl kullanılır, uçakta batarya | /su-alti-kesiflerinde-basari-en-iyi-su-alti-scooter-modelleri/, /su-alti-scooter-nasil-kullanilir-baslangic-rehberi/, /guvenlik/, /kis-tatilinde-sicak-sulara-su-alti-scooter-rehberi/ |
 
 Rakipler: Akakçe, Cimri ve Epey kategori/karşılaştırma sayfaları; MediaMarkt, Teknosa, Hepsiburada, n11 ve idefix ürün sayfaları; "en iyi sea scooter" listeleri (eniyisinde.com.tr). Rakip markalar: CityMate, Nilox, Waydoo, Yamaha (sea scooter); Aiper, Zodiac, Goodrob, Beatbot, Wybot (havuz robotu).
 

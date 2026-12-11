@@ -1,3 +1,18 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Eski statik sitenin .html adresleri için: sitede gerçekten var olan sayfaların adresleri (derleme anında content/'ten okunur)
+const ICERIK = path.join(process.cwd(), 'content');
+const oku = (f) => JSON.parse(fs.readFileSync(path.join(ICERIK, f), 'utf8'));
+const URUN_SLUGLARI = oku('urunler.json').products.map((p) => p.slug);
+const SAYFA_SLUGLARI = [
+  'blog', 'hangi-scooter', 'karsilastirma', 'sss', 'iletisim', 'hakkimizda', 'videos', 'urun-ozellikleri', 'guvenlik', 'gizlilik', 'cerez-politikasi',
+  ...URUN_SLUGLARI,
+  ...(fs.existsSync(path.join(ICERIK, 'kategoriler.json')) ? oku('kategoriler.json').pages || [] : []).map((k) => k.slug),
+  ...oku('rehber/_sira.json').order,
+];
+const secenek = (liste) => [...new Set(liste)].map((s) => s.replace(/[^a-z0-9-]/gi, '')).filter(Boolean).join('|');
+
 /** @type {import('next').NextConfig} */
 const SECURITY = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
@@ -44,7 +59,7 @@ export default {
   // Eski WordPress'e özgü ve kaldırılan ürün adresleri → yeni karşılıkları (301). ?p= / ?page_id= kısa linkleri middleware.js içinde.
   async redirects() {
     // eski adresler hem "/"lu hem "/"suz gelebilir (eşleşme katıdır): ikisi için de kural üret; .xml kuralı tek kalır
-    const kalici = (source, destination) => (source.endsWith('.xml') ? [source] : [source, source + '/']).map((s) => ({ source: s, destination, permanent: true }));
+    const kalici = (source, destination) => (source.endsWith('.xml') ? [source] : [source, source + '/']).map((s) => ({ source: s, destination, statusCode: 301 }));
     return [
       kalici('/feed', '/blog/'), kalici('/comments/feed', '/blog/'), kalici('/page/:n', '/blog/'), kalici('/author/sublue/feed', '/author/sublue/'),
       kalici('/category/:slug/feed', '/category/:slug/'), kalici('/category/:slug/page/:n', '/category/:slug/'),
@@ -53,6 +68,10 @@ export default {
       kalici('/tini', '/su-alti-scooter/'), kalici('/altivs', '/su-alti-scooter/'), kalici('/swii-kickboard', '/su-alti-scooter/'),
       kalici('/tini-destek-tutamaci', '/aksesuarlar/'), kalici('/tini-sisme-kickboard', '/aksesuarlar/'), kalici('/paddleboard', '/aksesuarlar/'),
       kalici('/:slug/feed', '/:slug/'),
+      // eski statik site: /vapor.html, /urunler/vapor.html → /vapor/ (yalnız var olan sayfalar; olmayan .html adresleri 404 kalır)
+      { source: '/index.html', destination: '/', statusCode: 301 },
+      { source: `/:slug(${secenek(SAYFA_SLUGLARI)})\\.html`, destination: '/:slug/', statusCode: 301 },
+      { source: `/urunler/:slug(${secenek(URUN_SLUGLARI)})\\.html`, destination: '/:slug/', statusCode: 301 },
     ].flat();
   },
 };

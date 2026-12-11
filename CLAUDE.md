@@ -3,11 +3,11 @@
 Çalışma dili Türkçedir; commit mesajları ve raporlar Türkçe yazılır.
 
 ## Yapı
-- Next.js 15 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/sublue-com-tr` → Easypanel (otomatik dağıtım). DNS Natro'da.
-- `main`'e her gönderim otomatik olarak yayına çıkar.
+- Next.js 15 (App Router) + React 19, veritabanı yok. GitHub `emreatalar-hue/sublue-com-tr` → Easypanel. DNS Natro'da.
+- Yayın akışı: `main`'e her gönderim `.github/workflows/yayinla.yml` iş akışını başlatır (güvenlik denetimi, `npm test`, tarayıcı testleri, `next build`, canlı sunucu denemesi, 1024 MB Easypanel/Docker provası). Hepsi geçerse Easypanel'e yayın sinyali (webhook, `EASYPANEL_DEPLOY_URL`) gönderilir; biri düşerse yayın olmaz, site önceki hâliyle çalışır. Easypanel'in kendi otomatik dağıtımı kapalı olmalıdır. Botların gönderimleri (görseller, güvenlik güncellemesi) yayını `gh workflow run yayinla.yml` ile tetikler.
 
 ## Site kuralları (Emre'nin kararları)
-- Site arama sonuçlarında üst sıralarda; SEO sıralaması korunur. Eski `.html` adreslerinden 301 yönlendirmeler ve satış sitelerine giden mevcut yönlendirmeler bozulmaz.
+- Site arama sonuçlarında üst sıralarda; SEO sıralaması korunur. Eski adreslerden 301 yönlendirmeler (WordPress adresleri, `?p=` kısa linkleri, kaldırılan ürünler, `/feed`, `/videolar`, `wp-sitemap`; eski statik sitenin `/sayfa.html` ve `/urunler/urun.html` adresleri yalnız var olan sayfalar için temiz adrese) ve satış sitelerine giden mevcut yönlendirmeler bozulmaz.
 - Orijinal SUBLUE logosu ve sublueizmir.com ile aynı Kyoto alacakaranlık renk paleti kullanılır.
 - Mühürlü kutular mağazada asla açılmaz; site metni kutunun müşteri için açıldığını söyleyemez. Garanti 2 yıldır.
 - Tini, Altivs ve Swii ürün gamından çıkarıldı.
@@ -23,8 +23,8 @@ Bu depodaki her iş aşağıdaki zincirle yapılır. Ana oturum **şef ajandır*
 2. **PM (`pm`):** Görevleri, sorumlu uzmanı, ölçülebilir kabul kriterlerini ve paralel çalışabilecek işleri çıkarır.
 3. **Uzmanlar:** `gelistirici` (kod, veri, yönlendirme), `icerik-seo` (metin, SEO, çeviri), `tasarim` (düzen, görsel, mobil). Birbirinden bağımsız görevler paralel yürütülür. Uzmanlar yayınlamaz.
 4. **Kontrol (`kontrol`), zorunlu:** İşi yapan ajandan ayrı, onun çalışmasını görmemiş taze bir ajan; yalnız talep, kabul kriterleri ve değişiklik verilir. **ONAY** ya da **RET + gerekçe** döner. RET → uzmana geri, düzelt, yeni bir kontrol ajanıyla tekrar. En çok 3 tur; geçmezse Emre'ye bildirilir.
-5. **Yayın:** Yalnız ONAY alan değişiklik `main`'e gönderilir (her push otomatik yayına çıkar). Gönderimden önce depo kontrolü: `npm ci && npm test && npm run build` (gerekirse `npm run test:render`, `npm run test:browser`).
-6. **Kapanış:** Emre'ye kısa özet: ne değişti, kontrol sonucu, yayında mı.
+5. **Yayın:** Yalnız ONAY alan değişiklik `main`'e gönderilir (gönderim "Yayınla" iş akışını başlatır; testler geçerse Easypanel'e yayın sinyali gider). Gönderimden önce depo kontrolü: `npm ci && npm test && npm run build` (gerekirse `npm run test:render`, `npm run test:browser`). Gönderimden sonra, "yayında" demeden önce: `gh run list --workflow=yayinla.yml --branch main --limit 3` ile gönderilen commit'in çalışmasının `completed / success` olduğunu (gerekirse `gh run watch`) ve canlı adresin 200 döndüğünü (`curl -s -o /dev/null -w '%{http_code}' https://sublue.com.tr/` ve değişen sayfa) doğrula.
+6. **Kapanış:** Emre'ye kısa özet: ne değişti, kontrol sonucu, yayında mı. "Yayında" yalnız 5. maddedeki doğrulama (iş akışı başarılı + canlı adres 200) yapıldıysa yazılır; iş akışı düştüyse ya da sürüyorsa bu açıkça belirtilir.
 
 Her ajan sıfırdan başlar: ona bu dosyadaki site kurallarını ve görevi eksiksiz ama öz ver. Kontrol aşaması hiçbir zaman atlanmaz.
 <!-- EKIP-MODU:BITIS -->

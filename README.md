@@ -6,7 +6,7 @@ SUBLUE ürün sitesi. **Next.js 15 (App Router) + React 19**, JavaScript. Verita
 - **Canlı fiyat/stok**: sualtiscooter.com XML beslemeleri sunucuda 30 dakikada bir okunur (`instrumentation.js`, cron gerekmez). Fiyat doğrudan sayfanın HTML'ine yazılır, tarayıcıda ayrıca `/api/fiyat` ile tazelenir.
 - **"Stoğa girince haber ver"** formu: `/api/talep` → `data/talepler.csv` + SMTP e-posta.
 - **Etkileşimler** (renk seçimi, menü, arama, model bulucu, galeri, çerez onayı, Analytics): `public/assets/app.js`, sayfa yüklendikten sonra çalışır. React bileşenleri bu dosyanın beklediği sınıf adlarını üretir.
-- Eski statik sitenin `.html` adresleri (`/urunler/vapor.html`) yeni temiz adreslere (`/urunler/vapor`) **301** ile yönlenir; arama motoru sıralaması korunur.
+- Eski statik sitenin `.html` adresleri (`/vapor.html`, `/urunler/vapor.html`) sitede karşılığı varsa yeni temiz adreslere (`/vapor/`) **301** ile yönlenir (`next.config.mjs` → `redirects()`); karşılığı olmayanlar 404 verir. Arama motoru sıralaması korunur.
 
 ## Hızlı başlangıç
 
@@ -31,7 +31,7 @@ npm run build && npm start   # yayın modu
 | `app/api/fiyat/route.js` | Canlı fiyat/stok API'si |
 | `app/api/talep/route.js` | Stok bildirimi formu |
 | `app/saglik/route.js` | `/saglik` sağlık kontrolü |
-| `middleware.js` | `.html` → temiz adres (301), `.php` uyumluluğu |
+| `middleware.js` | www → sublue.com.tr, sonda `/` ve `?p=` kısa linkleri (301), `.php` uyumluluğu (eski adres yönlendirmeleri `next.config.mjs` içinde) |
 | `instrumentation.js` | Sunucu açılınca fiyat zamanlayıcısını başlatır |
 | `components/parcalar.jsx` | Ortak bileşenler: `Shell` (üst bar, menü, alt bilgi), `BuyBlock`, `Card`, `Player`, `NotifyForm` … |
 | `components/ikonlar.jsx` | SVG ikonlar, metne göre ikon seçimi |
