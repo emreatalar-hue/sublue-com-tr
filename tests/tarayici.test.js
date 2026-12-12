@@ -219,7 +219,7 @@ test('zor koşullar: localStorage kapalı, JS kapalı, hareket azaltma, açık/k
   await ctx.close();
   ctx = await browser.newContext({ reducedMotion: 'reduce' }); pg = await ctx.newPage(); await pg.goto(BASE + '/'); await ctx.close();
   const cases = [['2026-12-02T07:00:00Z', /açığız/, false], ['2026-12-02T13:30:00Z', /dk içinde/, false], ['2026-12-04T15:00:00Z', /Pazartesi/, true],
-    ['2026-12-05T09:00:00Z', /Pazartesi/, true], ['2026-11-30T05:00:00Z', /bugün/, true]];
+    ['2026-12-05T09:00:00Z', /Pazartesi/, true], ['2026-11-30T05:00:00Z', /bugün/, true], ['2026-12-02T06:30:00Z', /bugün 10\.00'da görüşmek üzere/, true], ['2026-12-05T13:54:00Z', /Pazartesi 10\.00'da görüşmek üzere/, true]];
   for (const [iso, exp, closed] of cases) {
     ctx = await browser.newContext();
     await ctx.addInitScript((T) => { const t = new Date(T).getTime(); const D = Date; class F extends D { constructor(...a) { if (a.length) super(...a); else super(t); } static now() { return t; } } window.Date = F; }, iso);

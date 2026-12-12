@@ -29,7 +29,7 @@ export default function BlogIndex() {
         <p className="gnone" hidden>Aramanızla eşleşen yazı bulunamadı.</p>
       </section>
       <section className="wrap sec">
-        <div className="svc wa-mod"><div><h2>Aradığınız cevabı bulamadınız mı?</h2><p>Hafta içi 09.00–17.00 arası WhatsApp&apos;tan sorularınızı yanıtlıyoruz.</p></div>
+        <div className="svc wa-mod"><div><h2>Aradığınız cevabı bulamadınız mı?</h2><p>Hafta içi 10.00–17.00 arası WhatsApp&apos;tan sorularınızı yanıtlıyoruz.</p></div>
           <a className="btn btn-wa" href={wa('Merhaba, SUBLUE ürünleri hakkında bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>
     </Shell>

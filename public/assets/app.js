@@ -430,17 +430,17 @@
     if (name) track(name, { label: (a.textContent || '').trim().slice(0, 60), page: location.pathname, url: a.href || '' });
   }, true);
 
-  /* --- şu an açık mıyız? (Europe/Istanbul, hafta içi 09-17) --- */
+  /* --- şu an açık mıyız? (Europe/Istanbul, hafta içi 10-17) --- */
   var openEl = document.querySelectorAll('[data-open]');
   if (openEl.length) {
     var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Istanbul' }));
     var d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
-    var open = d >= 1 && d <= 5 && m >= 540 && m < 1020;
+    var open = d >= 1 && d <= 5 && m >= 600 && m < 1020;
     var txt;
     if (open) { var left = 1020 - m; txt = 'Şu an açığız' + (left <= 60 ? ' · ' + left + ' dk içinde kapanıyoruz' : ''); }
     else {
-      var nd = (d === 5 && m >= 1020) || d === 6 ? 'Pazartesi' : d === 0 ? 'Pazartesi' : (m < 540 ? 'bugün' : 'yarın');
-      txt = 'Şu an kapalıyız · ' + nd + ' 09.00\'da açığız';
+      var nd = (d === 5 && m >= 1020) || d === 6 ? 'Pazartesi' : d === 0 ? 'Pazartesi' : (m < 600 ? 'bugün' : 'yarın');
+      txt = 'Şu an kapalıyız · ' + nd + ' 10.00\'da görüşmek üzere';
     }
     openEl.forEach(function (el) { el.textContent = txt; el.classList.add(open ? 'is-open' : 'is-closed'); el.hidden = false; });
   }
