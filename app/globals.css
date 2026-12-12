@@ -814,3 +814,10 @@ body.sb-on .ck.ck-mini{bottom:calc(var(--sbh,70px) + 8px)!important}
 @media(max-width:760px){body:has(.ck:not([hidden])) .totop{bottom:72px}}
 @media(max-width:760px){body.sb-on:has(.ck:not([hidden])) .totop,body.sb-on:has(.ck:not([hidden])) .wa-float{bottom:calc(var(--sbh,70px) + 64px)}}
 .nsold .btn{margin:6px 8px 0 0}
+
+/* Hakkımızda: metinler ortalı */
+.hakk{text-align:center}
+.sec.hakk>h1~.lead{text-align:center}
+.hakk>p,.hakk>.lead{max-width:860px;margin-left:auto;margin-right:auto}
+.hakk .ticks{display:inline-flex;flex-direction:column;align-items:flex-start;text-align:left;padding:0}
+.hakk .trust{text-align:left}

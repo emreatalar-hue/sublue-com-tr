@@ -12,7 +12,7 @@ export default function Hakkimizda() {
   return (
     <Shell cat={liveCatalog()}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Hakkımızda</nav>
-      <section className="wrap sec">
+      <section className="wrap sec hakk">
         <h1>Hakkımızda</h1>
         <p className="lead">Su altını herkes için erişilebilir kılan teknoloji; Türkiye garantisi ve yerinde destekle.</p>
         <h2>SUBLUE</h2>
