@@ -104,7 +104,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         <div className="wrap legal">
           <p><b>Bu site, SUBLUE Türkiye ithalatçısı Erke Marine&apos;in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b> Online satışlar sualtiscooter.com mağazamız üzerinden güvenli ödeme ile tamamlanır.</p>
           <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
-          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun tescilli markalarıdır. © {new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', year: 'numeric' }).format(new Date())} sublue.com.tr · Tüm hakları saklıdır.</p>
+          <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun tescilli markalarıdır. © 2027 sublue.com.tr · Tüm hakları saklıdır.</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
         <div className="ck ck-mini" role="dialog" aria-live="polite" aria-label="Çerez tercihleri" hidden>
