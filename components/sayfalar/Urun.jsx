@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, GUIDES, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, productGuides, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, StoreLinks, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, colorIndex, InlineScript, js, ext } from '@/components/parcalar';
@@ -35,7 +35,8 @@ export default function Urun({ slug }) {
     pld.offers = { '@type': 'AggregateOffer', priceCurrency: 'TRY', lowPrice: Math.min(...prices).toFixed(2), highPrice: Math.max(...prices).toFixed(2), offerCount: prices.length,
       availability: 'https://schema.org/' + (vs.some((v) => v.s) ? 'InStock' : 'OutOfStock'), url: `${SITE}/${p.slug}/` };
   }
-  const guides = GUIDES.filter((g) => (g.related || []).includes(p.slug)).slice(0, 3);
+  const allGuides = productGuides(p.slug); // yazıda ürün adı, bağlantısı ya da related'da geçen tüm yazılar
+  const guides = allGuides.slice(0, 6);
   const bc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
     ...(catPage(p.cat).startsWith('/#') ? [] : [{ '@type': 'ListItem', position: 2, name: catPageName(p.cat), item: SITE + catPage(p.cat).split('#')[0] }]),
@@ -103,7 +104,8 @@ export default function Urun({ slug }) {
       </section>
       {!p.notSold && <Yorumlar p={p} />}
       {!p.notSold && <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>}
-      {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
+      {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div>
+        {allGuides.length > guides.length && <p className="gmore"><a className="btn btn-alt" href="/blog/">Tüm yazılar →</a></p>}</section>}
       {rel.length > 0 && <section className="wrap sec"><h2>Aynı kategoride</h2><div className="grid">{rel.map((q) => <Card key={q.slug} p={q} cat={cat} />)}</div></section>}
       {!p.notSold && <section className="wrap sec reveal">
         <div className="svc"><div><h2><Ic n="shield" /> Servis ve teknik destek</h2><p>{short(p)} için bakım, onarım, yedek parça ve garanti işlemleri Türkiye ithalatçısı Erke Marine yetkili servisinde yapılır. Garanti süresi 2 yıldır.</p></div>

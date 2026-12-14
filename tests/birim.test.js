@@ -252,3 +252,29 @@ test('beslemeye yeni eklenen SUBLUE renk/paketi ilgili ürüne otomatik eklenir,
   assert.ok(!c.isIn(c.PM['navbow-plus']) && c.PRODUCTS.some((p) => p.slug === 'navbow-plus'), 'satın alma kutusu olmayan ürün (notSold) listelenir ama beslemede çıksa da satın alınamaz');
   assert.ok(c.VARIANTS.navbow.some((v) => v.pmu === 'pmu901'));
 });
+
+// =============== rehber yazısı → ürün eşleştirme
+test('yazıda geçen ürünler: ad, ek, uzun ad önceliği, bağlantı, aksesuar hariç', async () => {
+  const { guideProducts: gp, GUIDES, productGuides } = await import('../lib/site.js');
+  const eq = (html, exp, rel) => assert.deepStrictEqual(gp(`<p>${html}</p>`, rel), exp, html);
+  eq('SUBLUE VAPOR Pro ile dalış', ['vapor-pro']);
+  eq("VAPOR'un bataryası", ['vapor']);
+  eq('VAPOR Pro&#x27;nun hızı', ['vapor-pro']);
+  eq('Navbow+ ile', ['navbow-plus']);
+  eq("Navbow'un menzili", ['navbow']);
+  eq('Navbowx ve Vaporlar', []);
+  eq('WhiteShark MixPro ailesi', ['whiteshark-mixpro']);
+  eq('Mix ve MixPro', ['whiteshark-mixpro', 'sublue-mix']);
+  eq('BN Pro havuzda', ['bluenexus-pro']);
+  eq('BlueNexus Pro ve BlueNexus', ['bluenexus-pro', 'bluenexus']);
+  eq('<b>H1+</b> kılıfı ile çekim', ['h1-plus-waterproof']);
+  eq('<h1>Başlık</h1> H1 etiketi', []);
+  eq('Su Geçirmez Sırt Çantası ve Hızlı Şarj Cihazı', []);
+  eq('<a href="/hagul/">çocuk modeli</a>', ['hagul']);
+  eq('<a href="/su-gecirmez-canta/#renk">çanta</a>', ['su-gecirmez-canta']);
+  eq('metin', ['navbow'], ['navbow', 'yok-boyle-urun']);
+  for (const g of GUIDES) for (const s of g.related) assert.ok(g.products.includes(s), g.slug + ' ' + s);
+  const pg = productGuides('navbow');
+  const firstNon = pg.findIndex((g) => !g.related.includes('navbow'));
+  assert.ok(firstNon === -1 || pg.slice(firstNon).every((g) => !g.related.includes('navbow')), 'related önce');
+});

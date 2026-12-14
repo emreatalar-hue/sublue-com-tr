@@ -312,6 +312,7 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 /* ===== rehber ===== */
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.more-l{color:var(--sea,#0a6ebd);font-weight:700}
 .gcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gmore{text-align:center;margin-top:24px}
 .gcard{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(11,22,34,.08);transition:.2s;color:inherit}
 .gcard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(11,22,34,.14)}
 .gc-img{aspect-ratio:16/9;overflow:hidden;background:#0a4d8c}.gc-img img{width:100%;height:100%;object-fit:cover}
