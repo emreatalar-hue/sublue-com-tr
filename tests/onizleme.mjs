@@ -16,7 +16,9 @@ const req = (m) => require(require.resolve(m, { paths: [ROOT, ...NODE_PATHS] }))
 export async function bundle() {
   process.chdir(ROOT); // Next.js gibi: içerik proje kökünden okunur
   const esbuild = req('esbuild');
-  const out = path.join(ROOT, '.onizleme', 'giris.mjs');
+  // Süreç başına ayrı dosya: npm test dosyaları paralel çalışır; ortak dosya yeniden yazılırken
+  // başka bir süreç onu yarım/boş okuyup dışa aktarımsız modül alabiliyordu (renderRoute is not a function).
+  const out = path.join(ROOT, '.onizleme', `giris-${process.pid}.mjs`);
   const alias = { 'next/script': './tests/shim/next-script.jsx', 'next/navigation': './tests/shim/next-navigation.js', 'next/cache': './tests/shim/next-cache.js', 'next/server': './tests/shim/next-server.js' };
   await esbuild.build({
     entryPoints: [path.join(ROOT, 'tests', 'onizleme-giris.jsx')], outfile: out, bundle: true, platform: 'node', format: 'esm', target: 'node18',
@@ -27,7 +29,8 @@ export async function bundle() {
       b.onResolve({ filter: /^next\/(script|navigation|cache|server)$/ }, (a) => b.resolve(alias[a.path], { resolveDir: ROOT, kind: a.kind }));
     } }],
   });
-  return import(pathToFileURL(out).href + '?t=' + Date.now());
+  try { return await import(pathToFileURL(out).href + '?t=' + Date.now()); }
+  finally { fs.rmSync(out, { force: true }); }
 }
 
 /** Tüm sayfaları üretip bir klasöre yazar (yeni adres yapısı: /urunler/vapor → urunler/vapor/index.html) */
