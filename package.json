@@ -15,7 +15,8 @@
     "test": "node --test tests/icerik.test.js tests/birim.test.js tests/api.test.js",
     "test:render": "node tests/onizleme.mjs",
     "test:browser": "node --test --test-concurrency=1 tests/tarayici.test.js",
-    "test:all": "npm test && npm run test:render && npm run test:browser"
+    "test:all": "npm test && npm run test:render && npm run test:browser",
+    "tarihler": "node scripts/sayfa-tarihleri.mjs"
   },
   "dependencies": {
     "next": "^16.5.1",

@@ -4,7 +4,7 @@ import { meta } from '@/lib/meta';
 import { Shell, GuideCard } from '@/components/parcalar';
 
 export const revalidate = 600;
-export const metadata = meta('', '/author/sublue/', 'Sublue Türkiye Yazıları | Sublue Türkiye', 'Sublue Türkiye editör ekibinin su altı scooter, tatil, havuz ve aile yazıları.');
+export const metadata = meta('', '/author/sublue/', 'Sublue Türkiye Yazıları | Sublue Türkiye', 'Sublue Türkiye editör ekibinin su altı scooter, tatil, havuz ve aile yazıları.', { noindex: true });
 
 export default function Yazar() {
   return (

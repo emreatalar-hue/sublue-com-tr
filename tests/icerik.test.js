@@ -155,3 +155,19 @@ test('kategori sayfaları, karşılaştırma metni ve yönlendirmeler güvenli v
   }
   assert.deepStrictEqual(errs, []);
 });
+
+// =============== sitemap lastmod (content/sayfa-tarihleri.json)
+test('sayfa tarihleri güncel: sabit sayfa/ürün içeriği değişince "npm run tarihler" çalıştırılmış', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const os = await import('node:os');
+  const run = (env = {}) => spawnSync(process.execPath, [path.join(ROOT, 'scripts', 'sayfa-tarihleri.mjs'), '--kontrol'], { encoding: 'utf8', env: { ...process.env, ...env } });
+  const r = run();
+  assert.strictEqual(r.status, 0, r.stderr);
+  // eski özet → açıklayıcı hata
+  const j = C('sayfa-tarihleri.json'); j.sayfalar['/hakkimizda/'].ozet = 'eski';
+  const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'tarih-')), 't.json'); fs.writeFileSync(f, JSON.stringify(j));
+  const b = run({ SAYFA_TARIHLERI_DOSYA: f });
+  assert.strictEqual(b.status, 1);
+  assert.match(b.stderr, /\/hakkimizda\/.*\n[\s\S]*npm run tarihler çalıştırın/);
+  for (const [r2, v] of Object.entries(j.sayfalar)) assert.match(v.tarih, /^\d{4}-\d{2}-\d{2}$/, r2);
+});

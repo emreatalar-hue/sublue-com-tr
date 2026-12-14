@@ -1,6 +1,6 @@
 // Eski WordPress blog kategori adresleri (/category/<slug>/) korunur
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATS, wa } from '@/lib/site';
+import { GUIDES, GCATS, NOINDEX_PAGES, wa } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, GuideCard, ext } from '@/components/parcalar';
@@ -12,7 +12,7 @@ const find = (slug) => GCATS.find(([k]) => k === slug);
 
 export async function generateMetadata({ params }) {
   const c = find((await params).slug);
-  return c ? meta('', `/category/${c[0]}/`, `${c[1]} | Sublue Türkiye Blog`, `${c[1]}: su altı scooter rehberleri, kullanım önerileri ve SUBLUE ürün yazıları.`) : {};
+  return c ? meta('', `/category/${c[0]}/`, `${c[1]} | Sublue Türkiye Blog`, `${c[1]}: su altı scooter rehberleri, kullanım önerileri ve SUBLUE ürün yazıları.`, { noindex: NOINDEX_PAGES.has(`/category/${c[0]}/`) }) : {};
 }
 
 export default async function BlogKategori({ params }) {

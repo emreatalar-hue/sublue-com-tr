@@ -174,9 +174,21 @@ test('statik kontroller: tüm sayfalar, kırık link/anchor yok, tek h1, alt, JS
   for (const u of H.sitemap()) { const pth = new URL(u.url).pathname; if (!pages[pth.replace(/(.)\/$/, '$1')]) errs.push('sitemap: sayfa yok ' + pth); }
   fs.rmSync(OUT, { recursive: true, force: true });
   // yeni rehber yazısı eklendikçe sayfa sayısı artar (otomatik görev testleri bozmasın)
-  // NOT_SOLD (sitemap dışı bırakılan ürünler) şu an boş
-  const { NOT_SOLD } = await import('../lib/site.js');
-  assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1 + NOT_SOLD.size, 'sitemap + 404 + bilgi sayfaları');
+  // NOT_SOLD (sitemap dışı bırakılan ürünler) şu an boş; NOINDEX_PAGES: açık (200) ama "noindex, follow", sitemap dışı ince sayfalar
+  const { NOT_SOLD, NOINDEX_PAGES } = await import('../lib/site.js');
+  const smp = new Set(H.sitemap().map((u) => new URL(u.url).pathname));
+  for (const p of NOINDEX_PAGES) {
+    const src = pages[p.replace(/(.)\/$/, '$1')];
+    assert.ok(src, 'noindex sayfası açık olmalı: ' + p);
+    assert.match(src, /<meta name="robots" content="noindex, follow">/, p);
+    assert.ok(!smp.has(p), 'noindex sayfası sitemap dışında olmalı: ' + p);
+  }
+  for (const [p, src] of Object.entries(pages)) if (/name="robots" content="noindex/.test(src) && p !== '/404') assert.ok(NOINDEX_PAGES.has(p + '/'), 'beklenmeyen noindex: ' + p);
+  assert.strictEqual(Object.keys(pages).length, H.sitemap().length + 1 + NOT_SOLD.size + NOINDEX_PAGES.size, 'sitemap + 404 + bilgi sayfaları + noindex sayfalar');
+  // görsel sitemap: ürünlerde 1-5 mutlak, kendi sunucumuzdaki görsel
+  const { SLUGS } = await import('../lib/site.js');
+  for (const u of H.sitemap()) for (const im of u.images || []) assert.match(im, /^https:\/\/sublue\.com\.tr\/(img|wp-content)\//, u.url);
+  for (const s of SLUGS) { const e = H.sitemap().find((u) => u.url.endsWith(`/${s}/`)); assert.ok(e && e.images && e.images.length >= 1 && e.images.length <= 5, 'ürün görseli: ' + s); }
   assert.ok(Object.keys(pages).length >= 50);
   assert.ok(n > 2000, 'iç link sayısı ' + n);
   assert.deepStrictEqual(errs, []);

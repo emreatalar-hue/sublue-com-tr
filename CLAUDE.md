@@ -13,6 +13,7 @@
 - Tini, Altivs ve Swii ürün gamından çıkarıldı.
 - Navbow+ menü, kategoriler, karşılaştırma ve Google'da listelenmeye devam eder; sitede "Türkiye'de satılmıyor" ifadesi kullanılmaz.
 - Fiyatlar sualtiscooter.com'dan canlı gelir; sayfaya elle fiyat yazılmaz.
+- Sabit sayfa veya ürün içeriği değişince `npm run tarihler` çalıştırılır ve `content/sayfa-tarihleri.json` değişiklikle birlikte gönderilir (sitemap'teki son değişiklik tarihleri buradan gelir; `npm test` güncel değilse düşer).
 
 <!-- EKIP-MODU:BASLANGIC -->
 ## Ekip modu (Emre'nin kalıcı kuralı)

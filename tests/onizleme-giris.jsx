@@ -43,7 +43,7 @@ function headTags(m) {
   t.push(`<meta charset="utf-8">`, `<meta name="viewport" content="width=${viewport.width}, initial-scale=${viewport.initialScale}">`);
   if (m.title) t.push(`<title>${esc(m.title.absolute || m.title)}</title>`);
   if (m.description) t.push(`<meta name="description" content="${esc(m.description)}">`);
-  if (m.robots && m.robots.index === false) t.push('<meta name="robots" content="noindex">');
+  if (m.robots && m.robots.index === false) t.push(`<meta name="robots" content="noindex${m.robots.follow ? ', follow' : ''}">`);
   if (m.alternates && m.alternates.canonical) t.push(`<link rel="canonical" href="${esc(m.alternates.canonical)}">`);
   const og = m.openGraph;
   if (og) {
