@@ -44,19 +44,20 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 {
  "title": "Başlık (20–95 karakter, aranan ifadeyi içersin)",
  "desc": "Arama sonuçlarında görünecek açıklama (80–220 karakter)",
- "cat": "marka | baslangic | guvenlik | teknik | deneyim | havuz | satin | doga",
+ "cat": "content/rehber/_sira.json → categories listesindeki key değerlerinden biri",
  "mins": 7,
- "img": "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/<dosya>.jpg?width=1600",
+ "img": "<dosya>.jpg (bir ürünün imgs listesindeki dosya adı) veya https://cdn.shopify.com/s/files/1/0036/9203/6214/files/<dosya>.jpg?width=1600",
  "related": ["vapor", "navbow"],
  "videos": ["YouTubeID"],
  "date": "YYYY-AA-GG (bugünün tarihi, İstanbul saatiyle)"
 }
 -->
 ```
-- `img`: store.sublue.com'daki resmi fotoğraflardan konuya uyan, üzerinde yazı ya da kampanya etiketi olmayan, en az 1600 px genişliğinde bir fotoğraf.
+- `cat`: yalnızca `content/rehber/_sira.json` → `categories` içindeki `key` değerleri geçerlidir (test başka değeri reddeder): `uncategorized` (Su Altı Scooter Fiyatları), `en-iyi-su-alti-scooter-modelleri`, `su-alti-scooter-markalari`, `su-alti-scooter-ozellikleri`, `su-alti-scooter-nasil-kullanilir`, `su-alti-scooter-yorumlari`, `su-alti-scooter-aksesuarlari`, `su-alti-scooter-akusu`, `su-alti-scooter-hakkinda-bilmeniz-gereken-her-sey`, `yasam` (Yaşam & Tatil), `aile` (Aile & Çocuk), `havuz` (Havuz & Bahçe).
+- `img`: store.sublue.com'daki resmi fotoğraflardan konuya uyan, üzerinde yazı ya da kampanya etiketi olmayan, en az 1600 px genişliğinde bir fotoğraf. Tercihen bir ürünün `content/urunler.json` → `imgs` listesinde zaten bulunan dosya adı yazılır (ör. `AT9A8007.jpg`); yoksa izinli bir CDN adresi (cdn.shopify.com vb.).
 - `videos`: yalnızca ürünlerin `videos` listesinde zaten bulunan video kimlikleri (yeni video önce Görev B kurallarıyla ürüne eklenir).
 - Gövde: **900–1400 kelime**. Başta `<p class="lede">…</p>` özet paragrafı, en az **4 adet `<h2>`** ara başlık, kısa paragraflar, gerektiğinde `<ul>`, `<ol>` ve `<table>`. Önemli uyarılar için `<div class="tip"><b>İpucu:</b> …</div>`.
-- İç bağlantılar: ürünlere `../urunler/<slug>.html`, diğer rehberlere `<slug>.html` (bunlar otomatik olarak temiz adreslere çevrilir). En az 2 ürün ve 1 rehber bağlantısı ver.
+- İç bağlantılar kök adresli ve sonu `/` ile biter: ürünlere `/<ürün-slug>/` (ör. `/navbow/`), diğer rehberlere `/<rehber-slug>/`, sabit sayfalara `/karsilastirma/`, `/hangi-scooter/`, `/guvenlik/`, `/sss/`, `/iletisim/`, `/blog/` vb. `../urunler/<slug>.html` ya da `<slug>.html` biçimi test tarafından reddedilir. Dış bağlantılar `https://` ile başlar. En az 2 ürün ve 1 rehber bağlantısı ver.
 - Yasak: `<h1>`, `<script>`, `<iframe>`, `<style>`, `<form>`, satır içi olay öznitelikleri, yer tutucular ("[ürün adı]", "lorem ipsum").
 - Sona, okuru ilgili ürün sayfasına ya da WhatsApp'a yönlendiren tek cümlelik bir kapanış yaz (bağlantı vermeden de olabilir).
 - Dış kaynaktan bilgi aldıysan (ör. IATA kuralı) metinde kaynağı adıyla an ve bağlantı ver.
