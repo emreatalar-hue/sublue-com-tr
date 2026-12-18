@@ -14,11 +14,15 @@ const QUIZ = ['vapor-pro', 'vapor', 'navbow', 'whiteshark-mixpro', 'sublue-mix',
 const HOME = ['vapor', 'whiteshark-mixpro', 'navbow', 'hagul'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(path, type = 'text', deneme = 2) {
+async function get(path, type = 'text', deneme = 3) {
   let r;
-  try { r = await fetch(BASE + path + (path.includes('?') ? '&' : '?') + 'denetim=' + Date.now(), { headers: { 'User-Agent': 'sublue-fiyat-denetimi' }, redirect: 'follow' }); } catch (e) { r = { ok: false, status: e.message }; }
-  if (!r.ok) {   // geçici 502/ağ hatası: bir kez daha dene
-    if (deneme > 1) { await sleep(15000); return get(path, type, deneme - 1); }
+  try { r = await fetch(BASE + path + (path.includes('?') ? '&' : '?') + 'denetim=' + Date.now(), { headers: { 'User-Agent': 'sublue-fiyat-denetimi' }, redirect: 'follow' }); } catch (e) {
+    // "fetch failed" tek başına bilgi vermez; asıl ağ hatasını (ECONNRESET, UND_ERR_CONNECT_TIMEOUT, ENOTFOUND…) ekle
+    const c = e.cause || {};
+    r = { ok: false, status: e.message + (c.code || c.message ? ` (${c.code || c.message})` : '') };
+  }
+  if (!r.ok) {   // geçici 502/ağ hatası (GitHub sunucusundan anlık erişim kopması): 15 sn ve 30 sn arayla iki kez daha dene
+    if (deneme > 1) { console.log(`${path}: HTTP ${r.status}, yeniden deneniyor`); await sleep(deneme === 3 ? 15000 : 30000); return get(path, type, deneme - 1); }
     throw new Error(`${path} → HTTP ${r.status}`);
   }
   return type === 'json' ? r.json() : r.text();
