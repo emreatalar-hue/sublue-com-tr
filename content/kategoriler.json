@@ -39,6 +39,7 @@
     }
    ],
    "guides": [
+    "su-alti-scooter-ile-video-cekimi-kamera-montaji",
     "tekne-ve-yat-sahipleri-icin-su-alti-scooter-secimi",
     "su-alti-scooter-kiralamak-mi-satin-almak-mi",
     "su-alti-scooter-hizi-ne-anlama-gelir",
@@ -57,7 +58,10 @@
    "products": [
     "whiteshark-mini-h",
     "hetun-v-c"
-   ], "guides": ["su-alti-drone-rov-nedir-ne-ise-yarar"],
+   ],
+   "guides": [
+    "su-alti-drone-rov-nedir-ne-ise-yarar"
+   ],
    "intro": "<p>Su altı drone'ları (ROV), dalgıç indirmeden su altını canlı görüntüyle incelemenizi sağlar. Tekne gövdesi ve pervane kontrolü, balık çiftliği ağlarının izlenmesi, liman güvenliği, arama kurtarma ve araştırma gibi işlerde zaman ve maliyetten tasarruf ettirir.</p><p>SUBLUE'nun kablolu ROV'ları su altında kablosuz sinyalin zayıflığından etkilenmez; görüntü gecikmesiz ve stabildir. Kurumsal teklif ve uygulamalı tanıtım için bize WhatsApp'tan yazabilirsiniz.</p>",
    "faq": [
     {
@@ -79,7 +83,10 @@
     "h1-plus-waterproof",
     "h1-waterproof"
    ],
-   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi akıllı kılıflar telefonunuzu 10 metreye kadar korur, Bluetooth kumandayla dokunmatik ekrana gerek kalmadan çekim yapmanızı sağlar ve SublueGo uygulamasının yapay zekâ renk düzeltmesiyle su altında kaybolan renkleri geri getirir.</p>"
+   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi akıllı kılıflar telefonunuzu 10 metreye kadar korur, Bluetooth kumandayla dokunmatik ekrana gerek kalmadan çekim yapmanızı sağlar ve SublueGo uygulamasının yapay zekâ renk düzeltmesiyle su altında kaybolan renkleri geri getirir.</p>",
+   "guides": [
+    "su-alti-scooter-ile-video-cekimi-kamera-montaji"
+   ]
   },
   {
    "slug": "havuz-temizleme",
