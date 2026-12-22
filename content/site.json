@@ -35,7 +35,7 @@
    "name": "Su Altı Scooter",
    "domain": "sualtiscooter.com",
    "search": "https://www.sualtiscooter.com/arama?tip=1&word={q}",
-   "logo": "/wp-content/uploads/2025/03/SualtiScooter_Logo.svg",
+   "logo": "/assets/magaza/sualti.webp",
    "url": "https://www.sualtiscooter.com"
   },
   {
@@ -43,6 +43,7 @@
    "name": "Zentra",
    "domain": "zentra.com.tr",
    "search": "https://www.zentra.com.tr/arama?tip=1&word={q}",
+   "logo": "/assets/magaza/zentra.webp",
    "url": "https://www.zentra.com.tr"
   },
   {
@@ -50,6 +51,7 @@
    "name": "Peşinkaça",
    "domain": "pesinkaca.com",
    "search": "https://pesinkaca.com/arama?q={q}",
+   "logo": "/assets/magaza/pesinkaca.webp",
    "url": "https://pesinkaca.com"
   },
   {
@@ -57,7 +59,7 @@
    "name": "Batı Teknoloji",
    "domain": "batiteknoloji.com",
    "search": "https://www.batiteknoloji.com/arama?tip=1&word={q}",
-   "logo": "/wp-content/uploads/2024/09/batiteknoloji.svg",
+   "logo": "/assets/magaza/teknoloji.webp",
    "url": "https://www.batiteknoloji.com"
   },
   {
@@ -65,7 +67,7 @@
    "name": "Atalar Makina",
    "domain": "atalarmakina.com",
    "search": "https://magaza.atalarmakina.com/arama?tip=1&word={q}",
-   "logo": "/wp-content/uploads/2024/09/atalarmakina.svg",
+   "logo": "/assets/magaza/atalar.webp",
    "url": "https://magaza.atalarmakina.com"
   },
   {
@@ -73,7 +75,7 @@
    "name": "Batı Marine",
    "domain": "batimarine.com",
    "search": "https://batimarine.com/ara?controller=search&s={q}",
-   "logo": "/wp-content/uploads/2024/09/batimarine.svg",
+   "logo": "/assets/magaza/marine.webp",
    "url": "https://batimarine.com"
   }
  ],
