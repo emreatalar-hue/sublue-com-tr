@@ -7,7 +7,7 @@ import { GA_ID, SITE } from '@/lib/site';
 
 export const metadata = {
   metadataBase: new URL(SITE),
-  icons: { icon: [{ url: '/assets/favicon.svg', type: 'image/svg+xml' }], apple: '/assets/icon-192.png' },
+  icons: { icon: [{ url: '/assets/favicon.svg?v=2', type: 'image/svg+xml' }], apple: '/assets/icon-192.png?v=2' },
   manifest: '/manifest.webmanifest',
   // Google Search Console doğrulaması (isteğe bağlı; DNS ile doğrulandıysa gerekmez)
   ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION.trim() } } : {}),
