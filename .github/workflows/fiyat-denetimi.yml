@@ -1,0 +1,24 @@
+# Canlı sitede fiyat tutarlılığı denetimi: 30 dakikada bir.
+# Ürün sayfaları, ana sayfa, "Hangi scooter" testi ve kategori sayfası, sitenin sualtiscooter.com'dan aldığı canlı fiyatla
+# karşılaştırılır. Fark varsa sayfalar yeniden üretilir (SUBLUE_KEY tanımlıysa) ve tekrar denenir; düzelmezse iş akışı
+# kırmızı olur ve GitHub depo sahibine e-posta gönderir. (Sunucu da fiyat değişince sayfaları kendisi yeniler; bu, ikinci güvence.)
+#
+# İsteğe bağlı GitHub Secret: SUBLUE_KEY — Easypanel'deki SUBLUE_KEY ortam değişkeniyle aynı (en az 16 karakter).
+name: Fiyat denetimi
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: fiyat-denetimi, cancel-in-progress: true }
+jobs:
+  denetim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - name: Sayfalardaki fiyatlar canlı fiyatla aynı mı?
+        env: { SUBLUE_KEY: "${{ secrets.SUBLUE_KEY }}" }
+        run: node scripts/fiyat-denetimi.mjs

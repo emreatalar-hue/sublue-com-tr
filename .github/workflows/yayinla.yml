@@ -1,0 +1,128 @@
+# main dalına her gönderimde: bağımlılıklar → güvenlik denetimi → tüm testler → next build → Easypanel provası (Docker, 1024 MB).
+# Hepsi geçerse Easypanel'e "yeniden yayınla" sinyali gönderilir; Easypanel kodu GitHub'dan çekip Dockerfile ile derler ve yayınlar.
+# Testlerden biri düşerse sinyal gönderilmez, site önceki hâliyle çalışmaya devam eder.
+#
+# Gerekli GitHub Secret (Settings > Secrets and variables > Actions > New repository secret):
+#   EASYPANEL_DEPLOY_URL   Easypanel → servis → Dağıtımlar (Deployments) bölümündeki "Deploy Webhook" adresi
+# Önemli: Easypanel'de "Otomatik Dağıtım / Auto Deploy" KAPALI olmalı; aksi hâlde testler beklenmeden yayınlanır.
+name: Yayınla
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - run: if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      # bilinen güvenlik açığı: kritik seviyede yayın durur
+      - run: npm audit --omit=dev --audit-level=critical
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - run: npm run test:browser
+      - run: npm run build
+        env: { NO_PRICE_TIMER: "1" }
+      # canlıdaki komutun aynısıyla sunucuyu çalıştır ve gerçek isteklerle dene (derlenmiş site gerçekten yanıt veriyor mu?)
+      - name: Canlı sunucu denemesi (next start)
+        run: |
+          mkdir -p /tmp/veri
+          DATA_DIR=/tmp/veri SUBLUE_KEY=ci-anahtar-1234567890 PORT=3000 HOSTNAME=0.0.0.0 NODE_ENV=production node node_modules/next/dist/bin/next start -p 3000 -H 0.0.0.0 > /tmp/sunucu.log 2>&1 &
+          for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /vapor/ /blog/ /su-alti-scooter-akusu-ve-performans/ /su-alti-scooter/ /hangi-scooter/ /sss/ /sitemap.xml /assets/app.js /api/fiyat; do
+            for h in sublue.com.tr 127.0.0.1:3000; do
+              k=$(curl -s -o /tmp/yanit -w '%{http_code}' -H "Host: $h" -H "X-Forwarded-Proto: https" -H "X-Forwarded-For: 203.0.113.7" "http://127.0.0.1:3000$u")
+              echo "$k  Host=$h  $u"; [ "$k" = "200" ] || { hata=1; head -c 300 /tmp/yanit; echo; }
+            done
+          done
+          code=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: www.sublue.com.tr" http://127.0.0.1:3000/sss); echo "$code  www yönlendirmesi"; [ "$code" = "301" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000/?p=1355" | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "eski WordPress kısa linki → $loc"; [ "$loc" = "https://sublue.com.tr/vapor/" ] || hata=1
+          loc=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/vapor | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "sonda / olmayan adres → $loc"; [ "$loc" = "https://sublue.com.tr/vapor/" ] || hata=1
+          k=$(curl -s -o /dev/null -D - -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" http://127.0.0.1:3000/tini/ | tr -d '\r' | awk 'tolower($1)=="location:"{print $2}')
+          echo "kaldırılan ürün /tini/ → $k"; case "$k" in */su-alti-scooter/) ;; *) hata=1;; esac
+          # fiyat değişince yapılan sayfa yenilemesinden (revalidatePath) sonra da tüm sayfa türleri açılmalı
+          k=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:3000/api/fiyat?sayfalar=ci-anahtar-1234567890"); echo "$k  sayfa yenileme"; [ "$k" = "200" ] || hata=1
+          for tur in 1 2; do for u in / /vapor/ /su-alti-scooter/ /aksesuarlar/ /su-alti-scooter-akusu-ve-performans/ /hangi-scooter/; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000$u"); echo "$k  yenileme sonrası ($tur) $u"; [ "$k" = "200" ] || hata=1
+          done; sleep 2; done
+          k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" "http://127.0.0.1:3000/boyle-bir-sayfa-yok/"); echo "$k  tanımsız adres"; [ "$k" = "404" ] || hata=1
+          echo "----- sunucu çıktısı -----"; cat /tmp/sunucu.log
+          exit $hata
+  # Easypanel'in yapacağı derlemenin provası: aynı Dockerfile, 1024 MB bellek sınırı. Burada düşerse yayın sinyali gönderilmez.
+  easypanel-provasi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: next build 1024 MB sınırlı kapta (bellek yetmezse 137 ile düşer)
+        run: |
+          docker run --rm -m 1024m --memory-swap 1024m -v "$PWD":/src:ro node:22-bookworm-slim bash -ec '
+            mkdir /app && cd /src && tar --exclude=./node_modules --exclude=./.next --exclude=./.git -cf - . | tar -xf - -C /app && cd /app
+            npm ci --omit=dev --no-audit --no-fund > /dev/null
+            # derleme süreçlerinin gerçek belleği (RSS toplamı; dosya önbelleği hariç) 0,2 sn arayla ölçülür
+            ( set +e; tepe=0; while :; do t=0; for p in /proc/[0-9]*; do r=$(awk "/^VmRSS/{print \$2}" $p/status 2>/dev/null); t=$((t+${r:-0})); done; [ $t -gt $tepe ] && tepe=$t && echo $tepe > /tmp/tepe; sleep 0.2; done ) &
+            NEXT_TELEMETRY_DISABLED=1 NO_PRICE_TIMER=1 NODE_OPTIONS=--max-old-space-size=768 npm run build
+            echo "Derleme süreçlerinin tepe belleği: $(( $(cat /tmp/tepe 2>/dev/null || echo 0) / 1024 )) MB (sınır 1024 MB; kap dosya önbelleği dahil: $(( $(cat /sys/fs/cgroup/memory.peak 2>/dev/null || echo 0) / 1048576 )) MB)"'
+      - name: Dockerfile derlemesi (Easypanel'in yaptığının aynısı)
+        run: docker build --progress=plain -t sublue:prova .
+      - name: Görüntüyü 1024 MB sınırla çalıştır ve dene
+        run: |
+          docker run -d --name prova -m 1024m --memory-swap 1024m -p 3000:3000 sublue:prova
+          for i in $(seq 1 60); do curl -fs -o /dev/null http://127.0.0.1:3000/saglik && break; sleep 1; done
+          hata=0
+          for u in /saglik / /vapor/ /navbow-plus/ /blog/ /su-alti-scooter/ /hangi-scooter/ /sss/ /sitemap.xml /assets/app.js; do
+            k=$(curl -s -o /dev/null -w '%{http_code}' -H "Host: sublue.com.tr" -H "X-Forwarded-Proto: https" "http://127.0.0.1:3000$u"); echo "$k  $u"; [ "$k" = "200" ] || hata=1
+          done
+          docker stats --no-stream prova
+          oom=$(docker inspect -f '{{.State.OOMKilled}}' prova); echo "Bellek yetmezliğiyle kapandı mı: $oom"; [ "$oom" = "false" ] || hata=1
+          docker logs prova 2>&1 | tail -20
+          exit $hata
+  deploy:
+    needs: [test, easypanel-provasi]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # yayınlar sırayla yapılır (biri sürerken gelen sonraki bekler, iptal edilmez)
+    concurrency: { group: yayin, cancel-in-progress: false }
+    steps:
+      # Easypanel main'in en son hâlini derler: test edilen commit artık en son değilse yayını yeni çalışma yapar
+      - id: uc
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          head=$(gh api repos/${{ github.repository }}/commits/main --jq .sha)
+          if [ "$head" != "${{ github.sha }}" ]; then echo "::notice::main ilerledi; yayını en son commit'in test çalışması yapacak."; echo "atla=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Easypanel'e yayın sinyali
+        if: steps.uc.outputs.atla != '1'
+        env: { URL: "${{ secrets.EASYPANEL_DEPLOY_URL }}" }
+        run: |
+          if [ -z "$URL" ]; then echo "::warning::EASYPANEL_DEPLOY_URL tanımlı değil; testler geçti ama yayın tetiklenmedi."; exit 0; fi
+          # Easypanel bazen geç yanıt verir. Bağlantı hiç kurulmadıysa hemen yeniden denenir; kurulup yanıt gelmediyse
+          # istek ulaşmış olabilir: önce /saglik "basladi" değişti mi (site yeniden başladı mı) 3 dk izlenir, değişmediyse yeniden denenir.
+          # (Easypanel yeni sinyalde süren derlemeyi iptal ettiği için gereksiz ikinci sinyal gönderilmez.)
+          basladi() { curl -fs --max-time 5 "https://sublue.com.tr/saglik?t=$(date +%s)" | sed -n 's/.*"basladi":"\([^"]*\)".*/\1/p' || true; }
+          once=$(basladi); echo "Yayın öncesi sunucu başlama zamanı: ${once:-?}"
+          ok=0
+          for i in 1 2 3; do
+            set +e; w=$(curl -sS -X POST --connect-timeout 20 --max-time 120 -o /dev/null -w '%{http_code} %{time_pretransfer}' "$URL"); rc=$?; set -e
+            kod=${w%% *}; tc=${w#* }
+            if [ $rc -eq 0 ] && [ "${kod:0:1}" = 2 ]; then ok=1; echo "Easypanel yayını başlattı."; break; fi
+            if [ $rc -eq 0 ] && [ "${kod:0:1}" = 4 ]; then echo "::error::Easypanel tetikleyicisi HTTP $kod verdi (adres/anahtar yanlış olabilir)."; exit 1; fi
+            [ $rc -eq 0 ] && echo "::warning::Easypanel HTTP $kod verdi (sunucu tarafı geçici hata olabilir)"
+            [ $rc -ne 0 ] && echo "::warning::Easypanel yanıt vermedi (deneme $i/3, curl $rc, bağlantı süresi ${tc:-0})"
+            if [ "${tc:-0}" != "0.000000" ] && [ -n "$tc" ] && [ "$tc" != "0" ]; then
+              for k in $(seq 1 12); do sleep 15; simdi=$(basladi); if [ -n "$simdi" ] && [ "$simdi" != "$once" ]; then ok=1; break; fi; done
+              if [ $ok = 1 ]; then izlendi=1; echo "Sinyal ulaşmış: site yeniden başladı ($simdi)."; break; fi
+            fi
+            [ $i -lt 3 ] && sleep 30
+          done
+          [ "$ok" = 1 ] || { echo "::error::Easypanel'e yayın sinyali ulaşmadı; site önceki hâliyle çalışıyor. Easypanel'de Dağıt'a basılabilir."; exit 1; }
+          # Easypanel yeni bir sinyal gelince süren derlemeyi iptal eder ("context canceled"): sıradaki yayın, bu derleme bitene kadar bekler
+          [ "${izlendi:-0}" = 1 ] || { echo "Derlemenin bitmesi için 6 dakika bekleniyor (sıradaki yayın bundan sonra başlar)."; sleep 360; }

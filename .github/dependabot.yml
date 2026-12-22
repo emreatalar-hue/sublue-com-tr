@@ -1,0 +1,13 @@
+# GitHub geliştirme araçları ve Actions sürümleri için öneri (pull request) açar; testlerden geçerse birleştirin.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly, day: monday, time: "06:00", timezone: Europe/Istanbul }
+    open-pull-requests-limit: 5
+    # Next.js / React yamaları "Güvenlik güncellemesi" iş akışıyla her gün otomatik gelir; burada yalnızca geliştirme araçları
+    allow:
+      - dependency-type: development
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
