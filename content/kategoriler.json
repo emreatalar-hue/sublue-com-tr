@@ -16,12 +16,12 @@
     "hagul"
    ],
    "priceH2": "Güncel su altı scooter fiyatları",
-   "intro": "<p>Su altı scooter (sea scooter), sizi su altında yorulmadan ileri taşıyan, elle tutulan elektrikli bir itki cihazıdır. Şnorkelden tüplü dalışa, havuz keyfinden yat tatiline kadar her seviyede kullanıcı için bir SUBLUE modeli var. Aşağıda modelleri kullanım amacına göre grupladık; her birinin hız, kullanım süresi ve derinlik bilgisini ürün sayfasında bulabilirsiniz.</p><p>Emin olamadıysanız <a href=\"/hangi-scooter/\">30 saniyelik model seçim testimizi</a> çözün ya da modelleri <a href=\"/karsilastirma/\">yan yana karşılaştırın</a>. Tüm ürünler Türkiye ithalatçısı Erke Marine güvencesiyle 2 yıl garantilidir; tüm ürünler orijinal, açılmamış kapalı kutusunda teslim edilir.</p>",
+   "intro": "<p>Su altı scooter, elle tutulan ve sizi su altında palet çırpmadan ileri çeken elektrikli bir cihazdır. Havuzda çocukların kullandığı modelden tekneden açık denize çıkan modele kadar SUBLUE'nun yedi scooter'ı aşağıda kullanım amacına göre gruplandı. Hız, süre ve derinlik bilgisi her ürünün sayfasında.</p><p>Emin olamadıysanız <a href=\"/hangi-scooter/\">30 saniyelik model seçim testini</a> çözün ya da modelleri <a href=\"/karsilastirma/\">yan yana karşılaştırın</a>. Hepsi 2 yıl garantili ve açılmamış kutusunda teslim edilir.</p>",
    "sections": [
     {
      "id": "nasil-secilir",
      "h2": "Su altı scooter nasıl seçilir?",
-     "html": "<p><b>Nerede kullanacaksınız?</b> Havuz ve sakin koylar için Hagul EZ veya Mix yeterlidir. Açık deniz, akıntı ve tekne kullanımı için Vapor ya da VAPOR Pro'nun pompa-jet gücü fark yaratır. Tüplü dalış ve fotoğraf için sessiz ve hafif Navbow ailesi idealdir.</p><p><b>Kim kullanacak?</b> Ailece kullanımda tek tuşla çalışan MixPro herkesin hızla alıştığı modeldir. Çocuklar her zaman yetişkin gözetiminde, sığ ve sakin suda kullanmalıdır.</p><p><b>Seyahat edecek misiniz?</b> Uçak yolculuğunda batarya kapasitesi belirleyicidir: 160 Wh altındaki bataryalar havayolu onayıyla kabin bagajında taşınabilir (Navbow, MixPro, Mix). Vapor serisi kara ve deniz yolculukları içindir.</p>"
+     "html": "<p><b>Nerede kullanacaksınız?</b> Havuz ve sakin koylar için Hagul EZ veya Mix yeterlidir. Açık deniz, akıntı ve tekne kullanımı için pompa-jet itkili VAPOR ya da VAPOR Pro'ya bakın. Tüplü dalış ve fotoğraf için sessiz ve hafif Navbow ailesi uygundur.</p><p><b>Kim kullanacak?</b> Ailece kullanımda tek tuşla çalışan MixPro'ya herkes kısa sürede alışır. Çocuklar her zaman yetişkin gözetiminde, sığ ve sakin suda kullanmalıdır.</p><p><b>Seyahat edecek misiniz?</b> Uçak yolculuğunda batarya kapasitesi belirleyicidir: 160 Wh altındaki bataryalar (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi kara ve deniz yolculukları içindir.</p>"
     }
    ],
    "faq": [
@@ -35,7 +35,7 @@
     },
     {
      "q": "Garanti süresi nedir?",
-     "a": "Tüm SUBLUE ürünleri Türkiye ithalatçısı Erke Marine güvencesiyle 2 yıl garantilidir."
+     "a": "2 yıl. Ürünler garanti belgeli satılır; servis Türkiye ithalatçısı Erke Marine üzerinden yürütülür."
     }
    ],
    "guides": [
@@ -66,7 +66,7 @@
    "guides": [
     "su-alti-drone-rov-nedir-ne-ise-yarar"
    ],
-   "intro": "<p>Su altı drone'ları (ROV), dalgıç indirmeden su altını canlı görüntüyle incelemenizi sağlar. Tekne gövdesi ve pervane kontrolü, balık çiftliği ağlarının izlenmesi, liman güvenliği, arama kurtarma ve araştırma gibi işlerde zaman ve maliyetten tasarruf ettirir.</p><p>SUBLUE'nun kablolu ROV'ları su altında kablosuz sinyalin zayıflığından etkilenmez; görüntü gecikmesiz ve stabildir. Kurumsal teklif ve uygulamalı tanıtım için bize WhatsApp'tan yazabilirsiniz.</p>",
+   "intro": "<p>Su altı drone'ları (ROV), dalgıç indirmeden su altını canlı görüntüyle incelemenizi sağlar. Tekne gövdesi ve pervane kontrolü, balık çiftliği ağlarının izlenmesi, liman güvenliği, arama kurtarma ve araştırma gibi işlerde kullanılır.</p><p>SUBLUE'nun iki ROV'u da kabloyla çalışır; su altında kablosuz sinyal çabuk zayıfladığı için görüntü kabloyla gecikmesiz gelir. Kurumsal teklif ve uygulamalı tanıtım için bize WhatsApp'tan yazabilirsiniz.</p>",
    "faq": [
     {
      "q": "Su altı drone neden kablolu?",
@@ -87,7 +87,7 @@
     "h1-plus-waterproof",
     "h1-waterproof"
    ],
-   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi akıllı kılıflar telefonunuzu 10 metreye kadar korur, Bluetooth kumandayla dokunmatik ekrana gerek kalmadan çekim yapmanızı sağlar ve SublueGo uygulamasının yapay zekâ renk düzeltmesiyle su altında kaybolan renkleri geri getirir.</p>",
+   "intro": "<p>Telefonunuz zaten iyi bir kamera; eksik olan su altında kullanılabilmesi. SUBLUE H1 serisi kılıflar telefonu 10 metreye kadar korur. Su altında dokunmatik ekran çalışmadığı için çekimi Bluetooth kumandayla yaparsınız; SublueGo uygulaması su altında kaybolan renkleri geri getirir.</p><p><b>Hangisi?</b> Şnorkel ve tatil çekimi için H1. Derinlik ve su sıcaklığını görmek, bu verileri videoya eklemek istiyorsanız H1+.</p>",
    "guides": [
     "su-alti-scooter-ile-video-cekimi-kamera-montaji"
    ]
@@ -102,7 +102,7 @@
     "bluenexus"
    ],
    "priceH2": "Havuz robotu fiyatları",
-   "intro": "<p>Kablosuz akıllı havuz robotları havuz bakımını hafta sonu işi olmaktan çıkarır: suya bırakırsınız, robot havuzu tanır, rotasını planlar ve zemini, duvarları, su hattını temizler. Kablo olmadığı için dolanma ve prize uzatma derdi yoktur.</p><p><b>Hangisi?</b> 200 m²'ye kadar ev havuzları için BlueNexus; villa, site ve otel havuzları gibi 400 m²'ye kadar büyük alanlar ve tuzlu su havuzları için BlueNexus Pro (BN Pro).</p>",
+   "intro": "<p>Seçimi üç şey belirler: havuzun alanı, basamakların temizlenip temizlenmeyeceği ve suyun tuzlu olup olmadığı. İki robot da kablosuzdur, 0,4–3 m derinlikte çalışır ve vinil, fayans, beton ve fiberglas yüzeylerde zemini, duvarları ve su hattını temizler.</p><p><b>200 m²'ye kadar ev havuzu:</b> BlueNexus. Basamakları da temizler. <b>400 m²'ye kadar villa, site ya da otel havuzu, ya da tuzlu su:</b> BlueNexus Pro (BN Pro). Paletli tekerlekleri vardır, tuzlu suda opsiyonel karşı ağırlıkla çalışır; basamak temizliği için tasarlanmamıştır.</p>",
    "faq": [
     {
      "q": "Havuz robotu ne kadar sürede temizler?",
@@ -134,7 +134,7 @@
     "kaydirmaz-etiket"
    ],
    "accessories": true,
-   "intro": "<p>Scooter'ınızdan daha fazla verim almak için orijinal SUBLUE aksesuarları: daha uzun kullanım için yedek bataryalar, daha kısa bekleme için hızlı şarj cihazları, çekim için platform ve tutucular, taşıma için su geçirmez çantalar.</p>"
+   "intro": "<p>Orijinal SUBLUE aksesuarları. Suda daha uzun kalmak için yedek batarya, şarjı kısaltmak için hızlı şarj cihazı, çekim için kamera tablası ve tutucular, taşımak için su geçirmez çanta. Hangi aksesuarın scooter'ınıza uyduğunu her ürünün açıklamasında yazdık.</p>"
   }
  ]
 }

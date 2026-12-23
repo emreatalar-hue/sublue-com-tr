@@ -33,14 +33,14 @@ const Q = [
     ['giris', 'Giriş seviyesi', { hagul: 3, 'sublue-mix': 3 }],
     ['orta', 'Orta segment', { 'whiteshark-mixpro': 3, navbow: 2 }],
     ['ust', 'Üst segment', { vapor: 3, navbow: 2 }],
-    ['pro', 'En iyisi olsun', { 'vapor-pro': 4, vapor: 1 }]]],
+    ['pro', 'Bütçe sınırı yok', { 'vapor-pro': 4, vapor: 1 }]]],
 ];
 const WHY = {
   'vapor-pro': 'Serinin en güçlüsü: 12 km/sa, 249 N, iki bataryayla 120 dakika. Tekne ve açık deniz için.',
   vapor: 'Pompa-jet gücü, 10 km/sa hız ve 4,3 inç ekran. Akıntılı koylarda bile güçlü.',
-  navbow: 'Sessiz motorlu, hafif dalış ve fotoğraf scooter\'ı. 60 dakikaya kadar kullanım; batarya havayolu onayıyla kabinde taşınır.',
-  'whiteshark-mixpro': 'Ailenin ortak oyuncağı: iki hız, 60 dakika, telefon tutucu. Tatil bagajına sığar.',
-  'sublue-mix': 'Kolay kullanımlı, hafif ve renkli başlangıç modeli. Havuz ve koylar için ideal.',
+  navbow: 'Sessiz motorlu, hafif dalış ve fotoğraf scooter\'ı. 60 dakikaya kadar kullanım; batarya kabinde taşınabilir, izin havayolunun kuralına bağlıdır.',
+  'whiteshark-mixpro': 'Ailece kullanılan iki hızlı scooter; aralıklı kullanımda 60 dakikaya kadar gider. Telefon tutucu kutuda, tatil bagajına sığar.',
+  'sublue-mix': 'Tek hızlı, 3,5 kg\'lık başlangıç modeli. Havuzda ve sakin koylarda kullanılır.',
   hagul: 'Çift tetikli güvenli kontrol; bırakınca durur. İlk scooter ve havuz keyfi için.',
 };
 
@@ -54,10 +54,12 @@ export default function Test() {
     D[s] = { n: p.name, u: `/${s}/`, i: img(p.card, 480), w: WHY[s], f: ps.length ? tl(Math.min(...ps)) : '', s: cat.isIn(p) };
   }
   const QS = Q.map(([q, k, os]) => [q, k, os.map(([v, l, sc]) => [v, l, sc])]);
-  const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
-    { '@type': 'Question', name: 'Yeni başlayanlar için hangi su altı scooter uygun?', acceptedAnswer: { '@type': 'Answer', text: 'Havuz ve sakin sularda Hagul EZ veya WhiteShark Mix, ailece kullanımda WhiteShark MixPro en kolay alışılan modellerdir.' } },
-    { '@type': 'Question', name: 'En güçlü SUBLUE su altı scooter hangisi?', acceptedAnswer: { '@type': 'Answer', text: 'VAPOR Pro: 12 km/sa hız, 249 N itki ve kutudan çıkan iki bataryayla 120 dakikaya kadar kullanım.' } },
-    { '@type': 'Question', name: 'Uçakla taşınabilen su altı scooter hangisi?', acceptedAnswer: { '@type': 'Answer', text: '160 Wh altı bataryalı modeller (Navbow, MixPro, Mix) havayolu onayıyla kabin bagajında taşınabilir; bataryası 100 Wh altında olan Hagul EZ için genellikle onay gerekmez. VAPOR serisi uçakla taşınamaz. Uçuştan önce havayolunuza danışın.' } }] };
+  // Bu sorular sayfada da görünür (görünmeyen FAQ işaretlemesi Google'da yok sayılabilir)
+  const SORULAR = [
+    ['Yeni başlayanlar için hangi su altı scooter uygun?', 'Havuz ve sakin sularda Hagul EZ veya WhiteShark Mix, ailece kullanımda WhiteShark MixPro en kolay alışılan modellerdir.'],
+    ['En güçlü SUBLUE su altı scooter hangisi?', 'VAPOR Pro: 12 km/sa hız, 249 N itki ve kutudan çıkan iki bataryayla 120 dakikaya kadar kullanım.'],
+    ['Uçakla taşınabilen su altı scooter hangisi?', '160 Wh altı bataryalı modeller (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi uçakla taşınamaz. Uçuştan önce havayolunuza sorun.']];
+  const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: SORULAR.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   return (
     <Shell cat={cat} waMsg="Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum.">
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Hangi Scooter Bana Uygun?</nav>
@@ -79,8 +81,12 @@ export default function Test() {
           <div className="btns"><button type="button" className="btn btn-alt qz-again">Testi yeniden çöz</button>
             <a className="btn btn-wa qz-wa" href={wa('Merhaba, testte bana önerilen model hakkında bilgi almak istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a>
             <a className="btn btn-alt" href="/karsilastirma/">Modelleri Karşılaştır</a></div>
-          <p className="muted"><small>Öneriler kullanım amacına göre genel bir yönlendirmedir. Karar vermeden önce mağazamıza uğrayabilir ya da WhatsApp'tan danışabilirsiniz. Tüm ürünler orijinal, açılmamış kapalı kutusunda teslim edilir.</small></p>
+          <p className="muted"><small>Öneriler kullanım amacına göre genel bir yönlendirmedir. Karar vermeden önce mağazamıza uğrayabilir ya da WhatsApp'tan danışabilirsiniz.</small></p>
         </div>
+      </section>
+      <section className="wrap sec narrow full pfaq" aria-labelledby="qfaq-h">
+        <h2 id="qfaq-h">Sık sorulan sorular</h2>
+        {SORULAR.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
       </section>
       <InlineScript code={`window.QZ=${js({ q: QS, d: D })};(function(){var Z=window.QZ,r=document.getElementById('quiz');if(!r)return;var st=r.querySelectorAll('.qz-step'),bar=r.querySelector('.qz-bar i'),res=r.querySelector('.qz-res'),A=[];
 function show(i){st.forEach(function(s,j){s.hidden=j!==i});res.hidden=i<st.length;bar.style.width=(Math.min(i,st.length)/st.length*100)+'%';}

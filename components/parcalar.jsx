@@ -81,9 +81,9 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         <div className="wrap ftr-in">
           <div className="ftr-about">
             <div className="logo"><Logo /></div>
-            <p><b>SUBLUE Türkiye</b>, dünyanın önde gelen su altı teknolojisi markası SUBLUE&apos;nun Türkiye sitesidir. Su altı scooter&apos;ları (sea scooter), su altı drone&apos;ları, akıllı su geçirmez telefon kılıfları ve kablosuz havuz robotları burada Türkçe bilgi, güncel fiyat ve stok durumuyla.</p>
-            <p>Tüm ürünler Türkiye ithalatçısı <a href={SITECFG.importer.url} {...ext}>{SITECFG.importer.name}</a> güvencesiyle <b>2 yıl garantilidir</b>; bakım, yedek parça ve onarım yetkili servis tarafından yapılır. Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoya verilir.</p>
-            <p><b>Mağazamıza davetlisiniz.</b> Model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz. Tüm ürünler orijinal, açılmamış kapalı kutusunda teslim edilir.</p>
+            <p><b>SUBLUE Türkiye</b> olarak SUBLUE ürünlerini İzmir Bayraklı&apos;daki mağazamızdan Türkiye&apos;nin her yerine gönderiyoruz. Su altı scooter&apos;ları, su altı drone&apos;ları, su geçirmez telefon kılıfları ve kablosuz havuz robotlarının Türkçe bilgisi, güncel fiyatı ve stok durumu burada.</p>
+            <p>Ürünler <b>2 yıl garantilidir</b>; bakım, yedek parça ve onarım Türkiye ithalatçısı <a href={SITECFG.importer.url} {...ext}>{SITECFG.importer.name}</a>&apos;in yetkili servisinde yapılır. Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoya verilir.</p>
+            <p><b>Mağazaya gelmek isterseniz</b> önceden WhatsApp&apos;tan haber verin; model seçiminde ve kullanımda yüz yüze yardımcı oluruz.</p>
             <p className="fc">{CONTACT.adres}<br />Tel: <a href={`tel:${CONTACT.tel_href}`}>{CONTACT.tel}</a><br />WhatsApp: <a href={waLink} {...ext}>{CONTACT.gsm}</a><br /><Email /><br />{CONTACT.saat}</p>
           </div>
           <div><h4>Ürünler</h4>{cat.PRODUCTS.filter((p) => p.cat !== 'aksesuar').map((p) => <a key={p.slug} href={`/${p.slug}/`}>{short(p)}</a>)}</div>
@@ -127,12 +127,14 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
   );
 }
 
-export function Trust({ stok = true }) {
+// ozet: ürün sayfasının alt satın alma bölümü (kutu bilgisi üstte bir kez yazılır); garanti: ürün sayfasında garanti rozeti zaten var
+export function Trust({ stok = true, ozet = false, garanti = true }) {
+  if (ozet && !stok) return null;
   return (
     <ul className="trust">
       {stok && <li><Truck /><span>Hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoda</span></li>}
-      <li><Pin /><span>{DISTRICTS} <a href="/iletisim/">Yol tarifi</a></span></li>
-      <li><Shield /><span>2 yıl garanti · Türkiye ithalatçısı Erke Marine güvencesi</span></li>
+      {!ozet && <li><Pin /><span>{DISTRICTS} <a href="/iletisim/">Yol tarifi</a></span></li>}
+      {!ozet && garanti && <li><Shield /><span>2 yıl garanti · Türkiye ithalatçısı Erke Marine güvencesi</span></li>}
     </ul>
   );
 }
@@ -163,7 +165,7 @@ export function colorIndex(p, name) {
 }
 
 /** Renk/paket seçimi + fiyat + stok + satın al / WhatsApp */
-export function BuyBlock({ p, cat }) {
+export function BuyBlock({ p, cat, ozet = false }) {
   const vs = cat.VARIANTS[p.slug];
   if (vs) {
     const cur = vs.find((v) => v.s) || vs[0];
@@ -190,7 +192,7 @@ export function BuyBlock({ p, cat }) {
         </div>
         <div className={`stock ${ins ? 'in' : 'out'} vstock`}>● {ins ? 'Stokta' : 'Bu renk şu an stokta yok'}</div><div className="vqty" hidden />
         <p className="oos voos" hidden={ins}>Bu renk şu an stokta yok; başka bir renk seçebilir ya da talep bırakabilirsiniz.</p>
-        <Trust />
+        <Trust ozet={ozet} garanti={false} />
         <div className="btns">
           <a className="btn vbuy" href={cur.u} {...ext} data-ev="buy_click">{ins ? 'Satın Al' : "sualtiscooter.com'da Gör"}</a>
           <a className="btn btn-wa vwa" href={wa(qwa)} {...ext} data-ev="whatsapp_click">{ins ? "WhatsApp'tan Sor" : "WhatsApp'tan Talep Et"}</a>
@@ -205,10 +207,10 @@ export function BuyBlock({ p, cat }) {
     return (
       <>
         <div className="oosb">
-          <p className="oos">{p.cat === 'drone' ? 'Kurumsal ve bireysel kullanım için konfigürasyonunuza göre fiyat teklifi hazırlıyoruz.' : 'Güncel fiyat ve stok bilgisi için bize yazın; aynı gün dönüş yapıyoruz.'}</p>
+          <p className="oos">{p.cat === 'drone' ? 'Kurumsal ve bireysel kullanım için ihtiyacınıza göre fiyat teklifi hazırlıyoruz.' : 'Güncel fiyat ve stok bilgisi için bize yazın; aynı gün dönüş yapıyoruz.'}</p>
           <div className="btns"><a className="btn btn-wa" href={wa(q3)} {...ext} data-ev="whatsapp_click">{p.cat === 'drone' ? "WhatsApp'tan Teklif Al" : "WhatsApp'tan Sor"}</a></div>
         </div>
-        <Trust stok={false} />
+        <Trust stok={false} ozet={ozet} garanti={false} />
       </>
     );
   }
@@ -219,7 +221,7 @@ export function BuyBlock({ p, cat }) {
         <div className="stock out">● Stokta yok</div><p className="oos">{OOS_TXT}</p>
         <div className="btns"><a className="btn btn-wa" href={wa(q2)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Talep Et</a></div>
       </div>
-      <Trust stok={false} /><NotifyForm p={p} />
+      <Trust stok={false} ozet={ozet} garanti={false} /><NotifyForm p={p} />
     </>
   );
 }
@@ -400,7 +402,7 @@ export function ScooterBanner({ p }) {
   return (
     <a className="sbanner" href="/su-alti-scooter/" aria-label="SUBLUE su altı scooter modellerini inceleyin">
       <img src={img(u, 2400)} srcSet={srcset(u)} sizes="100vw" alt="SUBLUE su altı scooter ile su altında" loading="lazy" decoding="async" />
-      <span className="sb-in"><small>SUBLUE Su Altı Scooter</small><b>Denizi yüzerek değil, uçarak keşfedin</b><span className="btn">Modelleri İncele →</span></span>
+      <span className="sb-in"><small>SUBLUE Su Altı Scooter</small><b>VAPOR Pro&apos;dan Hagul EZ&apos;ye tüm scooter modelleri</b><span className="btn">Modelleri İncele →</span></span>
     </a>
   );
 }

@@ -249,6 +249,10 @@
     document.addEventListener('keydown', function (ev) { if (ev.key === '/' && sr.hidden && !ev.ctrlKey && !ev.metaKey && !ev.altKey && !/input|textarea|select/i.test(ev.target.tagName) && !ev.target.isContentEditable) { ev.preventDefault(); openS(); } });
   }
 
+  // --- Ürün tanıtımı (telefonda kısaltılmış, globals.css → .pint-t): metin sığıyorsa "Devamını oku" gizlenir
+  var pint = document.querySelector('.phead .pint'), pmore = document.querySelector('.phead .pint-more');
+  if (pint && pmore) { var pfit = function () { if (!document.getElementById('pint-t').checked) pmore.classList.toggle('fit', pint.scrollHeight <= pint.clientHeight + 4); }; pfit(); window.addEventListener('resize', pfit); }
+
   // --- Ürün sekmeleri
   var tb = document.querySelector('.tabbar');
   if (tb) {
@@ -260,13 +264,17 @@
       tb.querySelectorAll('button').forEach(function (b) { var on = b.dataset.t === k; b.id = 'tab-' + b.dataset.t; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); b.setAttribute('aria-controls', 't-' + b.dataset.t); b.tabIndex = on ? 0 : -1; });
       panes.forEach(function (p) { p.classList.toggle('on', p.dataset.t === k); });
     };
-    tb.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { showT(b.dataset.t); }); });
+    // dar ekranda sekme çubuğu yatay kayar: seçilen sekme görünür alana getirilir, kenar gölgesi kalan sekmeleri gösterir
+    var tbFit = function (b) { if (tb.scrollWidth <= tb.clientWidth || !b) return; var l = b.offsetLeft - tb.offsetLeft, r = l + b.offsetWidth; if (l < tb.scrollLeft + 24) tb.scrollLeft = Math.max(0, l - 24); else if (r > tb.scrollLeft + tb.clientWidth - 24) tb.scrollLeft = r - tb.clientWidth + 24; };
+    var tbEdge = function () { var m = tb.scrollWidth - tb.clientWidth; tb.classList.toggle('tb-l', m > 2 && tb.scrollLeft > 2); tb.classList.toggle('tb-r', m > 2 && tb.scrollLeft < m - 2); };
+    tb.addEventListener('scroll', tbEdge, { passive: true }); window.addEventListener('resize', tbEdge);
+    tb.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { showT(b.dataset.t); tbFit(b); }); });
     tb.addEventListener('keydown', function (e) {
       var bs = [].slice.call(tb.querySelectorAll('button')), i = bs.indexOf(document.activeElement); if (i < 0) return;
       var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? bs.length - 1 : null; if (j === null) return;
-      e.preventDefault(); j = (j + bs.length) % bs.length; bs[j].focus(); showT(bs[j].dataset.t);
+      e.preventDefault(); j = (j + bs.length) % bs.length; bs[j].focus(); showT(bs[j].dataset.t); tbFit(bs[j]);
     });
-    showT((location.hash.match(/^#t-(\w+)/) || [])[1] || 'ozellik');
+    showT((location.hash.match(/^#t-(\w+)/) || [])[1] || 'ozellik'); tbFit(tb.querySelector('button.on')); tbEdge();
   }
 
   // --- Video listesi
@@ -345,8 +353,11 @@
     ckEl.querySelector('.ck-all').addEventListener('click', function () { setConsent('all'); });
     ckEl.querySelector('.ck-nec').addEventListener('click', function () { setConsent('necessary'); });
     if (!consent) ckEl.hidden = false;
+    // şeridin yüksekliği: sayfa altı boşluğu ve yüzen düğmeler buna göre kayar (globals.css → --ckh)
+    var ckH = function () { if (!ckEl.hidden) document.documentElement.style.setProperty('--ckh', ckEl.offsetHeight + 'px'); };
+    ckH(); window.addEventListener('resize', ckH);
   }
-  document.querySelectorAll('.ck-open').forEach(function (b) { b.addEventListener('click', function () { if (ckEl) { ckEl.hidden = false; var f = ckEl.querySelector(consent === 'all' ? '.ck-nec' : '.ck-all'); if (f) f.focus(); } }); });
+  document.querySelectorAll('.ck-open').forEach(function (b) { b.addEventListener('click', function () { if (ckEl) { ckEl.hidden = false; document.documentElement.style.setProperty('--ckh', ckEl.offsetHeight + 'px'); var f = ckEl.querySelector(consent === 'all' ? '.ck-nec' : '.ck-all'); if (f) f.focus(); } }); });
   if (consent === 'all') loadExternal(); else if (consent === 'necessary') document.querySelectorAll('.map').forEach(function (m) { m.classList.add('blocked'); });
 
   // --- SSS arama ve kategori

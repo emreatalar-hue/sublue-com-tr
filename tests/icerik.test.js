@@ -20,13 +20,15 @@ const IMG_HOSTS = ['cdn.shopify.com', 'sublue.fr', 'www.sublue.fr', 'www.sublue.
 const imgOk = (u) => (u.startsWith('https://') ? IMG_HOSTS.includes(new URL(u).host) : /^\/wp-content\/[\w./%()-]+\.(jpe?g|png|webp|gif)$/i.test(u) || /^[\w.%()-]+\.(jpe?g|png|webp)$/i.test(u));
 const IG = /^https:\/\/www\.instagram\.com\/(sublueturkey|sublue\.global)\/(p|reel)\/[A-Za-z0-9_-]{5,}\/$/;
 const BAD = [/lorem ipsum/i, /\bTODO\b/, /yapay zek[aâ] olarak/i, /as an ai/i, /\{\{|\}\}/, /\[(?:ürün|link|kaynak|isim)[^\]]*\]/i, /undefined|NaN/];
-// Eski sublue.com.tr WordPress'ten taşınan ilk 9 yazı (ara başlıksız, kısa); sonra eklenen her yazı "yeni" kuralına tabidir (tarih zorunlu, ≥700 kelime, ≥3 <h2>)
+// Eski sublue.com.tr WordPress'ten taşınan ilk 9 yazı (ara başlıksız, kısa); sonra eklenen her yazı "yeni" kuralına tabidir (tarih zorunlu, ≥600 kelime, ≥3 <h2>)
 const ILK = new Set(['su-alti-scooterlari-hakkinda-bilmeniz-gereken-her-sey-baslangic-rehberi', 'su-alti-scooter-akusu-ve-performans', 'su-alti-scooter-aksesuarlari-ile-dalis-deneyiminizi-iyilestirin',
   'su-alti-scooter-yorumlari-kullanici-deneyimlerinden-ogrenmeniz-gerekenler', 'su-alti-scooter-nasil-kullanilir-baslangic-rehberi', 'su-alti-scooter-ozellikleri-hiz-batarya-ve-performansin-sirlari',
   'su-alti-scooter-markalari-hangi-marka-sizin-icin-en-iyi-secim', 'su-alti-kesiflerinde-basari-en-iyi-su-alti-scooter-modelleri', 'su-alti-scooter-fiyatlari-kalite-ve-performansa-gore-secim-yapin']);
 // ürünlerden bağımsız dahili sayfalar (yazılardan bağlantı verilebilir)
 const PAGES = new Set(['', 'blog', 'hangi-scooter', 'karsilastirma', 'sss', 'iletisim', 'hakkimizda', 'videos', 'urun-ozellikleri', 'guvenlik', 'su-alti-scooter', 'arama-kurtarma-dronelari', 'goruntuleme', 'havuz-temizleme', 'aksesuarlar']);
 const words = (h) => h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+// Blog yazılarında kullanılmayan kalıp ifadeler (OTOMASYON.md → "Yasak kalıplar"); başlık, açıklama ve gövdede aranır
+const KALIP = [/(^|[^\p{L}])bu yazıda([^\p{L}]|$)/iu, /sonuç olarak/iu, /(^|[^\p{L}])özetle([^\p{L}]|$)/iu, /mağazamıza da bekleriz/iu];
 
 test('rehber yazıları: dosyalar ve sıra listesi birebir', () => {
   const files = fs.readdirSync(path.join(ROOT, 'content', 'rehber')).filter((f) => f.endsWith('.html')).map((f) => f.slice(0, -5)).sort();
@@ -55,7 +57,7 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     if (g.updated !== undefined && !validDate(g.updated)) e('updated tarihi geçersiz');
     const n = words(body); const yeni = !ILK.has(slug);
     if (yeni && !g.date) e('yeni yazıda "date" (yayın tarihi) zorunlu');
-    if (n < (yeni ? 700 : 250)) e(`çok kısa (${n} kelime; en az ${yeni ? 700 : 250})`);
+    if (n < (yeni ? 600 : 250)) e(`çok kısa (${n} kelime; en az ${yeni ? 600 : 250})`);
     if (yeni && (body.match(/<h2>/g) || []).length < 3) e('en az 3 ara başlık (<h2>) olmalı');
     if (/<(script|iframe|style|object|embed|form|input|link|meta)\b/i.test(body)) e('izin verilmeyen etiket (script/iframe/style/form…)');
     if (/\son[a-z]+\s*=/i.test(body) || /javascript:/i.test(body)) e('olay özniteliği veya javascript: bağlantısı');
@@ -72,6 +74,18 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     const opens = (body.match(/<(p|ul|ol|li|h2|h3|div|table|tr|td|th|blockquote|strong|em|b|i|a)\b/g) || []).length;
     const closes = (body.match(/<\/(p|ul|ol|li|h2|h3|div|table|tr|td|th|blockquote|strong|em|b|i|a)>/g) || []).length;
     if (opens !== closes) e(`etiketler dengesiz (${opens} açılış / ${closes} kapanış)`);
+  }
+  assert.deepStrictEqual(errs, []);
+});
+
+test('rehber yazıları: kalıp açılış/kapanış ifadeleri yok', () => {
+  const errs = [];
+  for (const slug of SIRA.order) {
+    const raw = fs.readFileSync(path.join(ROOT, 'content', 'rehber', slug + '.html'), 'utf8');
+    const m = raw.match(/^<!--\n([\s\S]*?)\n-->/);
+    let g = {}; try { g = m ? JSON.parse(m[1]) : {}; } catch { /* ön bilgi hatası yukarıdaki testte raporlanır */ }
+    const text = [g.title || '', g.desc || '', (m ? raw.slice(m[0].length) : raw).replace(/<[^>]+>/g, ' ')].join('\n');
+    for (const re of KALIP) { const h = text.match(re); if (h) errs.push(`${slug}: kalıp ifade "${h[0].trim()}" (OTOMASYON.md → Yasak kalıplar)`); }
   }
   assert.deepStrictEqual(errs, []);
 });

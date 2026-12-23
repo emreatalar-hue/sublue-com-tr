@@ -5,7 +5,7 @@ import { Shell, GuideCard, ext } from '@/components/parcalar';
 
 export const revalidate = 600;
 export const metadata = meta('', '/blog/', 'Blog | Sublue Türkiye',
-  'Su altı scooter rehberleri, tatil ve koy önerileri, havuz bakımı, aileyle su keyfi ve SUBLUE ürün yazıları. Her gün yeni yazı.');
+  'Su altı scooter rehberleri, tatil ve koy önerileri, havuz robotu bakımı, çocuklarla kullanım ve SUBLUE modelleri üzerine yazılar.');
 
 export default function BlogIndex() {
   return (
@@ -14,7 +14,7 @@ export default function BlogIndex() {
         <div className="wrap">
           <nav className="bc"><a href="/">Ana Sayfa</a> › <span>Blog</span></nav>
           <h1>Sublue Türkiye Blog</h1>
-          <p>Su altı scooter rehberleri, tatil ve koy önerileri, havuz bakımı, aileyle su keyfi: {GUIDES.length} yazı, her gün yeni bir konu.</p>
+          <p>Scooter seçimi, bakım, seyahat, havuz robotları ve çocuklarla kullanım üzerine {GUIDES.length} yazı.</p>
         </div>
       </section>
       <section className="wrap sec">
@@ -29,7 +29,7 @@ export default function BlogIndex() {
         <p className="gnone" hidden>Aramanızla eşleşen yazı bulunamadı.</p>
       </section>
       <section className="wrap sec">
-        <div className="svc wa-mod"><div><h2>Aradığınız cevabı bulamadınız mı?</h2><p>Hafta içi 10.00–17.00 arası WhatsApp&apos;tan sorularınızı yanıtlıyoruz.</p></div>
+        <div className="svc wa-mod"><div><h2>Sorunuzu doğrudan yazın</h2><p>Hafta içi 10.00–17.00 arası WhatsApp&apos;tan dönüyoruz.</p></div>
           <a className="btn btn-wa" href={wa('Merhaba, SUBLUE ürünleri hakkında bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>
     </Shell>

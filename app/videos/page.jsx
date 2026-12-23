@@ -14,7 +14,7 @@ export default function Videolar() {
     <Shell cat={cat}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Videolar</nav>
       <section className="wrap sec"><h1>Videolar</h1>
-        <p className="lead">Tanıtım filmleri, kullanıcı incelemeleri ve Türkiye&apos;de çekilen denemeler. Videolar siz oynatınca, çerezsiz modda açılır. Daha fazlası için <a href={INSTAGRAM} {...ext}>@{IG_HANDLE}</a>.</p></section>
+        <p className="lead">Tanıtım filmleri, kullanıcı incelemeleri ve Türkçe videolar. Videolar siz oynatınca çerezsiz modda açılır. Daha fazlası için <a href={INSTAGRAM} {...ext}>@{IG_HANDLE}</a>.</p></section>
       {ps.map((p) => (
         <section key={p.slug} className="wrap sec" id={p.slug}>
           <h2><a href={`/${p.slug}/`}>{p.name}</a></h2>

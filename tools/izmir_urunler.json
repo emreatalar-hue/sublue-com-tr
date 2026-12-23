@@ -80,7 +80,7 @@
    "features": [
     [
      "Basit Kontrol, Saf Hız",
-     "Dört hassas mod (6 / 8 / 10 / 12 km/sa) ile sakin seyirden yüksek hızlı takibe geçiş yapın. 12 km/sa'lik dördüncü vites 2 dakikalık atak modudur; batarya %30'un altındayken devreye girmez."
+     "Dört hassas mod (6 / 8 / 10 / 12 km/sa) ile sakin seyirden yüksek hızlı takibe geçiş yapın. 12 km/sa hızındaki dördüncü vites 2 dakikalık atak modudur; batarya %30'un altındayken devreye girmez."
     ],
     [
      "249 N İtki — Hızı Hissedin",
@@ -308,7 +308,7 @@
     ],
     [
      "Üç Hız Modu: 6-8-10 km/sa",
-     "Temponuzu ortama göre ayarlayın. 6 km/sa'lik sakin keşiften 10 km/sa'lik hızlı geçişe kesintisiz geçin."
+     "Temponuzu ortama göre ayarlayın. 6 km/sa hızdaki sakin keşiften 10 km/sa hızdaki hızlı geçişe kesintisiz geçin."
     ],
     [
      "Kompakt Mimari, Hafif Gövde",

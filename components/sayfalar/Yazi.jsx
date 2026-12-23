@@ -23,6 +23,8 @@ function withToc(html) {
   });
   return { body, heads };
 }
+// Kısa uyarı notu yalnız kullanım, güvenlik ve aileyle ilgili yazılarda görünür
+const DISC_CATS = new Set(['su-alti-scooter-nasil-kullanilir', 'aile', 'yasam']);
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'");
 
 export default function Rehber({ slug }) {
@@ -33,7 +35,7 @@ export default function Rehber({ slug }) {
 
   const gv = (g.videos || []).filter((i) => YTALL[i]).map((i) => YTALL[i]);
   const { body, heads } = withToc(g.body);
-  if (gv.length) heads.push(['b' + (heads.length + 1), 'Videolarla öğrenin']);
+  if (gv.length) heads.push(['b' + (heads.length + 1), 'Videolar']);
   const rel = g.related.filter((x) => cat.PM[x]).map((x) => cat.PM[x]);
   let others = GUIDES.filter((x) => x.slug !== g.slug && x.cat === g.cat).slice(0, 2);
   others = others.concat(GUIDES.filter((x) => x.slug !== g.slug && !others.includes(x)).slice(0, 3 - others.length));
@@ -56,7 +58,7 @@ export default function Rehber({ slug }) {
           <div className="wrap">
             <nav className="bc" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href="/blog/">Blog</a> › <a href={`/category/${g.cat}/`}>{GCATN[g.cat]}</a></nav>
             <h1>{g.title}</h1><p>{g.desc}</p>
-            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.words} kelime · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · <a href="/author/sublue/">Sublue Türkiye</a></div>
+            <div className="gmeta"><Ic n="book" size={16} /> {g.mins} dk okuma · {g.updated ? 'Güncelleme' : 'Yayın'}: {trDate(g.updated || g.date)} · <a href="/author/sublue/">Sublue Türkiye</a></div>
           </div>
         </header>
         <div className="wrap glay">
@@ -69,13 +71,13 @@ export default function Rehber({ slug }) {
             <div className="gtext" dangerouslySetInnerHTML={{ __html: body }} />
             {gv.length > 0 && (
               <>
-                <h2 id={'b' + heads.length}>Videolarla öğrenin</h2>
-                <p>Bu konuyu pekiştirmek için seçtiğimiz videolar. Listeden bir videoya dokunarak oynatabilirsiniz; Türkçe videolar Erke Marine ve SUBLUE kanallarından.</p>
+                <h2 id={'b' + heads.length}>Videolar</h2>
+                <p>Bu konuyla ilgili videolar. Oynatmak için listeden birine dokunun.</p>
                 <div className="gvid"><Player vs={gv} /></div>
               </>
             )}
             <div className="gnext"><span>Sıradaki yazı</span><a href={`/${nxt.slug}/`}>{nxt.title} →</a></div>
-            <p className="gdisc">Bu içerik genel bilgilendirme amaçlıdır. Teknik değerler üreticinin yayımladığı verilere dayanır ve kullanım koşullarına göre değişebilir. Güvenlik için her zaman ürünün kullanım kılavuzunu ve yerel kuralları esas alın.</p>
+            {DISC_CATS.has(g.cat) && <p className="gdisc">Teknik değerler üretici verisidir. Suya girmeden önce ürünün kullanım kılavuzunu ve yerel kuralları esas alın.</p>}
           </div>
         </div>
       </article>

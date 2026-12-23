@@ -1,7 +1,7 @@
 // Ana sayfa: sublue.com.tr'nin kendi tasarımı (video hero, öne çıkan 4 model, kullanım amaçları, kategori ızgarası,
 // karşılaştırma, videolar, blog, ödüller, satış noktaları, SSS). Stiller globals.css → ".h1v" bloğu.
 import { tl } from '@/lib/util';
-import { CATN, KPAGES, ORG, ORG_ID, SITE, STORES, wa, img, newestGuides, GCATN } from '@/lib/site';
+import { CATN, CONTACT, KPAGES, ORG, ORG_ID, SITE, STORES, wa, img, newestGuides, GCATN } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd, InlineScript, ext } from '@/components/parcalar';
@@ -10,48 +10,48 @@ import { Shield, Chat, Pin } from '@/components/ikonlar';
 export const revalidate = 600; // fiyat/stok değişince sayfa en geç 10 dk içinde yenilenir
 
 export const metadata = meta('', '/', 'Sublue Su Altı Scooterları | Sublue Türkiye',
-  "SUBLUE su altı scooter'ları (VAPOR Pro, VAPOR, Navbow, MixPro, Mix, Hagul EZ), su altı drone'ları, H1 kılıflar ve BlueNexus havuz robotları. Erke Marine güvencesi, 2 yıl garanti, aynı gün kargo.");
+  "SUBLUE su altı scooter'ları (VAPOR Pro, VAPOR, Navbow, MixPro, Mix, Hagul EZ), su altı drone'ları, H1 kılıflar ve BlueNexus havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.");
 
 const WP = '/wp-content/uploads/2024/09/';
 const HERO_POSTER = '/img/68de57ff7987-1600.webp';
 const DISCOVER = ['/img/0725451a75d9-960.webp', '/img/bb399bd14688-960.webp', '/img/49b83e23c531-960.webp'];
 const FEATURED = [
-  ['vapor', 'Su altında motosiklet hissi', '/img/4bc90d4b334b-960.webp'],
-  ['whiteshark-mixpro', 'Sınırları aşın', '/img/eac75b7500c4-960.webp'],
-  ['navbow', 'Sonsuzluğa dalın', '/img/41aefbde06c6-960.webp'],
-  ['hagul', 'Özgürce yüzün', '/img/803004d24ca2-960.webp'],
+  ['vapor', 'Tekne ve açık deniz', '/img/4bc90d4b334b-960.webp'],
+  ['whiteshark-mixpro', 'Aile ve tatil', '/img/eac75b7500c4-960.webp'],
+  ['navbow', 'Dalış ve fotoğraf', '/img/41aefbde06c6-960.webp'],
+  ['hagul', 'İlk scooter ve havuz', '/img/803004d24ca2-960.webp'],
 ];
 const USES = [
-  ['Profesyonel Dalış', 'Su altı çekimi, fotoğrafçılık, rehberlik ve deniz koruma çalışmaları için güçlü, sessiz ve sensörlü scooter\'lar.', 0, '/navbow/', 'Navbow modelini inceleyin'],
-  ['Su Altı Eğlencesi', 'Havuzda, denizde, yat tatilinde; tüm aile için bas-git kolaylığında scooter\'lar.', 1, '/su-alti-scooter/', 'Tüm scooter\'ları görün'],
-  ['Hangisi Bana Uygun?', 'Nerede, kimle ve nasıl kullanacağınızı söyleyin; 30 saniyelik testle size en uygun modeli önerelim.', 2, '/hangi-scooter/', 'Teste başlayın'],
+  ['Dalış ve Fotoğraf', 'Tüplü dalış ve su altı çekimi için sessiz, hafif Navbow. Pusula ve derinlik sensörü isteyenler için Navbow+.', 0, '/navbow/', 'Navbow modelini inceleyin'],
+  ['Havuz, Koy ve Tekne', 'Basınca çalışan, bırakınca duran hafif modellerden tekneden açılan pompa-jet modellere kadar.', 1, '/su-alti-scooter/', 'Tüm scooter\'ları görün'],
+  ['Hangisi Bana Uygun?', '5 soruyu yanıtlayın; test size bir model ve bir alternatif önersin.', 2, '/hangi-scooter/', 'Teste başlayın'],
 ];
 const COMPARE = [
   ['vapor-pro', '12 km/sa', '120 dk (2 batarya)', '40 m', '8,7 kg', 'En güçlü: 249 N, 4 hız, otomatik temizleme'],
   ['vapor', '10 km/sa', '60 dk', '40 m', '8,6 kg', 'Pompa-jet, 4,3" ekran, 4 renk'],
   ['navbow', '2 m/s', '60 dk', '40 m', '3,4 kg*', '60 dB sessiz motor, fotoğraf platformu'],
-  ['whiteshark-mixpro', '1,8 m/s', '60 dk', '40 m', '3,55 kg', 'Aile dostu, iki hız, telefon tutucu'],
-  ['sublue-mix', '1,5 m/s', '30 dk', '40 m', '3,5 kg', 'En kolay kullanım, üç renk'],
+  ['whiteshark-mixpro', '1,8 m/s', '60 dk', '40 m', '3,55 kg', 'İki hız, telefon tutucu kutuda'],
+  ['sublue-mix', '1,5 m/s', '30 dk', '40 m', '3,5 kg', 'Tek hız, üç renk'],
   ['hagul', '1,4 m/s', '50 dk', '15 m', '3,5 kg', 'Çift tetik, başlangıç ve havuz için'],
 ];
 // [video, kapak, başlık] — video1 ana sayfa banner videosuyla aynı olduğu için listede yok
 const VIDEOS = [[2, 'Köpekbalıklarıyla dalış'], [3, 'Su altı heykelleri arasında'], [4, 'Berrak sularda keşif'], [5, 'Kumsaldan denize']].map(([i, t]) => [`${WP}video${i}.mp4`, `/assets/video/video${i}-poster.webp`, t]);
 const AWARDS = [1, 2, 3, 4, 5, 6].map((i) => `${WP}x${i}.png`);
 const FAQ = [
-  ['Sublue ürünleri Türkiye garantili mi?', 'Evet. Tüm cihazlar SUBLUE Türkiye ithalatçısı Erke Marine güvencesiyle 2 yıl garantilidir; bakım ve onarım yetkili servis tarafından yapılır.'],
-  ['Sublue.com.tr kime ait?', "Sublue.com.tr, SUBLUE Türkiye ithalatçısı Erke Marine'in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Ltd. Şti. tarafından işletilmektedir. Sayfalardaki satış noktalarında aynı garanti ve servis güvencesi geçerlidir."],
+  ['Sublue ürünleri Türkiye garantili mi?', 'Evet. Ürünler garanti belgeli satılır ve 2 yıl garantilidir; bakım ve onarımı Türkiye ithalatçısı Erke Marine\'in yetkili servisi yapar.'],
+  ['Sublue.com.tr kime ait?', "Sublue.com.tr, SUBLUE Türkiye ithalatçısı Erke Marine'in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Ltd. Şti. tarafından işletilmektedir. Satış noktalarımızın hepsinde aynı garanti ve servis geçerlidir."],
   ['Nereden satın alabilirim?', 'Her ürün sayfasındaki "Satın Al" butonu sizi sualtiscooter.com\'daki ilgili renk ve pakete götürür; altında diğer satış noktalarımızın arama sonuçları yer alır. WhatsApp\'tan yazarak da sipariş verebilirsiniz.'],
-  ['Kargo ne zaman çıkar, ürün nasıl gelir?', "Hafta içi 14.00'e kadar verilen siparişler aynı gün kargoya verilir. Tüm ürünler orijinal, açılmamış kapalı kutusunda teslim edilir."],
-  ['İzmir\'deki mağazanıza gelebilir miyim?', "Elbette, mağazamıza bekleriz. Model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz. Gelmeden önce WhatsApp'tan haber verirseniz ilgilendiğiniz modeli hazırlarız."],
-  ['Hangi modeli seçmeliyim?', 'Kullanım amacınız (havuz, şnorkel, tüplü dalış, tekne), kullanıcıların yaşı ve seyahat planınız seçimi belirler. 30 saniyelik model seçim testimizi çözün ya da WhatsApp\'tan yazın.'],
+  ['Kargo ne zaman çıkar, ürün nasıl gelir?', "Hafta içi 14.00'e kadar verilen siparişler aynı gün kargoya verilir. Ürün orijinal, açılmamış kutusunda gelir."],
+  ['İzmir\'deki mağazanıza gelebilir miyim?', "Evet. Mağazamız Bayraklı'da; model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz. Gelmeden önce WhatsApp'tan haber verirseniz ilgilendiğiniz modeli hazırlarız."],
+  ['Hangi modeli seçmeliyim?', 'Nerede kullanacağınız (havuz, şnorkel, tüplü dalış, tekne), kimin kullanacağı ve uçakla taşıyıp taşımayacağınız seçimi belirler. 30 saniyelik model seçim testini çözün ya da WhatsApp\'tan yazın.'],
 ];
 // Ana sayfadaki dönen bannerlar (5 adet): [ürün, üst etiket, başlık, metin, buton, adres]
 const SLIDES = [
-  [null, 'Sublue Su Altı Scooterları · SUBLUE Türkiye', 'Dünyanın en mavi derinliklerini yorulmadan keşfedin.', "Su altı scooter'ları, su altı drone'ları, akıllı su geçirmez kılıflar ve kablosuz havuz robotları. Erke Marine güvencesi, 2 yıl garanti ve uzman danışmanlıkla.", "Scooter'ları Keşfet", '/su-alti-scooter/'],
-  ['vapor', 'Amiral gemisi', 'SUBLUE VAPOR', '10 km/sa hız, 210 N pompa-jet itki ve 60 dakikalık batarya. Dört renk seçeneğiyle su altında motosiklet hissi.', "VAPOR'u İncele", '/vapor/'],
-  ['navbow', 'Dalış ve fotoğraf', 'Navbow ile sessizce keşfedin', '137 N itki, 2 m/s hız, 40 m derinlik ve kamera için iki montaj noktası. Havayolu onayıyla kabin bagajında taşınabilir.', "Navbow'u İncele", '/navbow/'],
-  ['sublue-mix', 'Aile ve tatil', 'Tüm ailenin su altı oyuncağı', 'WhiteShark Mix: kolay kullanım, 1,5 m/s hız ve üç renk seçeneği. Herkes birkaç dakikada alışır.', "Mix'i İncele", '/sublue-mix/'],
-  ['hagul', 'Başlangıç ve havuz', 'Hagul EZ ile ilk keşfiniz', 'Çift tetikli güvenli kullanım, 1,4 m/s hız, 50 dakika ve 15 m derinlik. Havuz ve sığ sular için.', "Hagul EZ'yi İncele", '/hagul/'],
+  [null, 'Sublue Su Altı Scooterları · SUBLUE Türkiye', "Bayraklı'daki mağazamızdan Türkiye'nin her yerine", "Su altı scooter'ları, su altı drone'ları, su geçirmez telefon kılıfları ve kablosuz havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.", 'Scooter Modelleri', '/su-alti-scooter/'],
+  ['vapor', 'Tekne ve açık deniz', 'SUBLUE VAPOR', 'Pervanesi gövdenin içinde dönen pompa-jet scooter. 10 km/sa hıza çıkar, 60 dakikaya kadar gider; dört renk seçeneği var.', "VAPOR'u İncele", '/vapor/'],
+  ['navbow', 'Dalış ve fotoğraf', 'WhiteShark Navbow', 'Motor sesi 60 dB\'i geçmez. 2 m/s hıza çıkar, 40 metreye iner; kamera için iki montaj noktası var. Bataryası kabin bagajında taşınabilir, izin havayolunun kuralına bağlıdır.', "Navbow'u İncele", '/navbow/'],
+  ['sublue-mix', 'Aile ve tatil', 'WhiteShark Mix', '3,5 kg, tek hız (1,5 m/s), üç renk. Ayar yok; basıp gidersiniz.', "Mix'i İncele", '/sublue-mix/'],
+  ['hagul', 'Başlangıç ve havuz', 'Hagul EZ', 'İki tetiğe basınca çalışır, bırakınca durur. 15 metreye kadar iner; havuz ve sığ sular için.', "Hagul EZ'yi İncele", '/hagul/'],
 ];
 const Arrow = () => <span aria-hidden="true">→</span>;
 
@@ -100,14 +100,14 @@ D.forEach(function(d){d.onclick=function(){go(+d.dataset.i);play()}});r.addEvent
 var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});r.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(c+(dx<0?1:-1));play()}x0=null});play();})();`} />
 
         <section className="trust"><div className="wrap trust-in">
-          <div><Shield /><b>2 yıl garanti</b><span>Erke Marine Türkiye güvencesi</span></div>
-          <div><Shield /><b>Yetkili servis</b><span>Orijinal parça, uzman teknik destek</span></div>
-          <div><Pin /><b>Mağazamıza bekleriz</b><span>Orijinal, açılmamış kapalı kutu</span></div>
-          <div><Chat /><b>Uzman danışmanlık</b><span>WhatsApp&apos;tan doğru modeli seçin</span></div>
+          <div><Shield /><b>2 yıl garanti</b><span>Erke Marine yetkili servisi</span></div>
+          <div><Shield /><b>Kapalı kutuda teslim</b><span>Orijinal, açılmamış kutusunda</span></div>
+          <div><Pin /><b>Bayraklı&apos;da mağaza</b><span>Gelmeden önce WhatsApp&apos;tan haber verin</span></div>
+          <div><Chat /><b>WhatsApp&apos;tan danışın</b><span>{CONTACT.saat}</span></div>
         </div></section>
 
         <section className="sec"><div className="wrap">
-          <div className="sec-h"><h2>Öne Çıkan Modeller</h2><p className="lead">En çok tercih edilen dört Sublue scooter. Her biri farklı bir su deneyimi için tasarlandı.</p></div>
+          <div className="sec-h"><h2>Öne Çıkan Modeller</h2><p className="lead">Tekne, dalış, aile ve havuz için birer SUBLUE scooter.</p></div>
           <div className="feats">{FEATURED.map(([s, k, bg]) => {
             const p = cat.PM[s];
             if (!p) return null;
@@ -124,7 +124,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         </div></section>
 
         <section className="sec alt"><div className="wrap">
-          <div className="sec-h"><h2>Size Hangisi Uygun?</h2><p className="lead">Önce nasıl kullanacağınızı düşünün; doğru model kendiliğinden ortaya çıkar.</p></div>
+          <div className="sec-h"><h2>Size Hangisi Uygun?</h2><p className="lead">Önce nerede ve kimle kullanacağınıza bakın.</p></div>
           <div className="uses">{USES.map(([t, d, i, u, c]) => (
             <a key={t} className="use" href={u}><img src={DISCOVER[i]} alt="" loading="lazy" />
               <div className="use-b"><h3>{t}</h3><p>{d}</p><span>{c} <Arrow /></span></div></a>
@@ -132,7 +132,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         </div></section>
 
         <section className="sec" id="urunler"><div className="wrap">
-          <div className="sec-h"><h2>Tüm Ürünler</h2><p className="lead">{cat.PRODUCTS.length} ürün, {KPAGES.length} kategori. Her ürün sayfasında güncel fiyat ve stok, teknik özellikler, en çok sorulan sorular ve videolar yer alır.</p></div>
+          <div className="sec-h"><h2>Tüm Ürünler</h2><p className="lead">{cat.PRODUCTS.length} ürün, {KPAGES.length} ürün grubu. Ürün sayfalarında güncel fiyat ve stok, teknik değerler, sık sorulan sorular ve videolar var.</p></div>
           {KPAGES.map((k) => (
             <div key={k.slug} className="catrow">
               <div className="catrow-h"><h3>{k.h1}</h3><a href={`/${k.slug}/`}>Tümünü gör <Arrow /></a></div>
@@ -170,7 +170,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         </div></section>
 
         <section className="sec dark"><div className="wrap">
-          <div className="sec-h"><h2>Sublue ile Su Altında</h2><p className="lead">Binlerce su tutkunu Sublue ile keşfe çıkıyor. Videoları izleyin, sıradaki macerayı planlayın.</p></div>
+          <div className="sec-h"><h2>SUBLUE ile Su Altında</h2><p className="lead">SUBLUE scooter&apos;larla çekilmiş kısa videolar.</p></div>
           <div className="vgrid">{VIDEOS.map(([v, k, t]) => <figure key={v} className="vfig"><video className="vthumb" src={v} controls muted playsInline preload="none" poster={k} aria-label={t} /><figcaption>{t}</figcaption></figure>)}</div>
           <p className="center"><a className="btn btn-ghost" href="/videos/">Tüm videolar <Arrow /></a></p>
         </div></section>
@@ -187,12 +187,12 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
 
         <section className="sec awards"><div className="wrap">
           <h2 className="sm">Tasarım ve inovasyonda ödüllü</h2>
-          <p className="lead">Sublue ürünleri, Tüketici Teknoloji Derneği (CTA) tarafından verilen CES İnovasyon Ödülleri başta olmak üzere pek çok uluslararası ödülle tanındı.</p>
+          <p className="lead">SUBLUE ürünleri, Tüketici Teknoloji Derneği'nin (CTA) verdiği CES İnovasyon Ödülleri dahil uluslararası ödüller aldı.</p>
           <div className="awards-row">{AWARDS.map((x) => <img key={x} src={x} alt="Ödül" loading="lazy" />)}</div>
         </div></section>
 
         <section className="sec stores-sec" id="satis-noktalari"><div className="wrap">
-          <h2>Satış Noktaları</h2><p className="lead">Hangisinden alırsanız alın, Erke Marine güvencesi ve 2 yıl garanti geçerlidir.</p>
+          <h2>Satış Noktaları</h2><p className="lead">Bu mağazaların hepsinde aynı garanti ve servis geçerlidir.</p>
           <div className="stores">{STORES.map((s) => (
             <a key={s.key} className="store" href={s.url} {...ext}>
               {s.logo ? <img src={s.logo} alt="" loading="lazy" /> : null}
@@ -209,13 +209,17 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         </div></section>
 
         <section className="sec safety-teaser"><div className="wrap narrow full">
-          <div className="note-box"><Shield /><div><h3>Güvenliğiniz önceliğimiz</h3>
-            <p>Su altı ekipmanları doğru kullanıldığında son derece güvenlidir. Can yeleği, yaş sınırları, batarya ve pervane güvenliği gibi konularda kullanım uyarılarımızı mutlaka okuyun.</p>
-            <a href="/guvenlik/">Güvenli kullanım uyarılarını okuyun <Arrow /></a></div></div>
+          <div className="note-box"><Shield /><div><h3>Kullanmadan önce okuyun</h3>
+            <ul style={{ margin: '8px 0 12px 18px', lineHeight: 1.5 }}>
+              <li>8 yaşın altındaki çocuklar için önerilmez; 8 yaşından büyükler yalnız bir yetişkinin gözetiminde kullanır.</li>
+              <li>Saçınızı, giysinizi ve parmaklarınızı pervaneden uzak tutun; uzun saç varsa bone takın.</li>
+              <li>Bataryayı asla su içinde değiştirmeyin; ekipman ve elleriniz kuru olsun.</li>
+            </ul>
+            <a href="/guvenlik/">Tüm kullanım uyarıları <Arrow /></a></div></div>
         </div></section>
 
         <section className="cta-band"><div className="wrap cta-in">
-          <div><h2>Hangi model size uygun, emin değil misiniz?</h2><p>Kullanım amacınızı yazın, uzman ekibimiz size en doğru Sublue modelini önersin.</p></div>
+          <div><h2>Bize yazın</h2><p>Nerede kullanacağınızı yazın, model önerelim. {CONTACT.saat} arası dönüyoruz.</p></div>
           <div className="cta-btns">
             <a className="btn btn-wa btn-lg" href={wa('Merhaba, bana uygun Sublue modelini seçmek için yardım istiyorum.')} {...ext}>WhatsApp&apos;tan Sorun</a>
             <a className="btn btn-ghost btn-lg" href="/hangi-scooter/">30 Saniyelik Test</a>

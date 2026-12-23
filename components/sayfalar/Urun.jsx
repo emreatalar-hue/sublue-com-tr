@@ -61,7 +61,10 @@ export default function Urun({ slug }) {
     <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</nav>
       <section className="wrap phead">
-        <small>{CATN[p.cat]}</small><h1>{p.h1 || p.name}</h1><p className="tag">{p.tagline}</p><p className="pint">{p.intro}</p>
+        <small>{CATN[p.cat]}</small><h1>{p.h1 || p.name}</h1><p className="tag">{p.tagline}</p>
+        {/* telefonda tanıtım ilk satırlarla kısalır, fotoğraf erken görünür; tam metin her zaman sayfada (CSS → .pint-t) */}
+        <input type="checkbox" id="pint-t" className="pint-t" aria-controls="urun-tanitim" /><p className="pint" id="urun-tanitim">{p.intro}</p>
+        <label htmlFor="pint-t" className="pint-more"><span>Devamını oku</span><span>Daha az göster</span></label>
         <div className="badges">
           {p.notSold ? <span className="bdg">● Bilgi ve talep için bize yazın</span>
             : p.cat === 'drone' || p.cat === 'aksesuar' ? <span className="bdg">● Fiyat ve stok için bize yazın</span> : <span className={`bdg ${ins ? 'in' : 'out'}`}>{ins ? '● Stokta' : '● Stokta yok'}</span>}
@@ -103,7 +106,7 @@ export default function Urun({ slug }) {
         {tabs.map(([k, lbl, c]) => <div key={k} className="pane" id={`t-${k}`} data-t={k}><h2 className="pane-h">{lbl}</h2>{c}</div>)}
       </section>
       {!p.notSold && <Yorumlar p={p} />}
-      {!p.notSold && <section className="wrap sec cta reveal"><BuyBlock p={p} cat={cat} /></section>}
+      {!p.notSold && <section className="wrap sec cta pcta reveal"><BuyBlock p={p} cat={cat} ozet /></section>}
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div>
         {allGuides.length > guides.length && <p className="gmore"><a className="btn btn-alt" href="/blog/">Tüm yazılar →</a></p>}</section>}
       {rel.length > 0 && <section className="wrap sec"><h2>Aynı kategoride</h2><div className="grid">{rel.map((q) => <Card key={q.slug} p={q} cat={cat} />)}</div></section>}

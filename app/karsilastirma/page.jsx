@@ -14,6 +14,9 @@ const METS = [['hiz', 'Hız (m/s)', 'speed', 3.3], ['sure', 'Süre (dk)', 'runti
 // hız ve ağırlık ondalıklı değerlerdir (2 → "2.0"); 0 ağırlık "belirtilmemiş" anlamında tam sayıdır
 const attrVal = (k, v) => (k === 'speed' || (k === 'weight' && v !== 0) ? pyNum(v, true) : String(v));
 const GUIDE_HTML = cleanLinks(CMP.guideHtml);
+// Renk sütunu: varyant adlarından yalnız renk ("Alev Kırmızı ve Yedek Akü Paketi" → "Alev Kırmızı"); ürün adıyla aynı varyant (Hagul EZ) renk sayılmaz
+const renkler = (names, model) => [...new Set(names.map((n) => n.split(' (')[0].replace(/\s+ve\s+.*(paket|akü|batarya).*$/i, '').trim()))]
+  .filter((n) => n && !model.toLocaleLowerCase('tr').includes(n.toLocaleLowerCase('tr')));
 
 export default function Karsilastirma() {
   const cat = liveCatalog();
@@ -42,7 +45,7 @@ export default function Karsilastirma() {
         </div>
       </section>
       <section className="wrap sec reveal" id="scooter">
-        <h2>Su altı scooter&apos;ları — ayrıntılı karşılaştırma</h2>
+        <h2>Su altı scooter&apos;ları: ayrıntılı tablo</h2>
         <div className="cmp-pick" aria-label="Karşılaştırılacak modeller">{SC.map((r) => <label key={r.slug}><input type="checkbox" defaultChecked data-m={r.slug} /> {nm(r.slug)}</label>)}</div>
         <p className="hint">Modelleri seçin veya çıkarın; hız, süre, derinlik ve ağırlık başlıklarına tıklayarak sıralayın. Tablo yana kaydırılabilir.</p>
         <div className="scroll">
@@ -52,13 +55,13 @@ export default function Karsilastirma() {
               {SC.map((r) => {
                 const p = cat.PM[r.slug];
                 const cells = [<a href={`/${r.slug}/`}>{nm(r.slug)}</a>, r.speedText, r.modes, r.thrust, r.runtimeText, r.depthText, r.weightText, r.battery, r.charge, r.screen, r.app, r.camera, r.airline,
-                  (cat.VARIANTS[r.slug] ? cat.VARIANTS[r.slug].map((v) => v.n) : [...new Set(p.colors.map((c) => c.split(' (')[0]))]).join(', ') || '—', stk(r.slug)]; // satılan renkler (varyant adları) gösterilir
+                  renkler(cat.VARIANTS[r.slug] ? cat.VARIANTS[r.slug].map((v) => v.n) : p.colors, p.name).join(', ') || '—', stk(r.slug)]; // satılan renkler (varyant adlarından) gösterilir
                 return <tr key={r.slug} data-m={r.slug}>{cells.map((c, i) => <td key={i}>{c}</td>)}</tr>;
               })}
             </tbody>
           </table>
         </div>
-        <p className="hint">* Navbow bataryası havayolu kurallarına uygun tasarlanmıştır; 158 Wh bataryalar için havayolu onayı gerekebilir.</p>
+        <p className="hint">* Batarya yalnız kabin bagajında taşınır, kayıtlı bagaja verilmez. İzin ve adet sınırı havayolunun kuralına bağlıdır; uçuştan önce havayolunuza sorun.</p>
       </section>
       <section className="wrap sec reveal" id="havuz">
         <h2>Havuz robotları</h2>
@@ -71,10 +74,10 @@ export default function Karsilastirma() {
       <section className="wrap sec reveal" id="rehber">
         <h2>Hangi model size uygun?</h2>
         <div className="cmp-guide" dangerouslySetInnerHTML={{ __html: GUIDE_HTML }} />
-        <p style={{ marginTop: 18 }}>Kararsız mısınız? <a href="/hangi-scooter/" style={{ color: "var(--sea)", fontWeight: 700 }}>30 saniyelik model seçim testini</a> çözün.</p>
+        <p style={{ marginTop: 18 }}><a href="/hangi-scooter/" style={{ color: "var(--sea)", fontWeight: 700 }}>30 saniyelik model seçim testi</a></p>
       </section>
       <section className="wrap sec cta reveal">
-        <p>Kullanım alanınızı yazın, size uygun modeli önerelim.</p>
+        <p>Nerede kullanacağınızı yazın, model önerelim.</p>
         <div className="btns" style={{ justifyContent: 'center' }}><a className="btn btn-wa" href={wa('Merhaba, bana uygun SUBLUE modelini öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
       </section>
     </Shell>

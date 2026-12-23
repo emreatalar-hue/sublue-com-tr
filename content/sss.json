@@ -6,11 +6,11 @@
    "items": [
     {
      "q": "Hangi SUBLUE scooter bana uygun?",
-     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için pompa-jet (pump-jet) itkili VAPOR (10 km/sa) ve VAPOR Pro (12 km/sa, çift batarya) en güçlü seçeneklerdir. Serbest dalış, şnorkel ve su altı çekimi için çift motorlu, 2 m/s hıza ulaşan ve kamera montajlı Navbow öne çıkar. 30 saniyelik \"Hangi Scooter?\" testini (/hangi-scooter/) çözebilir veya Karşılaştırma sayfasında tüm değerleri yan yana görebilirsiniz."
+     "a": "Kullanım alanınıza göre seçim yapmanızı öneririz. Tekne ve yat sahipleri için en güçlü seçenekler pompa-jet itkili VAPOR (10 km/sa) ve iki bataryayla gelen VAPOR Pro'dur (12 km/sa). Tüplü dalış, serbest dalış ve su altı çekimi için 2 m/s hıza çıkan, kamera montajlı Navbow'a bakın. Emin olamazsanız 30 saniyelik model seçim testini (/hangi-scooter/) çözün ya da Karşılaştırma sayfasında değerleri yan yana görün."
     },
     {
      "q": "VAPOR ile VAPOR Pro arasındaki fark nedir?",
-     "a": "Her ikisi de pompa-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa hıza (VAPOR'da 10 km/sa), itki 249 N'a (VAPOR'da 210 N) çıkar; dört hız modu sunar ve çift 384,8 Wh batarya ile gelir. VAPOR ise üç hız modu ve tek batarya ile daha uygun bir başlangıç noktasıdır."
+     "a": "Her ikisi de pompa-jet itkili, 40 m derinliğe dayanıklı ve 60 dakikaya kadar çalışan amiral gemisi modellerdir. VAPOR Pro'da en yüksek hız 12 km/sa, itki 249 N; dört hız modu var ve kutudan iki adet 384,8 Wh batarya çıkar. VAPOR'da en yüksek hız 10 km/sa, itki 210 N; üç hız modu ve tek batarya var."
     },
     {
      "q": "Navbow ile Navbow+ arasındaki fark nedir?",
@@ -18,11 +18,11 @@
     },
     {
      "q": "Mix ile MixPro arasındaki fark nedir?",
-     "a": "Sitemizdeki WhiteShark Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar çalışır; havuz ve plaj için hafif ve kolaydır. WhiteShark MixPro iki hız modu (1,2 / 1,8 m/s), 60 dakikaya kadar çalışma süresi, kutudan çıkan hızlı şarj cihazı ve telefon tutucu sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır. Daha yeni Mix 2026 ve MixPro 2026 modelleri ek hız modlarıyla farklı ürünlerdir."
+     "a": "WhiteShark Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar çalışır; havuz ve plaj için hafif ve kolaydır. WhiteShark MixPro iki hız modu (1,2 / 1,8 m/s), 60 dakikaya kadar çalışma süresi, kutudan çıkan hızlı şarj cihazı ve telefon tutucu sunar. İkisi de 40 m derinliğe dayanıklıdır ve 122 Wh çıkarılabilir batarya kullanır."
     },
     {
      "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
-     "a": "Hagul EZ, düğmelerden biri bırakıldığında anında duran çift tetikli tasarımı, 1,1 / 1,4 m/s hızları ve 15 m derinliğiyle çocuklar (8 yaş üstü, yetişkin gözetiminde) ve yeni başlayanlar için en uygun modeldir. Ailece kullanım için WhiteShark Mix ve MixPro da kolay kullanımlıdır."
+     "a": "Çocuklar ve yeni başlayanlar için en uygun model Hagul EZ: tetiklerden biri bırakılınca durur, hızı 1,1 ve 1,4 m/s, derinlik sınırı 15 m. Üretici 8 yaş altı için önermez; daha büyük çocuklar yetişkin gözetiminde kullanmalıdır. Ailece kullanımda WhiteShark Mix ve MixPro da kolaydır."
     }
    ]
   },
@@ -31,11 +31,11 @@
    "items": [
     {
      "q": "Nasıl satın alabilirim?",
-     "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi seçtiğiniz renk/paketin sualtiscooter.com'daki sayfasına yönlendirir; sipariş ve ödeme orada güvenle tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
+     "a": "Stokta olan ürünlerde “Satın Al” düğmesi sizi seçtiğiniz renk/paketin sualtiscooter.com'daki sayfasına yönlendirir; sipariş ve ödeme orada tamamlanır. Stokta olmayan ürünler için “WhatsApp'tan Talep Et” düğmesiyle bize yazabilirsiniz."
     },
     {
      "q": "Kargo ne zaman çıkar, ne kadar sürer?",
-     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir. Kargo ücreti ve teslim süresi sipariş sırasında sualtiscooter.com'da gösterilir. Tüm ürünler orijinal, açılmamış kapalı kutusunda gönderilir."
+     "a": "Hafta içi saat 14.00'e kadar verilen siparişler aynı gün kargoya teslim edilir; daha sonra verilen siparişler bir sonraki iş günü kargolanır. Türkiye'nin her yerine gönderim yapılır; teslim süresi bulunduğunuz şehre ve kargo firmasına göre değişir. Kargo ücreti ve teslim süresi sipariş sırasında sualtiscooter.com'da gösterilir."
     },
     {
      "q": "Ürün stokta yoksa ne yapmalıyım?",
@@ -52,7 +52,7 @@
    "items": [
     {
      "q": "Garanti süresi ne kadar?",
-     "a": "Ürünler garanti belgeli satılır ve 2 yıl yasal garanti kapsamındadır; servis Erke Marine (SUBLUE Türkiye distribütörü) üzerinden yürütülür. Garanti başvurusunda garanti belgesi ve faturanızı hazır bulundurun."
+     "a": "Ürünler garanti belgeli satılır ve 2 yıl yasal garanti kapsamındadır; servis, SUBLUE'nun Türkiye ithalatçısı Erke Marine üzerinden yürütülür. Garanti başvurusunda garanti belgesi ve faturanızı hazır bulundurun."
     },
     {
      "q": "Servis ve teknik destek için kime başvurmalıyım?",
@@ -98,7 +98,7 @@
     },
     {
      "q": "Uçakta yanımda götürebilir miyim?",
-     "a": "Navbow serisinin 158 Wh bataryası ile Mix / MixPro'nun 122 Wh bataryası kabin bagajında, önceden havayolu onayıyla taşınabilir; kişi başı en fazla iki batarya alınır ve bataryalar kayıtlı bagaja verilmez. VAPOR serisinin 384,8 Wh bataryası uçağa alınamaz. Yolculuktan önce mutlaka havayolunuzun lityum batarya kurallarını kontrol edin ve bataryayı kutup uçları korumalı olarak taşıyın."
+     "a": "Navbow serisinin 158 Wh ve Mix / MixPro'nun 122 Wh bataryası kabin bagajında taşınabilir, kayıtlı bagaja verilmez. İzin ve adet sınırı havayolunun kuralına bağlıdır; uçuştan önce havayolunuzun lityum batarya kurallarına bakın. Hagul EZ'nin 92,88 Wh bataryası 100 Wh'in altındadır, yine de havayolunun kuralı geçerlidir. VAPOR serisinin 384,8 Wh bataryası uçağa alınamaz. Bataryayı kutup uçları korumalı taşıyın."
     }
    ]
   },

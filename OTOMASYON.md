@@ -25,7 +25,9 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 
 ---
 
-## Görev A — 2 günde bir rehber yazısı
+## Görev A — rehber yazısı
+
+**Sıklık:** Görev her gün çalışır, ama her gün yazı çıkarmak zorunda değildir. Yeni, gerçekten aranan ve daha önce yazılmamış bir konu yoksa yazı açma; "yeni içerik yok" raporu ver. Sitede (blog sayfası, meta açıklama, yazı metni) yayın sıklığı vaadi yazılmaz ("her gün yeni yazı" gibi).
 
 **Amaç:** su altı scooter'ı ve havuz robotu almayı düşünenlere ve sahiplerine gerçekten yararlı, Google'da aranan sorulara cevap veren bir yazı.
 
@@ -42,7 +44,7 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 ```html
 <!--
 {
- "title": "Başlık (20–95 karakter, aranan ifadeyi içersin)",
+ "title": "Başlık (20–95 karakter, aranan ifadeyi içersin; aşağıdaki başlık kurallarına bakın)",
  "desc": "Arama sonuçlarında görünecek açıklama (80–220 karakter)",
  "cat": "content/rehber/_sira.json → categories listesindeki key değerlerinden biri",
  "mins": 7,
@@ -56,10 +58,17 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 - `cat`: yalnızca `content/rehber/_sira.json` → `categories` içindeki `key` değerleri geçerlidir (test başka değeri reddeder): `uncategorized` (Su Altı Scooter Fiyatları), `en-iyi-su-alti-scooter-modelleri`, `su-alti-scooter-markalari`, `su-alti-scooter-ozellikleri`, `su-alti-scooter-nasil-kullanilir`, `su-alti-scooter-yorumlari`, `su-alti-scooter-aksesuarlari`, `su-alti-scooter-akusu`, `su-alti-scooter-hakkinda-bilmeniz-gereken-her-sey`, `yasam` (Yaşam & Tatil), `aile` (Aile & Çocuk), `havuz` (Havuz & Bahçe).
 - `img`: store.sublue.com'daki resmi fotoğraflardan konuya uyan, üzerinde yazı ya da kampanya etiketi olmayan, en az 1600 px genişliğinde bir fotoğraf. Tercihen bir ürünün `content/urunler.json` → `imgs` listesinde zaten bulunan dosya adı yazılır (ör. `AT9A8007.jpg`); yoksa izinli bir CDN adresi (cdn.shopify.com vb.).
 - `videos`: yalnızca ürünlerin `videos` listesinde zaten bulunan video kimlikleri (yeni video önce Görev B kurallarıyla ürüne eklenir).
-- Gövde: **900–1400 kelime**. Başta `<p class="lede">…</p>` özet paragrafı, en az **4 adet `<h2>`** ara başlık, kısa paragraflar, gerektiğinde `<ul>`, `<ol>` ve `<table>`. Önemli uyarılar için `<div class="tip"><b>İpucu:</b> …</div>`.
+- Gövde: **600–1400 kelime**; konu ne kadar gerektiriyorsa o kadar (test 600'ün altını reddeder). Başta `<p class="lede">…</p>` giriş paragrafı, en az **3 adet `<h2>`** ara başlık, kısa paragraflar, gerektiğinde `<ul>`, `<ol>` ve `<table>`. Yazıların hepsi aynı iskelette olmasın: H2 sayısı, liste/tablo kullanımı ve uzunluk konuya göre değişsin.
+- Kutu (`<div class="tip"><b>Dikkat:</b> …</div>`) **zorunlu değildir**; yalnız gerçekten atlanmaması gereken bir güvenlik uyarısı varsa ve yazıda en çok bir kez kullanılır. Her yazıya "İpucu" kutusu koyma; ipucu normal paragraf olarak da yazılabilir.
 - İç bağlantılar kök adresli ve sonu `/` ile biter: ürünlere `/<ürün-slug>/` (ör. `/navbow/`), diğer rehberlere `/<rehber-slug>/`, sabit sayfalara `/karsilastirma/`, `/hangi-scooter/`, `/guvenlik/`, `/sss/`, `/iletisim/`, `/blog/` vb. `../urunler/<slug>.html` ya da `<slug>.html` biçimi test tarafından reddedilir. Dış bağlantılar `https://` ile başlar. En az 2 ürün ve 1 rehber bağlantısı ver.
 - Yasak: `<h1>`, `<script>`, `<iframe>`, `<style>`, `<form>`, satır içi olay öznitelikleri, yer tutucular ("[ürün adı]", "lorem ipsum").
-- Sona, okuru ilgili ürün sayfasına ya da WhatsApp'a yönlendiren tek cümlelik bir kapanış yaz (bağlantı vermeden de olabilir).
+- **Açılış:** "Bu yazıda … anlatıyoruz / ele alıyoruz / derledik" kalıbıyla başlama. Yazıya göre seç: soruya doğrudan cevap ("Kısa cevap: 8 yaşından önce değil."), okurun sorusu ("Havuzunuz kaç metrekare?") ya da kısa bir durum ("Ege'de su aralıkta artık scooter için fazla soğuk."). Arka arkaya iki yazı aynı açılış türüyle başlamasın; "Kış ayları … için iyi bir zaman" girişini her yazıya ekleme.
+- **"Özet" başlığı zorunlu değildir.** Yazının sonunda özet gerekiyorsa başlığı içeriğe göre adlandır ("İki model yan yana", "Akılda kalsın diye", "Hangi düzenle başlamalı?") ya da başlıksız son paragraf yaz. Üstteki yazıyı aynen tekrar eden özet yazma.
+- **Kapanış:** Kapanış cümlesi zorunlu değildir. Yazacaksan kısa ve o yazıya özgü olsun (ör. "Havuzun alanını ve yüzey tipini yazarsanız iki modelden hangisinin uyduğunu söyleyebiliriz."). Aynı kapanışı iki yazıda kullanma.
+- **Garanti / kapalı kutu paragrafı yazı gövdesine eklenmez.** Bu bilgi sayfa şablonunda zaten var. Konu gerçekten garantiyle ilgiliyse (ör. satın alırken dikkat edilecekler, hediye) tek kısa cümle yeter ve her yazıda farklı ifade edilir. Kutu hakkında yazılan her cümle mühürlü kutu kuralına uyar: kutunun mağazada açıldığı ima edilmez.
+- **Başlık:** Kısa, okurun soracağı gibi ("Su Altı Scooter Batar mı? Yüzerlik ve Trim Ayarı", "Havuz Robotu Alırsam Servise Gerek Kalır mı?"). Ana anahtar kelime başlıkta kalır. "… Rehberi" kelimesi seyrek kullanılır (son 10 yazıda en çok 1–2 kez). "X, Y ve Z" üçlü sıralama başlığı ve iki noktadan sonra slogan kalıbı kullanılmaz.
+- **Yasak kalıplar** (test bir kısmını otomatik reddeder): "Bu yazıda", "Sonuç olarak", "Özetle", "Kısacası", "mağazamıza da bekleriz", "eşsiz", "keşfe çıkın", "bir sonraki seviyeye", "unutulmaz", "dünyasına adım atın", "vazgeçilmez", "olmazsa olmaz", "en iyi dostu", "harika araçlar". Şu kelimeleri bir yazıda en çok bir kez kullan, yerine somut bilgi yaz: "idealdir", "önemlidir", "fark yaratır", "deneyim", "keyif", "keşfedin". Dolgu cümleleri sil ("Bir de psikolojik tarafı var…", "… için bulunmaz bir fırsattır").
+- **Somutluk:** Genel geçer ifade yerine bilinen yer adı, ürün değeri ya da kılavuzdan gelen sayı ver (ör. "Hint Okyanusu adaları" yerine "Maldivler"). Emin olmadığın sayıyı (su sıcaklığı, uçuş süresi, fiyat) yazma. Mağazada yaşanmış gibi anlatılan müşteri hikâyesi uydurma.
 - Dış kaynaktan bilgi aldıysan (ör. IATA kuralı) metinde kaynağı adıyla an ve bağlantı ver.
 
 ### Kayıt
