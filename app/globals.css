@@ -882,9 +882,8 @@ body:has(.ck:not([hidden])) .gal-toast{bottom:calc(var(--ckh,46px) + 84px)}
 /* ana sayfa: SSS ile güvenlik kutusu aynı zeminde; iki bölüm boşluğu üst üste binip ~210 px açıyordu */
 .h1v .sec.safety-teaser{padding-top:0}
 
-/* Ana sayfa başlığı: iki satır (Emre'nin metni) */
+/* Ana sayfa başlığı: satırlar (Emre'nin metni) */
 .h1-l{display:block}
-.h1-l+.h1-l{font-size:.62em;font-weight:600;margin-top:.35em;line-height:1.25}
 
 /* Slayt okları ile hero metni çakışmasın (641–1370 px) */
 @media (min-width:641px) and (max-width:1370px){.h1v .hs .wrap.hero-in{padding-left:78px;padding-right:78px}}
