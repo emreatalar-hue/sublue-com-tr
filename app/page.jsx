@@ -47,7 +47,7 @@ const FAQ = [
 ];
 // Ana sayfadaki dönen bannerlar (5 adet): [ürün, üst etiket, başlık, metin, buton, adres]
 const SLIDES = [
-  [null, 'Sublue Su Altı Scooterları · SUBLUE Türkiye', "Bayraklı'daki mağazamızdan Türkiye'nin her yerine", "Su altı scooter'ları, su altı drone'ları, su geçirmez telefon kılıfları ve kablosuz havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.", 'Scooter Modelleri', '/su-alti-scooter/'],
+  [null, 'Sublue Su Altı Scooterları · SUBLUE Türkiye', "Bayraklı'daki mağazamızdan Türkiye'nin her yerine\nDünyanın en mavi derinliklerini yorulmadan keşfedin.", "Su altı scooter'ları, su altı drone'ları, su geçirmez telefon kılıfları ve kablosuz havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.", 'Scooter Modelleri', '/su-alti-scooter/'],
   ['vapor', 'Tekne ve açık deniz', 'SUBLUE VAPOR', 'Pervanesi gövdenin içinde dönen pompa-jet scooter. 10 km/sa hıza çıkar, 60 dakikaya kadar gider; dört renk seçeneği var.', "VAPOR'u İncele", '/vapor/'],
   ['navbow', 'Dalış ve fotoğraf', 'WhiteShark Navbow', 'Motor sesi 60 dB\'i geçmez. 2 m/s hıza çıkar, 40 metreye iner; kamera için iki montaj noktası var. Bataryası kabin bagajında taşınabilir, izin havayolunun kuralına bağlıdır.', "Navbow'u İncele", '/navbow/'],
   ['sublue-mix', 'Aile ve tatil', 'WhiteShark Mix', '3,5 kg, tek hız (1,5 m/s), üç renk. Ayar yok; basıp gidersiniz.', "Mix'i İncele", '/sublue-mix/'],
@@ -77,7 +77,7 @@ export default function Home() {
                 <div className="hero-o" />
                 <div className="wrap hero-in">
                   {i === 0
-                    ? <h1><span className="eyebrow">{eyebrow}</span>{title}</h1>
+                    ? <h1><span className="eyebrow">{eyebrow}</span>{title.split('\n').map((t, j) => <span key={j} className="h1-l">{j ? ' ' : ''}{t}</span>)}</h1>
                     : <p className="hs-t"><span className="eyebrow">{eyebrow}</span>{title}</p>}
                   <p>{text}{f && <><br /><b className="hs-f">{f}&apos;den başlayan fiyatlarla</b></>}</p>
                   <div className="hero-btns">
