@@ -1,0 +1,87 @@
+{
+ "_aciklama": "Blog yazılarının sırası (en yeni üstte). Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı listenin başına ekleyin.",
+ "order": [
+  "havuz-robotu-mu-havuz-servisi-mi",
+  "su-alti-scooter-mi-snorkel-mi-farklar",
+  "su-alti-scooter-ilk-dalis-sik-yapilan-hatalar",
+  "cocuklar-icin-su-alti-scooter-yas-ve-guvenlik-rehberi",
+  "su-alti-scooter-ile-video-cekimi-kamera-montaji",
+  "tekne-ve-yat-sahipleri-icin-su-alti-scooter-secimi",
+  "su-alti-drone-rov-nedir-ne-ise-yarar",
+  "su-alti-scooter-kiralamak-mi-satin-almak-mi",
+  "su-alti-scooter-hizi-ne-anlama-gelir",
+  "havuz-robotu-nasil-secilir-havuz-tipine-gore-rehber",
+  "su-alti-scooter-kisin-nasil-saklanir",
+  "yilbasi-hediyesi-su-alti-scooter-secimi",
+  "havuz-robotu-kisin-nasil-saklanir",
+  "kis-tatilinde-sicak-sulara-su-alti-scooter-rehberi",
+  "su-alti-scooterlari-hakkinda-bilmeniz-gereken-her-sey-baslangic-rehberi",
+  "su-alti-scooter-akusu-ve-performans",
+  "su-alti-scooter-aksesuarlari-ile-dalis-deneyiminizi-iyilestirin",
+  "su-alti-scooter-yorumlari-kullanici-deneyimlerinden-ogrenmeniz-gerekenler",
+  "su-alti-scooter-nasil-kullanilir-baslangic-rehberi",
+  "su-alti-scooter-ozellikleri-hiz-batarya-ve-performansin-sirlari",
+  "su-alti-scooter-markalari-hangi-marka-sizin-icin-en-iyi-secim",
+  "su-alti-kesiflerinde-basari-en-iyi-su-alti-scooter-modelleri",
+  "su-alti-scooter-fiyatlari-kalite-ve-performansa-gore-secim-yapin"
+ ],
+ "categories": [
+  {
+   "key": "uncategorized",
+   "name": "Su Altı Scooter Fiyatları",
+   "id": 1
+  },
+  {
+   "key": "en-iyi-su-alti-scooter-modelleri",
+   "name": "En İyi Su Altı Scooter Modelleri",
+   "id": 2
+  },
+  {
+   "key": "su-alti-scooter-markalari",
+   "name": "Su Altı Scooter Markaları",
+   "id": 3
+  },
+  {
+   "key": "su-alti-scooter-ozellikleri",
+   "name": "Su Altı Scooter Özellikleri",
+   "id": 4
+  },
+  {
+   "key": "su-alti-scooter-nasil-kullanilir",
+   "name": "Su Altı Scooter Nasıl Kullanılır",
+   "id": 5
+  },
+  {
+   "key": "su-alti-scooter-yorumlari",
+   "name": "Su Altı Scooter Yorumları",
+   "id": 6
+  },
+  {
+   "key": "su-alti-scooter-aksesuarlari",
+   "name": "Su Altı Scooter Aksesuarları",
+   "id": 7
+  },
+  {
+   "key": "su-alti-scooter-akusu",
+   "name": "Su Altı Scooter Aküsü",
+   "id": 8
+  },
+  {
+   "key": "su-alti-scooter-hakkinda-bilmeniz-gereken-her-sey",
+   "name": "Su Altı Scooter Hakkında Bilmeniz Gereken Her Şey",
+   "id": 9
+  },
+  {
+   "key": "yasam",
+   "name": "Yaşam & Tatil"
+  },
+  {
+   "key": "aile",
+   "name": "Aile & Çocuk"
+  },
+  {
+   "key": "havuz",
+   "name": "Havuz & Bahçe"
+  }
+ ]
+}

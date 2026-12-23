@@ -1,0 +1,234 @@
+{
+ "_aciklama": "Yorumlar SUBLUE resmi mağazasındaki (store.sublue.com, Loox) doğrulanmış müşteri yorumlarının Türkçe özetidir; adlar mağazada göründüğü gibidir. Yapılandırılmış veri (AggregateRating) eklenmez.",
+ "yorumlar": {
+  "vapor-pro": [
+   {
+    "ad": "Lachlan M.",
+    "metin": "Kutudan çıkar çıkmaz suya girdik; güçlü, akıcı ve çok eğlenceli.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Graham N.",
+    "metin": "Açık denizde, yüksek hızda bile dengesini koruyor; tekne günlerimizin vazgeçilmezi oldu.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Natalia H.",
+    "metin": "Batarya azaldıkça itkide belirgin bir düşüş hissetmedim, son dakikaya kadar güçlü.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   }
+  ],
+  "vapor": [
+   {
+    "ad": "Darcy H.",
+    "metin": "Gölde denedik; hızlı ve kontrolü kolay.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Elodie M.",
+    "metin": "Ada tatilinde kullandık. Menzili yeterli, seyir hızı rahat.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Maren F.",
+    "metin": "Akıntılı açık suda bile güçlü bir çekiş veriyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   }
+  ],
+  "navbow-plus": [
+   {
+    "ad": "Toby R.",
+    "metin": "Batık dalışında etrafında rahatça manevra yapabildim.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Everett C.",
+    "metin": "Ekran dalış gezilerinde gerçekten işe yarıyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Miguel S.",
+    "metin": "Kosta Rika'da beş tekneyle tur yapan bir şirketiz; Navbow+ turlarımızın parçası ve bakımı kolay.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Ella S.",
+    "metin": "Sipariş özenle paketlenmiş geldi, ürün anlatıldığı gibi.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "de"
+   }
+  ],
+  "navbow": [
+   {
+    "ad": "Gina Crane C.",
+    "metin": "Su içi turlar düzenliyorum; ek scooter, batarya ve hızlı şarj cihazı aldım. Aksiyon kameralarını scooter'lara sabitliyorum.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Brynn H.",
+    "metin": "Şnorkel ve resif için boyut, güç ve kontrol dengesi çok iyi.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Lena H.",
+    "metin": "Daha az palet çırpıyor, etrafa bakmaya daha çok zaman ayırıyorum.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "de"
+   }
+  ],
+  "whiteshark-mixpro": [
+   {
+    "ad": "Ben T.",
+    "metin": "İki oğlum birlikte tutunup çekilme oyunu oynuyor, çok eğlendiler.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Callum T.",
+    "metin": "Birkaç günlük kıyı gezisinde kullandık, hiç sıkıcı olmadı.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Chloe M.",
+    "metin": "Kapalı havuzda birkaç dakikada alıştım.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Karin H.",
+    "metin": "Teslimat ve performans iyi, hafif; ama elle tutuşu bana biraz alışılmadık geldi.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "de"
+   }
+  ],
+  "sublue-mix": [
+   {
+    "ad": "Tommas O.",
+    "metin": "Tepkileri hızlı ve çevik; dönüşler ve dalışlar çok kolay.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Wayne D M.",
+    "metin": "Çocuklar bayıldı, batarya değişimi pratik.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Josh S.",
+    "metin": "Üç tane aldık, çocuklar her gün kullanıyor; bataryaları birbirinin yerine takılabiliyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Erynn W.",
+    "metin": "Çocuklar çok eğleniyor, tavsiye ederim.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Lucas M.",
+    "metin": "Kulüp dalışında kullandım; palet çırpmadan etrafa bakmak çok daha kolay.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   }
+  ],
+  "hagul": [
+   {
+    "ad": "Melanie H.",
+    "metin": "Oğlum çok seviyor; yaklaşık bir saat dayanıyor, iki hızı var.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Frank K.",
+    "metin": "Torunlarım bayıldı, pil ömrü iyi; değiştirilebilir batarya olsa daha da iyi olurdu.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Shelayna H.",
+    "metin": "Beş yıldız; çevredeki birçok çocuk da bir tane istiyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en",
+    "puan": 5
+   },
+   {
+    "ad": "Sawyer M.",
+    "metin": "Çocuklar için yeterli çekiş var ama ürkütücü değil.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Laura S.",
+    "metin": "Rahatça çekildim, çok keyif aldım.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "it"
+   }
+  ],
+  "h1-plus-waterproof": [
+   {
+    "ad": "Steven W.",
+    "metin": "Su altı fotoğrafları çok iyi çıkıyor; uygulama ve sıcaklık göstergesi işe yarıyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   },
+   {
+    "ad": "Rachel M.",
+    "metin": "Havuzda çocuklarla video çekmek için kullandık.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   }
+  ],
+  "bluenexus-pro": [
+   {
+    "ad": "Petros S.",
+    "metin": "Evden uzaktayken kameralardan havuzu kontrol ediyorum; robot işini yapıyor.",
+    "kaynak": "SUBLUE resmi mağaza",
+    "url": "https://loox.io/s/S3TmKgmUEv",
+    "ceviri": "en"
+   }
+  ]
+ }
+}
