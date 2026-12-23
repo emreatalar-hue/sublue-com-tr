@@ -357,7 +357,7 @@ const DIL = { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', es: 'İspanyolc
 const Stars = ({ n }) => <span className="ystar" role="img" aria-label={`5 üzerinden ${n}`}>{'★★★★★'.slice(0, n)}<i>{'★★★★★'.slice(n)}</i></span>;
 
 /**
- * Gerçek kullanıcı yorumları (content/yorumlar.json). Her yorum kaynağına bağlantı verir.
+ * SUBLUE küresel kullanıcı yorumları (content/yorumlar.json): resmi SUBLUE mağazasındaki alıcılardan. Her yorum kaynağına bağlantı verir.
  * Not: Başka sitelerden alınan yorumlar için yapılandırılmış veri (AggregateRating) eklenmez; Google kurallarına aykırıdır.
  */
 export function Yorumlar({ p }) {
@@ -365,7 +365,7 @@ export function Yorumlar({ p }) {
   if (!ys.length) return null;
   return (
     <section className="wrap sec yorumlar" id="yorumlar" aria-labelledby="yorum-h">
-      <div className="y-head"><h2 id="yorum-h">Kullanıcılar ne diyor?</h2><span className="y-say">{ys.length} doğrulanmış alıcı yorumu</span></div>
+      <div className="y-head"><h2 id="yorum-h">SUBLUE küresel kullanıcı yorumları</h2><span className="y-say">SUBLUE resmi mağazasında doğrulanmış {ys.length} alıcı yorumu</span></div>
       <div className="y-list">
         {ys.slice(0, 12).map((y, i) => (
           <figure key={i} className="y">
@@ -375,7 +375,7 @@ export function Yorumlar({ p }) {
           </figure>
         ))}
       </div>
-      <p className="y-not">Yorumlar SUBLUE&apos;nun resmi mağazasındaki doğrulanmış alıcı yorumlarından Türkçeye özetlenmiştir; adlar kaynakta göründüğü gibidir.</p>
+      <p className="y-not">Yorumlar SUBLUE&apos;nun resmi küresel mağazasındaki alıcılardan alınmış ve Türkçeye özetlenmiştir; adlar kaynakta göründüğü gibidir. Bu yorumlar sublue.com.tr ya da Türkiye&apos;deki satış noktalarımızdan alışveriş yapan müşterilere ait değildir.</p>
     </section>
   );
 }

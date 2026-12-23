@@ -2655,8 +2655,8 @@
      "Derinlik sabitleme"
     ],
     [
-     "64 GB",
-     "Dahili hafıza"
+     "±50°",
+     "Kamera eğimi"
     ]
    ],
    "colors": [],
@@ -2676,10 +2676,6 @@
     [
      "Kamera",
      "HD, dikey ±50° tek eksenli pan-tilt"
-    ],
-    [
-     "Depolama",
-     "64 GB dahili"
     ],
     [
      "Kontrol",
@@ -2724,7 +2720,7 @@
     ],
     [
      "HD kamera, dikey ±50°",
-     "Kamera yukarı aşağı eğilir; kayıtlar 64 GB dahili hafızaya alınır."
+     "Kamera dikeyde yukarı ve aşağı eğilir."
     ],
     [
      "Kablolu bağlantı",
@@ -2746,8 +2742,8 @@
      "a": "100 metreye kadar çalışma derinliğine sahiptir."
     },
     {
-     "q": "Kayıtlar nereye kaydedilir?",
-     "a": "64 GB dahili hafızaya kaydedilir; kapasite ihtiyaca göre genişletilebilir."
+     "q": "Derinlik sabitleme ne işe yarar?",
+     "a": "Tek tuşla drone bulunduğu derinlikte ±1 cm hassasiyetle kalır; kumandayı bırakıp görüntüye bakabilirsiniz."
     },
     {
      "q": "Hangi işlerde kullanılır?",
@@ -2755,7 +2751,7 @@
     },
     {
      "q": "Fiyat teklifi nasıl alınır?",
-     "a": "Kullanacağınız işi WhatsApp'tan ya da telefonla yazın; kurumsal teklif ve uygulamalı tanıtım için size dönelim."
+     "a": "Kullanacağınız işi WhatsApp'tan ya da telefonla yazın; kurumsal teklif için size dönelim."
     }
    ]
   },
@@ -3243,43 +3239,27 @@
    "hero": "mix_80a9f536-273e-4d0f-b6d5-ae2bff9f55fe.jpg",
    "highlights": [
     [
-     "117 W",
-     "Güç"
-    ],
-    [
      "~2 saat",
      "Tam şarj"
     ],
     [
-     "6 kat",
-     "Koruma"
-    ],
-    [
-     "100–240 V",
-     "Giriş"
+     "122 Wh",
+     "Mix / MixPro bataryası"
     ]
    ],
    "colors": [],
    "specs": [
     [
      "Uyumluluk",
-     "WhiteShark Mix / MixPro"
+     "WhiteShark Mix / MixPro (122 Wh SUBLUE bataryası)"
     ],
     [
-     "Giriş",
-     "AC 100–240 V, 50/60 Hz, 2,5 A maks."
+     "Şarj süresi",
+     "Boştan doluya yaklaşık 2 saat"
     ],
     [
-     "Çıkış",
-     "DC 12,6 V, 7,0 A"
-    ],
-    [
-     "Ağırlık",
-     "766 g"
-    ],
-    [
-     "Gövde",
-     "ABS+PC"
+     "Kutuda",
+     "MixPro'da standart; Mix için ayrıca alınır"
     ]
    ],
    "videos": [],
@@ -3290,41 +3270,37 @@
    "cat": "aksesuar",
    "name": "SUBLUE Hızlı Şarj Cihazı A (Mix / MixPro)",
    "h1": "Hızlı Şarj A (MixPro için)",
-   "title": "Hızlı Şarj A (MixPro için) – Mix / MixPro 117 W Şarj Cihazı | Sublue Türkiye",
-   "tagline": "Mix ve MixPro bataryası için 117 W hızlı şarj cihazı.",
-   "summary": "WhiteShark Mix ve MixPro için 117 W orijinal hızlı şarj cihazı. 6 aşamalı koruma.",
-   "intro": "Hızlı Şarj Cihazı A, WhiteShark Mix ve MixPro bataryaları için. Mix'in standart şarjda yaklaşık 4 saat süren şarjı bu cihazla yaklaşık 2 saate iner; aynı gün ikinci bir tura yetişirsiniz. Altı aşamalı koruma aşırı akım, aşırı voltaj, kısa devre ve aşırı ısınmada devreye girer.",
+   "title": "Hızlı Şarj A (MixPro için) – Mix / MixPro Hızlı Şarj Cihazı | Sublue Türkiye",
+   "tagline": "Mix ve MixPro'nun 122 Wh bataryasını yaklaşık 2 saatte doldurur.",
+   "summary": "WhiteShark Mix ve MixPro'nun 122 Wh bataryası için orijinal hızlı şarj cihazı; boş bataryayı yaklaşık 2 saatte doldurur.",
+   "intro": "Hızlı Şarj Cihazı A, WhiteShark Mix ve MixPro'nun 122 Wh SUBLUE bataryası için yapılmış orijinal şarj cihazı. Boş bataryayı yaklaşık 2 saatte doldurur. MixPro'nun kutusunda bu cihaz zaten var. Mix ise standart şarj cihazıyla gelir; Mix'iniz varsa ve şarjı kısaltmak istiyorsanız bunu ayrıca alabilirsiniz.",
    "features": [
     [
      "Yaklaşık 2 saatte tam şarj",
-     "117 W; Mix ve MixPro bataryaları için."
+     "Boştan doluya. Süre bataryanın durumuna, ortam sıcaklığına ve prize göre biraz değişir."
     ],
     [
-     "Altı aşamalı koruma",
-     "Aşırı akım, aşırı voltaj, kısa devre ve aşırı ısınmaya karşı."
+     "122 Wh Mix / MixPro bataryası",
+     "Yalnız Mix ve MixPro bataryalarıyla kullanılır."
     ],
     [
-     "Giriş AC 100–240 V, 50/60 Hz",
-     "Yurt dışında da çalışır; prize göre fiş adaptörü gerekebilir."
-    ],
-    [
-     "Çıkış DC 12,6 V / 7,0 A",
-     "Ağırlık 766 g; ABS+PC gövde, düşme ve sıcaklık testlerinden geçmiştir."
+     "MixPro'da kutudan çıkar",
+     "Mix standart şarj cihazıyla gelir; bu cihaz Mix için ayrıca alınır."
     ]
    ],
    "search": "sublue",
    "faq": [
     {
      "q": "Hangi ürünlerle uyumlu?",
-     "a": "WhiteShark Mix ve WhiteShark MixPro bataryaları ile."
+     "a": "WhiteShark Mix ve WhiteShark MixPro'nun 122 Wh SUBLUE bataryalarıyla."
     },
     {
-     "q": "Şarj süresi ne kadar kısalır?",
-     "a": "Mix'in standart şarjda yaklaşık 4 saat süren şarjı yaklaşık 2 saate iner."
+     "q": "Şarj ne kadar sürer?",
+     "a": "Boş batarya yaklaşık 2 saatte dolar. Bataryanın durumu, ortam sıcaklığı ve kullandığınız priz süreyi biraz değiştirebilir."
     },
     {
-     "q": "Yurt dışında kullanılır mı?",
-     "a": "Evet, AC 100–240 V, 50/60 Hz giriş destekler."
+     "q": "MixPro aldım, bunu ayrıca almam gerekir mi?",
+     "a": "Hayır. MixPro'nun kutusunda hızlı şarj cihazı standart olarak bulunur. Bu ürün daha çok standart şarj cihazıyla gelen Mix için ya da ikinci bir şarj noktası isteyenler içindir."
     },
     {
      "q": "Başka model şarj cihazı kullanabilir miyim?",
@@ -3346,43 +3322,27 @@
    "hero": "3_9fa10d37-e8f1-42b7-8a1b-3ac21fe6f42d.jpg",
    "highlights": [
     [
-     "117 W",
-     "Güç"
-    ],
-    [
      "~2 saat",
      "Tam şarj"
     ],
     [
-     "6 kat",
-     "Koruma"
-    ],
-    [
-     "100–240 V",
-     "Giriş"
+     "158 Wh",
+     "Navbow bataryası"
     ]
    ],
    "colors": [],
    "specs": [
     [
      "Uyumluluk",
-     "Navbow"
+     "Navbow / Navbow+ (158 Wh batarya)"
     ],
     [
-     "Giriş",
-     "AC 100–240 V, 50/60 Hz, 2,5 A maks."
+     "Şarj süresi",
+     "Yaklaşık 2 saat"
     ],
     [
-     "Çıkış",
-     "DC 12,6 V, 7,0 A"
-    ],
-    [
-     "Ağırlık",
-     "766 g"
-    ],
-    [
-     "Gövde",
-     "ABS+PC"
+     "Uyarı",
+     "98 Wh bataryada kullanılmaz"
     ]
    ],
    "videos": [],
@@ -3393,37 +3353,33 @@
    "cat": "aksesuar",
    "name": "SUBLUE Hızlı Şarj Cihazı B (Navbow)",
    "h1": "Hızlı Şarj B (Navbow için)",
-   "title": "Hızlı Şarj B – Navbow için 117 W Şarj Cihazı | Sublue Türkiye",
+   "title": "Hızlı Şarj B – Navbow için 158 Wh Hızlı Şarj Cihazı | Sublue Türkiye",
    "tagline": "Navbow bataryasını yaklaşık 2 saatte dolduran şarj cihazı.",
-   "summary": "Navbow bataryası için 117 W orijinal hızlı şarj cihazı.",
-   "intro": "Hızlı Şarj Cihazı B, Navbow bataryası için. Navbow'un kutusundaki standart şarj cihazıyla yaklaşık 3,5 saat süren şarjı yaklaşık 2 saate indirir. Gün içinde yedek bataryayla dönüşümlü kullanıyorsanız bekleme süresi kısalır.",
+   "summary": "Navbow ve Navbow+'ın 158 Wh bataryası için orijinal hızlı şarj cihazı. 98 Wh bataryalarda kullanılmaz.",
+   "intro": "Hızlı Şarj Cihazı B, Navbow ve Navbow+'ın 158 Wh bataryası için. Bataryayı yaklaşık 2 saatte doldurur. Navbow'un kutusundan standart şarj cihazı çıkar; yedek bataryayla gün içinde dönüşümlü kullanıyorsanız bu cihaz bekleme süresini kısaltır. Yalnız 158 Wh bataryalar içindir, 98 Wh bataryayı bununla şarj etmeyin.",
    "features": [
     [
-     "Yaklaşık 2 saatte tam şarj",
-     "158 Wh Navbow bataryası için; standart cihazla bu süre yaklaşık 3,5 saat."
+     "Yaklaşık 2 saat",
+     "158 Wh Navbow / Navbow+ bataryası tam dolar."
     ],
     [
-     "Giriş AC 100–240 V",
-     "Seyahatte aynı cihazı kullanırsınız."
-    ],
-    [
-     "Teknik değerler",
-     "Çıkış DC 12,6 V / 7,0 A; 766 g; ABS+PC gövde; altı aşamalı koruma."
+     "98 Wh bataryaya takmayın",
+     "Cihaz yalnız 158 Wh bataryalar için; 98 Wh bataryada kullanılmamalı."
     ]
    ],
    "search": "sublue",
    "faq": [
     {
-     "q": "Hangi ürünlerle uyumlu?",
-     "a": "Navbow bataryalarıyla. Navbow kutusunda standart şarj cihazı bulunur; hızlı şarj cihazı ayrıca alınır."
+     "q": "Hangi bataryalarla kullanılır?",
+     "a": "Navbow ve Navbow+'ın 158 Wh bataryalarıyla. 98 Wh bataryayı şarj etmek için kullanılmamalı."
     },
     {
-     "q": "Şarj süresi ne kadar?",
-     "a": "Navbow bataryası yaklaşık 2 saatte dolar (standart şarjla yaklaşık 3,5 saat)."
+     "q": "Bataryayı kaç saatte doldurur?",
+     "a": "158 Wh bataryayı yaklaşık 2 saatte tam doldurur."
     },
     {
-     "q": "Yurt dışında kullanılır mı?",
-     "a": "Evet, AC 100–240 V, 50/60 Hz giriş destekler."
+     "q": "Navbow'un kutusunda var mı?",
+     "a": "Hayır, Navbow standart şarj cihazıyla gelir; hızlı şarj cihazı ayrıca alınır."
     },
     {
      "q": "Başka model şarj cihazı kullanabilir miyim?",
@@ -3431,7 +3387,7 @@
     },
     {
      "q": "Navbow+ için ayrıca almam gerekir mi?",
-     "a": "Navbow+'ın kutusunda hızlı şarj cihazı ve şarj standı zaten bulunur."
+     "a": "Navbow+'ın kutusunda hızlı şarj cihazı ve şarj standı zaten bulunur. İkinci bir şarj noktası istiyorsanız alabilirsiniz."
     }
    ]
   },

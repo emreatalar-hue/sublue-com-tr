@@ -39,6 +39,10 @@ for t in P:
         specs = [[a['k'], a['v']] for a in e['specs']]
         if t['slug'] == 'fast-charge-b':
             specs = [[a, 'Navbow' if a == 'Uyumluluk' else b] for a, b in specs]
+        if 'specs' in x:  # eski sitedeki teknik tablo resmi kaynakla uyuşmuyorsa yerine geçer (ör. hızlı şarj cihazları)
+            specs = x['specs']
+        if 'specs_drop' in x:  # resmi kaynakta bulunmayan satırlar çıkarılır (ör. Mini H "Depolama")
+            specs = [s for s in specs if s[0] not in set(x['specs_drop'])]
         p = {'card': x.get('card', e['card']), 'imgs': imgs, 'hero': x.get('hero', e['hero']), 'highlights': x.get('highlights') or [[b, ''] for b in e['badges']],
              'colors': [], 'specs': specs, 'modes': None, 'box': x.get('box'), 'videos': x.get('videos', []), 'instagram': x.get('instagram', []),
              'igTag': x.get('igTag', 'sublue'), 'variants': x.get('variants'), 'buy': [], 'storeHandle': None, 'uses': e.get('uses')}

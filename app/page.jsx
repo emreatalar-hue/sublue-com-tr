@@ -42,7 +42,7 @@ const FAQ = [
   ['Sublue.com.tr kime ait?', "Sublue.com.tr, SUBLUE Türkiye ithalatçısı Erke Marine'in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Ltd. Şti. tarafından işletilmektedir. Satış noktalarımızın hepsinde aynı garanti ve servis geçerlidir."],
   ['Nereden satın alabilirim?', 'Her ürün sayfasındaki "Satın Al" butonu sizi sualtiscooter.com\'daki ilgili renk ve pakete götürür; altında diğer satış noktalarımızın arama sonuçları yer alır. WhatsApp\'tan yazarak da sipariş verebilirsiniz.'],
   ['Kargo ne zaman çıkar, ürün nasıl gelir?', "Hafta içi 14.00'e kadar verilen siparişler aynı gün kargoya verilir. Ürün orijinal, açılmamış kutusunda gelir."],
-  ['İzmir\'deki mağazanıza gelebilir miyim?', "Evet. Mağazamız Bayraklı'da; model seçimi ve kullanım için yüz yüze danışmanlık veriyoruz. Gelmeden önce WhatsApp'tan haber verirseniz ilgilendiğiniz modeli hazırlarız."],
+  ['İzmir\'deki mağazanıza gelebilir miyim?', "Evet, mağazamız Bayraklı'da. Teşhir ürünümüz yok; ürünler kapalı kutusunda satılır. Gelip ürününüzü kapalı kutusunda teslim alabilir, model seçimi ve kullanımla ilgili sorularınızı yüz yüze sorabilirsiniz. Gelmeden önce WhatsApp'tan yazarsanız modelin stokta olup olmadığına bakarız."],
   ['Hangi modeli seçmeliyim?', 'Nerede kullanacağınız (havuz, şnorkel, tüplü dalış, tekne), kimin kullanacağı ve uçakla taşıyıp taşımayacağınız seçimi belirler. 30 saniyelik model seçim testini çözün ya da WhatsApp\'tan yazın.'],
 ];
 // Ana sayfadaki dönen bannerlar (5 adet): [ürün, üst etiket, başlık, metin, buton, adres]
@@ -187,7 +187,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
 
         <section className="sec awards"><div className="wrap">
           <h2 className="sm">Tasarım ve inovasyonda ödüllü</h2>
-          <p className="lead">SUBLUE ürünleri, Tüketici Teknoloji Derneği'nin (CTA) verdiği CES İnovasyon Ödülleri dahil uluslararası ödüller aldı.</p>
+          <p className="lead">SUBLUE ürünlerinin aldığı ödüllerden bazıları.</p>
           <div className="awards-row">{AWARDS.map((x) => <img key={x} src={x} alt="Ödül" loading="lazy" />)}</div>
         </div></section>
 

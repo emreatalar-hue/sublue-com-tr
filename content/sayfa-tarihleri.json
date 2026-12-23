@@ -2,7 +2,7 @@
  "_aciklama": "Sitemap lastmod tarihleri; elle düzenlemeyin: sabit sayfa veya ürün içeriği değişince \"npm run tarihler\" çalıştırın (scripts/sayfa-tarihleri.mjs).",
  "sayfalar": {
   "/sss/": {
-   "ozet": "6d06543f38725792fc2238bc240cb63a4bb3978723a24f24b57cdfee615f4742",
+   "ozet": "94fef3aea98580a9423b2eff9e33c8448e5ee50a67da3580637ec3d9cff14088",
    "tarih": "2026-12-23"
   },
   "/iletisim/": {
@@ -10,7 +10,7 @@
    "tarih": "2026-12-12"
   },
   "/hakkimizda/": {
-   "ozet": "1a2bcd73f14704daf61a621c90fe1c0a69a6f0d092370aa3ad224650e09a247e",
+   "ozet": "3629e4b3cf4f1c48bc97386c68c0b6392f6103abdfa2241d8ed8ec96e5915d94",
    "tarih": "2026-12-23"
   },
   "/videos/": {
@@ -82,7 +82,7 @@
    "tarih": "2026-12-23"
   },
   "/whiteshark-mini-h/": {
-   "ozet": "590441ed3401bfca3e2d8aac3012142c95e7e32929d3c5cdc31294f6f580cf11",
+   "ozet": "f4d8c919da17f87902066af698c4b83ba1921e6787513fb6f04c4b44e80c06ca",
    "tarih": "2026-12-23"
   },
   "/hetun-v-c/": {
@@ -102,11 +102,11 @@
    "tarih": "2026-12-23"
   },
   "/fast-charge-a/": {
-   "ozet": "281fc4213ccc94e93390fa72eda005743527d5cd3f4d4f4c22a26cae8308a86e",
+   "ozet": "e8baecc9b5eca992c40e1c8057ac038add426a64826d051ccae8fa58f6c15a1f",
    "tarih": "2026-12-23"
   },
   "/fast-charge-b/": {
-   "ozet": "daccc3aa360792ea11d91c8023899811c2c1836c5e7b1576aa0c9e94558d3d39",
+   "ozet": "efcb9aed0acea662340938402c1e2bb4d77124280fa5b68c1e27905098095dad",
    "tarih": "2026-12-23"
   },
   "/kaydirmaz-etiket/": {
