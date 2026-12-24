@@ -1,6 +1,7 @@
 {
  "_aciklama": "Blog yazılarının sırası (en yeni üstte). Yeni yazı: content/rehber/<slug>.html oluşturup slug'ı listenin başına ekleyin.",
  "order": [
+  "su-alti-scooter-havuzda-kullanilir-mi",
   "su-alti-scooter-yuzerlik-ayari-ve-trim",
   "havuz-robotu-mu-havuz-servisi-mi",
   "su-alti-scooter-mi-snorkel-mi-farklar",
