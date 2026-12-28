@@ -11,6 +11,7 @@
 - Orijinal SUBLUE logosu ve sublueizmir.com ile aynı Kyoto alacakaranlık renk paleti kullanılır.
 - Mühürlü kutular mağazada asla açılmaz; site metni kutunun müşteri için açıldığını söyleyemez. Garanti 2 yıldır.
 - Tini, Altivs ve Swii ürün gamından çıkarıldı.
+- Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); mevcutlar kalır. Sayfada yorumların kaynağı (SUBLUE resmi küresel mağazası, store.sublue.com) açıkça yazılır, "doğrulanmış" ibaresi kullanılmaz; `tests/icerik.test.js` mevcut yorumları dondurur.
 - Navbow+ menü, kategoriler, karşılaştırma ve Google'da listelenmeye devam eder; sitede "Türkiye'de satılmıyor" ifadesi kullanılmaz.
 - Fiyatlar sualtiscooter.com'dan canlı gelir; sayfaya elle fiyat yazılmaz.
 - Sabit sayfa veya ürün içeriği değişince `npm run tarihler` çalıştırılır ve `content/sayfa-tarihleri.json` değişiklikle birlikte gönderilir (sitemap'teki son değişiklik tarihleri buradan gelir; `npm test` güncel değilse düşer).

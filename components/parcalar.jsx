@@ -103,7 +103,7 @@ export function Shell({ cat, waMsg = 'Merhaba, SUBLUE ürünleri hakkında bilgi
         </div>
         <div className="wrap legal">
           <p><b>Bu site, SUBLUE Türkiye ithalatçısı Erke Marine&apos;in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Limited Şirketi tarafından işletilmektedir.</b> Online satışlar sualtiscooter.com mağazamız üzerinden güvenli ödeme ile tamamlanır.</p>
-          <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
+          <p className="kunye">Unvan: {CONTACT.unvan} · Vergi Dairesi: {CONTACT.vergi_dairesi} · VKN: {CONTACT.vkn}{CONTACT.mersis ? <> · MERSİS: {CONTACT.mersis}</> : null}{CONTACT.kep ? <> · KEP: {CONTACT.kep}</> : null}{CONTACT.oda ? <> · Kayıtlı olduğu meslek odası: {CONTACT.oda}</> : null}{CONTACT.etbis ? ' · ETBİS\'e kayıtlıdır' : ''} · Adres: {CONTACT.adres}</p>
           <p>SUBLUE ve ilgili ürün adları SUBLUE&apos;nun tescilli markalarıdır. © 2027 sublue.com.tr · Tüm hakları saklıdır.</p>
         </div>
         <button type="button" className="totop" aria-label="Yukarı çık">↑</button>
@@ -357,7 +357,8 @@ const DIL = { en: 'İngilizce', de: 'Almanca', fr: 'Fransızca', es: 'İspanyolc
 const Stars = ({ n }) => <span className="ystar" role="img" aria-label={`5 üzerinden ${n}`}>{'★★★★★'.slice(0, n)}<i>{'★★★★★'.slice(n)}</i></span>;
 
 /**
- * SUBLUE küresel kullanıcı yorumları (content/yorumlar.json): resmi SUBLUE mağazasındaki alıcılardan. Her yorum kaynağına bağlantı verir.
+ * SUBLUE küresel kullanıcı yorumları (content/yorumlar.json): resmi SUBLUE mağazasındaki (store.sublue.com) kullanıcı yorumlarından, Türkçe özet. Her yorum kaynağına bağlantı verir.
+ * Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); mevcutlar kalır (tests/icerik.test.js dondurur).
  * Not: Başka sitelerden alınan yorumlar için yapılandırılmış veri (AggregateRating) eklenmez; Google kurallarına aykırıdır.
  */
 export function Yorumlar({ p }) {
@@ -365,7 +366,7 @@ export function Yorumlar({ p }) {
   if (!ys.length) return null;
   return (
     <section className="wrap sec yorumlar" id="yorumlar" aria-labelledby="yorum-h">
-      <div className="y-head"><h2 id="yorum-h">SUBLUE küresel kullanıcı yorumları</h2><span className="y-say">SUBLUE resmi mağazasında doğrulanmış {ys.length} alıcı yorumu</span></div>
+      <div className="y-head"><h2 id="yorum-h">SUBLUE küresel kullanıcı yorumları</h2><span className="y-say">SUBLUE resmi küresel mağazasından (store.sublue.com) {ys.length} kullanıcı yorumu</span></div>
       <div className="y-list">
         {ys.slice(0, 12).map((y, i) => (
           <figure key={i} className="y">
@@ -375,7 +376,7 @@ export function Yorumlar({ p }) {
           </figure>
         ))}
       </div>
-      <p className="y-not">Yorumlar SUBLUE&apos;nun resmi küresel mağazasındaki alıcılardan alınmış ve Türkçeye özetlenmiştir; adlar kaynakta göründüğü gibidir. Bu yorumlar sublue.com.tr ya da Türkiye&apos;deki satış noktalarımızdan alışveriş yapan müşterilere ait değildir.</p>
+      <p className="y-not">Yorumlar SUBLUE&apos;nun resmi küresel mağazasında (store.sublue.com) yayımlanan kullanıcı yorumlarından alınmıştır; yabancı dildeki yorumlar Türkçeye özetlenmiştir, özgün metin her yorumun kaynak bağlantısındadır. Adlar kaynakta göründüğü gibidir. Bu yorumlar sublue.com.tr, Erke Marine ya da Türkiye&apos;deki diğer satış noktalarımızdan alışveriş yapan müşterilere ait değildir.</p>
     </section>
   );
 }

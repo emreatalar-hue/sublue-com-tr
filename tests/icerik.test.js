@@ -138,6 +138,19 @@ test('kullanıcı yorumları: yalnızca kaynağı belli gerçek yorumlar', () =>
   assert.deepStrictEqual(errs, []);
 });
 
+// Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); mevcutlar kalır ve değiştirilmez.
+// Yorumlar 28.12.2026 hâliyle dondurulmuştur: sayı, ürün dağılımı ve içerik (özet) sabittir.
+test('kullanıcı yorumları dondurulmuş: yeni dış yorum eklenmez, mevcutlar değişmez', async () => {
+  const { createHash } = await import('node:crypto');
+  const Y = C('yorumlar.json').yorumlar || {};
+  const SAYI = { 'vapor-pro': 3, vapor: 3, 'navbow-plus': 4, navbow: 3, 'whiteshark-mixpro': 4, 'sublue-mix': 5, hagul: 5, 'h1-plus-waterproof': 2, 'bluenexus-pro': 1 };
+  const say = Object.fromEntries(Object.entries(Y).map(([k, v]) => [k, Array.isArray(v) ? v.length : -1]));
+  assert.deepStrictEqual(say, SAYI, 'yorum sayısı/ürünleri değişti: dış kaynaktan yeni yorum eklenmez (OTOMASYON.md Görev B/4)');
+  assert.strictEqual(Object.values(say).reduce((a, b) => a + b, 0), 30);
+  const ozet = createHash('sha256').update(JSON.stringify(Y)).digest('hex');
+  assert.strictEqual(ozet, 'c0265776c68d408e72c52bca552e9bd5a99cdc60df223194905fdd4dff1fd9cb', 'mevcut yorumlar değiştirilmez');
+});
+
 // ---- kategori sayfaları, karşılaştırma ve yönlendirmeler: sayfaya doğrudan HTML olarak basılan içerik güvenli olmalı
 const HTML_BAD = [/<(script|iframe|style|object|embed|form|input|link|meta|base|svg|math)\b/i, /\son[a-z]+\s*=/i, /javascript:|vbscript:|data:text\/html/i, /\bsrcdoc\s*=/i];
 const htmlOk = (w, h, errs) => { if (typeof h === 'string') for (const re of HTML_BAD) if (re.test(h)) errs.push(`${w}: ${re}`); };

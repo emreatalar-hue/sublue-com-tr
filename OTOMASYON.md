@@ -77,9 +77,9 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 
 ---
 
-## Görev B — yeni fotoğraf, YouTube, Instagram ve kullanıcı yorumları
+## Görev B — yeni fotoğraf, YouTube ve Instagram
 
-Sırayla dört kaynağa bak; her biri için yalnızca **gerçekten yeni ve uygun** olanı ekle.
+Sırayla üç kaynağa bak (4. madde yalnız yorum yasağını hatırlatır); her biri için yalnızca **gerçekten yeni ve uygun** olanı ekle.
 
 ### 1. Fotoğraflar
 - Kaynak: **store.sublue.com/products.json** (resmi küresel mağaza; ürün eşlemesi `content/urunler.json` → `storeHandle`). Site ayrıca günlük olarak yeni fotoğrafları kendisi tespit edip e-postayla bildirir (`/api/gorsel?durum=ANAHTAR`).
@@ -98,17 +98,9 @@ Sırayla dört kaynağa bak; her biri için yalnızca **gerçekten yeni ve uygun
 - Biçim: `https://www.instagram.com/sublueturkey/reel/<KOD>/` veya `/p/<KOD>/` (sondaki `/` dahil). En yeni gönderi listenin başına; ürün başına **en fazla 8** (fazlası en eskiden silinir).
 - Instagram erişime izin vermezse bu adımı atla ve raporda belirt.
 
-### 4. Kullanıcı yorumları (ürün sayfalarında gösterilir)
-- **Yalnızca gerçek, herkese açık ve kaynağı gösterilebilen yorumlar.** İzinli kaynaklar: sualtiscooter.com ürün sayfaları, store.sublue.com ürün yorumları, Google (Batı Teknoloji / Sublue İzmir işletme yorumları), Trendyol, Hepsiburada, Amazon, YouTube ve Instagram yorumları.
-- Yorum metni **değiştirilmeden** alınır (yazım hatası düzeltilmez, kısaltılmaz; çok uzunsa o yorum alınmaz). Yabancı dildeki yorum Türkçeye sadık şekilde çevrilir; `ceviri` alanına dil kodu (`en`), `orijinal` alanına özgün metin yazılır.
-- Kişi adı gizlilik için **ad + soyadın baş harfi** biçiminde yazılır ("Mehmet K."); yalnızca kullanıcı adı varsa o yazılır.
-- Olumsuz yorumlar da gerçekse **ayıklanmaz**; seçici davranmak güveni zedeler. Hakaret, kişisel bilgi (telefon, adres), reklam/spam içeren yorumlar alınmaz.
-- Biçim (`content/yorumlar.json` → `yorumlar` → `<ürün slug>`):
-```json
-{ "ad": "Mehmet K.", "puan": 5, "metin": "…", "tarih": "2026-11-20", "kaynak": "sualtiscooter.com", "url": "https://www.sualtiscooter.com/…" }
-```
-  `kaynak` şu adlardan biri olmalı: `sualtiscooter.com`, `store.sublue.com`, `Google`, `Trendyol`, `Hepsiburada`, `Amazon`, `YouTube`, `Instagram`; `url` o siteye ait olmalı. Puan verilmemiş yorumlar (YouTube/Instagram) alınmaz.
-- Daha önce eklenmiş yorumu tekrar ekleme. Ürün başına sayfada en yeni 12 yorum görünür.
+### 4. Kullanıcı yorumları — yeni yorum eklenmez
+- **Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); mevcutlar kalır.** Bu görev `content/yorumlar.json` dosyasına dokunmaz: yorum eklemez, değiştirmez, silmez. `tests/icerik.test.js` mevcut yorumları dondurur; yorumlarda herhangi bir ekleme ya da değişiklik testi düşürür.
+- Mevcut yorumlar SUBLUE resmi küresel mağazasındaki (store.sublue.com, Loox) kullanıcı yorumlarının Türkçe özetidir; sayfada kaynakları açıkça belirtilir ve "doğrulanmış" gibi bir ibare kullanılmaz.
 - Bu yorumlar için Google'a "yıldız" yapılandırılmış verisi eklenmez (başka sitelerden alınan yorumlarda Google kurallarına aykırıdır).
 
 ---

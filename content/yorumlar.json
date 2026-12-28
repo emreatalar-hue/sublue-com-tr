@@ -1,5 +1,5 @@
 {
- "_aciklama": "Yorumlar SUBLUE resmi mağazasındaki (store.sublue.com, Loox) doğrulanmış müşteri yorumlarının Türkçe özetidir; adlar mağazada göründüğü gibidir. Yapılandırılmış veri (AggregateRating) eklenmez.",
+ "_aciklama": "Yorumlar SUBLUE resmi küresel mağazasındaki (store.sublue.com, Loox) kullanıcı yorumlarının Türkçe özetidir; adlar mağazada göründüğü gibidir. Dış kaynaktan yeni yorum eklenmez (Emre'nin kararı, 2026-12-28); mevcutlar kalır ve değiştirilmez (tests/icerik.test.js dondurur). Yapılandırılmış veri (AggregateRating) eklenmez.",
  "yorumlar": {
   "vapor-pro": [
    {
