@@ -103,3 +103,32 @@ Fotoğraf listesi: `content/urunler.json` → her ürünün `imgs` (galeri sıra
 ```
 
 Kurulum ve yayın adımları: **KURULUM.md**
+
+## Yapay zekâ asistanı (varsayılan kapalı)
+
+Sağ altta "Soru sor" düğmesi; pesinkaca.com'daki asistanın isimsiz uyarlaması (`lib/asistan-*.js`, `components/asistan/`, `app/api/asistan/[action]`).
+Ürün bilgisi, fiyat ve stok yalnız sitenin kataloğundan; SUBLUE ürünlerinde resmi SUBLUE siteleri, başka marka ürünle teknik kıyasta üreticinin
+sitesi web'de araştırılır. Müşteriye kişisel bilgi yazmaması söylenir; modele giden metinde kişisel bilgiler gizlenir. Değerleri yalnız Easypanel → Environment'a girin; Git'e yazmayın.
+
+| Değişken | Ne işe yarar |
+|---|---|
+| `ASISTAN` | `1` olursa asistan açılır (ayrıca `ANTHROPIC_API_KEY` gerekir). Tanımsızken düğme yok, `/api/asistan/ayar` 200 `{acik:false}`, diğer `/api/asistan/*` uçları 404, gizlilik metninde asistan bölümü yok. |
+| `ANTHROPIC_API_KEY` | Anthropic API anahtarı (yalnız sunucuda). |
+| `ASISTAN_MODEL` | Model kimliği (varsayılan `claude-sonnet-5-6`). |
+| `ASISTAN_GUNLUK_LIMIT_USD` | Günlük harcama tavanı, USD (varsayılan 5). Dolunca API çağrılmaz, WhatsApp/telefon gösterilir. |
+| `ASISTAN_EFFORT`, `ASISTAN_THINKING` | Düşünme ayarı (varsayılan effort `low`, thinking gönderilmez). |
+| `ASISTAN_FIYAT_GIRDI`, `ASISTAN_FIYAT_CIKTI`, `ASISTAN_FIYAT_ONBELLEK_YAZ`, `ASISTAN_FIYAT_ONBELLEK_OKU`, `ASISTAN_FIYAT_ARAMA` | Maliyet hesabı için fiyat tablosunu ezer (isteğe bağlı). |
+| `ASISTAN_VERI_DIZIN` | Yazışma kaydının klasörü (kalıcı volume içinde: `/app/data/asistan`). Tanımsız/yazılamazsa kayıt kapalı, asistan çalışır. |
+| `ASISTAN_SIFRE_ANAHTAR` | Kayıt şifreleme anahtarı (en az 32 karakter, rastgele). Yoksa kayıt kapalı. Değişirse eski kayıtlar okunamaz. |
+| `ASISTAN_SAKLAMA_GUN` | Yazışmaların saklanma süresi, gün (varsayılan 90). |
+| `ASISTAN_DISK_MB` | Kayıtların toplam boyut sınırı, MB (varsayılan 200; aşılırsa en eski silinir). |
+| `ASISTAN_YONETIM_SIFRE` | `/yonetim/asistan` giriş şifresi, **en az 12 karakter**. Sayfa yalnız bu şifre VE yazışma kaydı (`ASISTAN_VERI_DIZIN` + geçerli `ASISTAN_SIFRE_ANAHTAR`) tanımlıysa açılır; değilse 404. Şifre 12 karakterden kısaysa yönetim kapalıdır (günlükte tek satır uyarı). `ASISTAN=1` aranmaz: asistan kapatılsa da eski yazışmalar okunabilir. Giriş: IP başına 10 dakikada 5, toplam 10 dakikada 30 deneme (aşılınca herkes için 10 dakika kilit). |
+| `ASISTAN_YONETIM_IP` | İsteğe bağlı: yönetim sayfasına izin verilen IP'ler (virgülle). |
+| `ASISTAN_API_URL` | Yalnız testler için sahte API adresi (üretimde tanımlanmaz). |
+
+**Yazışma kaydı için Easypanel'de volume:** uygulama yetkisiz `node` kullanıcısıyla çalışır ve `docker-entrypoint.sh` yalnız `/app/data`'yı
+yazılabilir yapar; bu yüzden kayıt `/app/data` altına konur. Uygulama → Mounts: `/app/data` için bir Volume yoksa "Add Volume" ile ekleyin
+(Mount Path `/app/data`). Sonra Environment'a `ASISTAN_VERI_DIZIN=/app/data/asistan`, `ASISTAN_SIFRE_ANAHTAR`
+(`node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`) ve `ASISTAN_YONETIM_SIFRE` girilip yeniden dağıtılır.
+Kayıtlarda müşteri mesajının yalnız gizlenmiş hâli ve asistan yanıtları bulunur (AES-256-GCM); IP ve tarayıcı bilgisi saklanmaz.
+Yönetim sayfası: `https://sublue.com.tr/yonetim/asistan/` (noindex, robots.txt'te kapalı).

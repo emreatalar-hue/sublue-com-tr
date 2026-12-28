@@ -24,7 +24,7 @@ const SABIT = {
   '/videos/': ['app/videos/page.jsx', 'content/site.json#instagram,instagramHandle'],
   '/urun-ozellikleri/': ['app/urun-ozellikleri/page.jsx', 'content/site.json#specs'],
   '/guvenlik/': ['app/guvenlik/page.jsx', 'content/site.json#safety,servis'],
-  '/gizlilik/': ['app/gizlilik/page.jsx', 'content/yasal/gizlilik.html', 'content/site.json#contact.unvan,contact.adres,contact.tel,contact.eposta'],
+  '/gizlilik/': ['app/gizlilik/page.jsx', 'content/yasal/gizlilik.html', 'content/yasal/gizlilik-asistan.html', 'content/site.json#contact.unvan,contact.adres,contact.tel,contact.eposta'],
   '/cerez-politikasi/': ['app/cerez-politikasi/page.jsx', 'content/yasal/cerez-politikasi.html', 'content/site.json#contact.unvan,contact.adres,contact.tel,contact.eposta'],
   '/karsilastirma/': ['app/karsilastirma/page.jsx', 'content/karsilastirma.json'],
 };

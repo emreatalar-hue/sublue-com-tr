@@ -107,7 +107,7 @@ export function server(H, pages, dir) {
       }
       if (pathname === '/robots.txt') {
         const r = H.robots();
-        return sendResp(new Response(`User-Agent: ${r.rules.userAgent}\nAllow: ${r.rules.allow}\nDisallow: ${r.rules.disallow}\n\nSitemap: ${r.sitemap}\n`, { headers: { 'Content-Type': 'text/plain' } }));
+        return sendResp(new Response(`User-Agent: ${r.rules.userAgent}\nAllow: ${r.rules.allow}\n${[].concat(r.rules.disallow).map((d) => `Disallow: ${d}`).join('\n')}\n\nSitemap: ${r.sitemap}\n`, { headers: { 'Content-Type': 'text/plain' } }));
       }
       if (pathname === '/manifest.webmanifest') return sendResp(Response.json(H.manifest()));
       const key = pathname.replace(/\/$/, '') || '/';

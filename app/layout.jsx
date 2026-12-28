@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import Script from 'next/script';
 import { GA_ID, SITE } from '@/lib/site';
+import AsistanSlot from '@/components/asistan/AsistanSlot';
 
 export const metadata = {
   metadataBase: new URL(SITE),
@@ -31,6 +32,8 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
+        {/* Yapay zekâ asistanı: açık olup olmadığı çalışma anında sorulur; kapalıyken hiçbir şey çizilmez (components/asistan) */}
+        <AsistanSlot />
         {/* Etkileşimler (menü, renk seçimi, canlı fiyat, form, çerez, arama…): sayfa hidrasyonundan sonra çalışır */}
         <Script src={`/assets/app.js${APP_V ? '?v=' + APP_V : ''}`} strategy="afterInteractive" />
       </body>
