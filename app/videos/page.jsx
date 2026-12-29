@@ -1,7 +1,7 @@
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
-import { Shell, Player, ext } from '@/components/parcalar';
-import { INSTAGRAM, IG_HANDLE } from '@/lib/site';
+import { Shell, Player, JsonLd, ext } from '@/components/parcalar';
+import { INSTAGRAM, IG_HANDLE, konumLd } from '@/lib/site';
 
 export const revalidate = 3600;
 export const metadata = meta('', '/videos/', 'Videolar | Sublue Su Altı Scooter Videoları',
@@ -21,6 +21,7 @@ export default function Videolar() {
           <Player vs={p.videos} />
         </section>
       ))}
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Videolar', '/videos/']])} />
     </Shell>
   );
 }

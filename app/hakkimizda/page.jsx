@@ -1,4 +1,4 @@
-import { ORG, SITECFG, CONTACT, MAPQ, STORES, wa } from '@/lib/site';
+import { ORG, SITECFG, CONTACT, MAPQ, STORES, wa, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Trust, JsonLd, ext } from '@/components/parcalar';
@@ -31,6 +31,7 @@ export default function Hakkimizda() {
         <Trust stok={false} />
       </section>
       <JsonLd data={ORG} />
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Hakkımızda', '/hakkimizda/']])} />
     </Shell>
   );
 }

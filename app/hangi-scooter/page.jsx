@@ -1,6 +1,6 @@
 // "Hangi scooter bana uygun?" testi: 5 soru, puanlama tarayıcıda (inline), sonuç ürün kartı + fiyat/stok
 import { tl } from '@/lib/util';
-import { wa, img } from '@/lib/site';
+import { wa, img, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, InlineScript, JsonLd, js, ext } from '@/components/parcalar';
@@ -97,6 +97,7 @@ if(window.gtag)gtag('event','quiz_complete',{item_id:top[0]});}
 r.addEventListener('click',function(e){var o=e.target.closest('.qz-o');if(o){var i=+o.closest('.qz-step').dataset.i;A[i]=o.dataset.v;A.length=i+1;i+1<st.length?show(i+1):done();return}
 var b=e.target.closest('.qz-back');if(b){show(+b.closest('.qz-step').dataset.i-1);return}if(e.target.closest('.qz-again')){A=[];show(0)}});show(0);})();`} />
       <JsonLd data={faq} />
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Hangi Scooter Bana Uygun?', '/hangi-scooter/']])} />
     </Shell>
   );
 }

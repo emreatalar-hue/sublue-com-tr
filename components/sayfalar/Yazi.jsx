@@ -10,7 +10,7 @@ import { Ic } from '@/components/ikonlar';
 export function yaziMeta(slug) {
   const g = GUIDES.find((x) => x.slug === slug);
   if (!g) return {};
-  return meta('', `/${slug}/`, `${g.title} | Sublue Türkiye`, g.desc, { image: ogImage(g.img, g.title), type: 'article' });
+  return meta('', `/${slug}/`, `${g.title} | Sublue Türkiye`, g.metaDesc || g.desc, { image: ogImage(g.img, g.title), type: 'article' });
 }
 
 /** Yazıdaki <h2> başlıklarına sıra numaralı kimlik verir ve içindekiler listesini çıkarır */
@@ -48,7 +48,8 @@ export default function Rehber({ slug }) {
   const gbc = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana Sayfa', item: SITE + '/' },
     { '@type': 'ListItem', position: 2, name: 'Blog', item: SITE + '/blog/' },
-    { '@type': 'ListItem', position: 3, name: g.title, item: `${SITE}/${g.slug}/` }] };
+    { '@type': 'ListItem', position: 3, name: GCATN[g.cat], item: `${SITE}/category/${g.cat}/` },
+    { '@type': 'ListItem', position: 4, name: g.title, item: `${SITE}/${g.slug}/` }] };
 
   return (
     <Shell cat={cat}>

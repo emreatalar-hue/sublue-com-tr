@@ -10,7 +10,7 @@ import { Shield, Chat, Pin } from '@/components/ikonlar';
 export const revalidate = 600; // fiyat/stok değişince sayfa en geç 10 dk içinde yenilenir
 
 export const metadata = meta('', '/', 'Sublue Su Altı Scooterları | Sublue Türkiye',
-  "SUBLUE su altı scooter'ları (VAPOR Pro, VAPOR, Navbow, MixPro, Mix, Hagul EZ), su altı drone'ları, H1 kılıflar ve BlueNexus havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.");
+  "SUBLUE su altı scooter'ları, su altı drone'ları, H1 kılıflar ve havuz robotları. 2 yıl garanti; hafta içi 14.00'e kadar verilen siparişler aynı gün kargoda.");
 
 const WP = '/wp-content/uploads/2024/09/';
 const HERO_POSTER = '/img/68de57ff7987-1600.webp';

@@ -1,8 +1,8 @@
 // Eski adresler: /urun-ozellikleri/?specs_img=724 vb.
-import { SITECFG, img } from '@/lib/site';
+import { SITECFG, img, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
-import { Shell } from '@/components/parcalar';
+import { Shell, JsonLd } from '@/components/parcalar';
 
 export const metadata = meta('', '/urun-ozellikleri/', 'Ürün Özellikleri | Sublue Su Altı Scooter Teknik Tabloları',
   'SUBLUE su altı scooter modellerinin karşılaştırmalı teknik özellikleri: hız, itki, derinlik, batarya, ağırlık.');
@@ -27,6 +27,7 @@ export default async function Ozellikler({ searchParams }) {
           </div>
         ))}
       </section>
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Ürün Özellikleri', '/urun-ozellikleri/']])} />
     </Shell>
   );
 }

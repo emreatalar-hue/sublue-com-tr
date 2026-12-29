@@ -45,7 +45,8 @@
   {
    "key": "su-alti-scooter-markalari",
    "name": "Su Altı Scooter Markaları",
-   "id": 3
+   "id": 3,
+   "intro": "Su altı scooter markaları ilk bakışta birbirine benzer; farkı itki tipi, batarya kapasitesi, servis ve yedek parça ortaya çıkarır. Bu bölümde marka seçerken bakılacak noktaları, uçakta batarya sınırlarını ve Türkiye'de garanti ile servisin nasıl işlediğini bulabilirsiniz. SUBLUE modellerini <a href=\"/karsilastirma/\">karşılaştırma tablosunda</a> yan yana görebilir, kararsızsanız <a href=\"/hangi-scooter/\">model seçim testini</a> çözebilirsiniz."
   },
   {
    "key": "su-alti-scooter-ozellikleri",
@@ -60,7 +61,8 @@
   {
    "key": "su-alti-scooter-yorumlari",
    "name": "Su Altı Scooter Yorumları",
-   "id": 6
+   "id": 6,
+   "intro": "Bir yorumun size uyup uymadığını anlamak için yazanın cihazı hangi suda ve hangi hızda kullandığını bilmek gerekir. Bu bölümde su altı scooter yorumlarını okurken nelere bakacağınızı, süre şikâyetlerinde hız modunun neden önemli olduğunu ve bize sık sorulan soruların kısa cevaplarını bulursunuz. Modellerin üretici değerleri <a href=\"/karsilastirma/\">karşılaştırma tablosundadır</a>."
   },
   {
    "key": "su-alti-scooter-aksesuarlari",
@@ -70,7 +72,8 @@
   {
    "key": "su-alti-scooter-akusu",
    "name": "Su Altı Scooter Aküsü",
-   "id": 8
+   "id": 8,
+   "intro": "Batarya, su altı scooter'ında hem suda kalacağınız süreyi hem de cihazı uçağa alıp alamayacağınızı belirler. Bu bölümde SUBLUE modellerinin batarya kapasiteleri ve şarj süreleri, kullanım süresini kısaltan etkenler, yedek batarya kararı ve kış boyunca saklama üzerine yazılar bulunur. Yedek bataryalar ve hızlı şarj cihazları <a href=\"/aksesuarlar/\">aksesuarlar sayfasında</a> listelenir."
   },
   {
    "key": "su-alti-scooter-hakkinda-bilmeniz-gereken-her-sey",
@@ -79,11 +82,13 @@
   },
   {
    "key": "yasam",
-   "name": "Yaşam & Tatil"
+   "name": "Yaşam & Tatil",
+   "intro": "Su altı scooter'ını tatil planına katmak isteyenler için bilgiler burada toplanır: kışın denize girilebilecek sıcak su rotaları, uçakta batarya taşıma kuralları, bavul düzeni, yeni bir denizde ilk gün ve dönüş bakımı. Uçakla gidecekseniz önce modelinizin batarya kapasitesine bakın; değerler <a href=\"/karsilastirma/\">karşılaştırma tablosunda</a> yazar, son sözü havayolunuzun kuralı söyler."
   },
   {
    "key": "aile",
-   "name": "Aile & Çocuk"
+   "name": "Aile & Çocuk",
+   "intro": "Çocuklarla suya girmeden önce yaş, gözetim ve model seçimi netleşmeli. Bu bölümde çocukların su altı scooter'ına kaç yaşında başlayabileceğini, havuzda ilk denemenin adımlarını, ebeveynler için güvenlik kurallarını ve hediye alırken kime hangi modelin uyduğunu anlatan yazılar var. Başlangıç modeli <a href=\"/hagul/\">Hagul EZ</a>'yi üretici 8 yaş altı için önermez; daha büyük çocuklar yetişkin gözetiminde kullanmalıdır."
   },
   {
    "key": "havuz",

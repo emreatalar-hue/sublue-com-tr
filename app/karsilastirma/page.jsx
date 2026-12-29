@@ -1,8 +1,8 @@
-import { CMP, wa, cleanLinks } from '@/lib/site';
+import { CMP, wa, cleanLinks, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { pyNum } from '@/lib/util';
-import { Shell, ext } from '@/components/parcalar';
+import { Shell, JsonLd, ext } from '@/components/parcalar';
 
 export const revalidate = 600;
 export const metadata = meta('', '/karsilastirma/', 'SUBLUE Karşılaştırma: Scooter, Havuz Robotu ve Kılıf | SUBLUE Türkiye',
@@ -27,6 +27,7 @@ export default function Karsilastirma() {
     .map(([a, b, c], i) => <tr key={i}><th>{a}</th><td>{b}</td><td>{c}</td></tr>);
   return (
     <Shell cat={cat}>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Karşılaştırma</nav>
       <section className="wrap sec">
         <h1>SUBLUE Modellerini Karşılaştırın</h1>
         <p className="lead">Su altı scooter&apos;ları, havuz robotları ve telefon kılıflarını tek sayfada karşılaştırın. Değerler üretici verileridir; çalışma süresi hız ve kullanıma göre değişir. “—” üreticinin belirtmediği değerdir.</p>
@@ -80,6 +81,7 @@ export default function Karsilastirma() {
         <p>Nerede kullanacağınızı yazın, model önerelim.</p>
         <div className="btns" style={{ justifyContent: 'center' }}><a className="btn btn-wa" href={wa('Merhaba, bana uygun SUBLUE modelini öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
       </section>
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Karşılaştırma', '/karsilastirma/']])} />
     </Shell>
   );
 }

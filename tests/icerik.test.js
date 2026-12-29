@@ -6,6 +6,7 @@ import assert from 'node:assert';
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT } from './yardimci.mjs';
+import { kisaBaslik, TITLE_MAX, DESC_MAX } from '../lib/meta.js';
 
 const C = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
 const URUN = C('urunler.json');
@@ -24,6 +25,9 @@ const BAD = [/lorem ipsum/i, /\bTODO\b/, /yapay zek[aâ] olarak/i, /as an ai/i, 
 const ILK = new Set(['su-alti-scooterlari-hakkinda-bilmeniz-gereken-her-sey-baslangic-rehberi', 'su-alti-scooter-akusu-ve-performans', 'su-alti-scooter-aksesuarlari-ile-dalis-deneyiminizi-iyilestirin',
   'su-alti-scooter-yorumlari-kullanici-deneyimlerinden-ogrenmeniz-gerekenler', 'su-alti-scooter-nasil-kullanilir-baslangic-rehberi', 'su-alti-scooter-ozellikleri-hiz-batarya-ve-performansin-sirlari',
   'su-alti-scooter-markalari-hangi-marka-sizin-icin-en-iyi-secim', 'su-alti-kesiflerinde-basari-en-iyi-su-alti-scooter-modelleri', 'su-alti-scooter-fiyatlari-kalite-ve-performansa-gore-secim-yapin']);
+// Arama sıralaması korunsun diye başlığı değiştirilmeyen mevcut yazılar (65 karakterden uzun); yeni yazı bu listeye eklenmez
+const UZUN_BASLIK = new Set(['tuplu-dalista-su-alti-scooter-dpv', 'su-alti-scooter-havuzda-kullanilir-mi', 'su-alti-scooter-kisin-nasil-saklanir',
+  'su-alti-scooterlari-hakkinda-bilmeniz-gereken-her-sey-baslangic-rehberi', 'su-alti-scooter-ozellikleri-hiz-batarya-ve-performansin-sirlari']);
 // ürünlerden bağımsız dahili sayfalar (yazılardan bağlantı verilebilir)
 const PAGES = new Set(['', 'blog', 'hangi-scooter', 'karsilastirma', 'sss', 'iletisim', 'hakkimizda', 'videos', 'urun-ozellikleri', 'guvenlik', 'su-alti-scooter', 'arama-kurtarma-dronelari', 'goruntuleme', 'havuz-temizleme', 'aksesuarlar']);
 const words = (h) => h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
@@ -47,6 +51,10 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     let g; try { g = JSON.parse(m[1]); } catch { e('ön bilgi JSON hatalı'); continue; }
     const body = raw.slice(m[0].length);
     if (typeof g.title !== 'string' || g.title.length < 20 || g.title.length > 95) e('title 20–95 karakter olmalı');
+    const seoBaslik = kisaBaslik(`${g.title} | Sublue Türkiye`);
+    if (seoBaslik.length > TITLE_MAX && !UZUN_BASLIK.has(slug)) e(`arama başlığı ${seoBaslik.length} karakter; title en çok ${TITLE_MAX} olmalı`);
+    if (g.metaDesc !== undefined && (typeof g.metaDesc !== 'string' || g.metaDesc.length < 110)) e('metaDesc en az 110 karakter olmalı');
+    if ((g.metaDesc || g.desc || '').length > DESC_MAX) e(`arama açıklaması ${(g.metaDesc || g.desc).length} karakter; en çok ${DESC_MAX}: desc'i kısaltın ya da "metaDesc" (130–158) ekleyin`);
     if (titles.has(g.title)) e('aynı başlıkta başka yazı var'); titles.add(g.title);
     if (typeof g.desc !== 'string' || g.desc.length < 80 || g.desc.length > 220) e('desc 80–220 karakter olmalı');
     if (!CATS.has(g.cat)) e('cat geçersiz: ' + g.cat);
@@ -62,7 +70,7 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     if (/<(script|iframe|style|object|embed|form|input|link|meta)\b/i.test(body)) e('izin verilmeyen etiket (script/iframe/style/form…)');
     if (/\son[a-z]+\s*=/i.test(body) || /javascript:/i.test(body)) e('olay özniteliği veya javascript: bağlantısı');
     if (/<h1[\s>]/i.test(body)) e('gövdede <h1> olmamalı (başlık otomatik)');
-    for (const re of BAD) if (re.test(body) || re.test(g.title) || re.test(g.desc)) e('yer tutucu/kalitesiz ifade: ' + re);
+    for (const re of BAD) if (re.test(body) || re.test(g.title) || re.test(g.desc) || re.test(g.metaDesc || '')) e('yer tutucu/kalitesiz ifade: ' + re);
     for (const h of body.matchAll(/href="([^"]+)"/g)) {
       const u = h[1];
       if (/^(https:\/\/|#)/.test(u)) continue;
@@ -84,7 +92,7 @@ test('rehber yazıları: kalıp açılış/kapanış ifadeleri yok', () => {
     const raw = fs.readFileSync(path.join(ROOT, 'content', 'rehber', slug + '.html'), 'utf8');
     const m = raw.match(/^<!--\n([\s\S]*?)\n-->/);
     let g = {}; try { g = m ? JSON.parse(m[1]) : {}; } catch { /* ön bilgi hatası yukarıdaki testte raporlanır */ }
-    const text = [g.title || '', g.desc || '', (m ? raw.slice(m[0].length) : raw).replace(/<[^>]+>/g, ' ')].join('\n');
+    const text = [g.title || '', g.desc || '', g.metaDesc || '', (m ? raw.slice(m[0].length) : raw).replace(/<[^>]+>/g, ' ')].join('\n');
     for (const re of KALIP) { const h = text.match(re); if (h) errs.push(`${slug}: kalıp ifade "${h[0].trim()}" (OTOMASYON.md → Yasak kalıplar)`); }
   }
   assert.deepStrictEqual(errs, []);
@@ -168,6 +176,7 @@ test('kategori sayfaları, karşılaştırma metni ve yönlendirmeler güvenli v
     for (const g of k.guides || []) if (!SIRA.order.includes(g)) errs.push(`${k.slug}: rehber yok ${g}`);
     for (const re of BAD) if (re.test(JSON.stringify(k))) errs.push(`${k.slug}: yasak ifade ${re}`);
   }
+  for (const c of SIRA.categories) htmlOk('blog kategorisi ' + c.key, c.intro, errs);
   htmlOk('karsilastirma.guideHtml', C('karsilastirma.json').guideHtml, errs);
   for (const g of SIRA.order) htmlOk('rehber/' + g, fs.readFileSync(path.join(ROOT, 'content', 'rehber', g + '.html'), 'utf8').replace(/^<!--[\s\S]*?-->/, ''), errs);
   const Y = fs.existsSync(path.join(ROOT, 'content', 'yonlendirmeler.json')) ? C('yonlendirmeler.json') : {};
@@ -197,4 +206,11 @@ test('sayfa tarihleri güncel: sabit sayfa/ürün içeriği değişince "npm run
   assert.strictEqual(b.status, 1);
   assert.match(b.stderr, /\/hakkimizda\/.*\n[\s\S]*npm run tarihler çalıştırın/);
   for (const [r2, v] of Object.entries(j.sayfalar)) assert.match(v.tarih, /^\d{4}-\d{2}-\d{2}$/, r2);
+});
+
+// =============== arama başlığı ve açıklaması
+test('başlık yardımcısı: yalnız uzun başlıkta site eki atılır, asıl kısım değişmez', () => {
+  assert.strictEqual(kisaBaslik('Güvenli Kullanım Uyarıları | Sublue Türkiye'), 'Güvenli Kullanım Uyarıları | Sublue Türkiye');
+  const uzun = 'Su Altı Scooter ile Video Çekimi: Kamera Nereye Takılır?';
+  for (const ek of [' | Sublue Türkiye', ' | SUBLUE Türkiye', ' | Sublue Türkiye Blog']) assert.strictEqual(kisaBaslik(uzun + ek), uzun);
 });
