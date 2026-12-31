@@ -1,7 +1,7 @@
 // Kategori ve yerel açılış sayfaları: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter
 // Metinler content/kategoriler.json'dan gelir; ürün listesi canlı fiyat/stokla gösterilir.
 import { notFound } from 'next/navigation';
-import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, AKS, OOS_TXT, cleanLinks, wa, ogImage, img } from '@/lib/site';
+import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, AKS, OOS_TXT, cleanLinks, ogImage, img, bilgiMsg, waBilgi } from '@/lib/site';
 import { tl } from '@/lib/util';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
@@ -39,7 +39,7 @@ export default function Kategori({ kategori }) {
   if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) });
 
   return (
-    <Shell cat={cat} waMsg={`Merhaba, ${k.h1} hakkında bilgi almak istiyorum.`}>
+    <Shell cat={cat} waMsg={bilgiMsg(k.h1)}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › {k.h1}</nav>
       <section className="wrap sec narrow full kintro">
         <h1>{k.h1}</h1>
@@ -61,7 +61,7 @@ export default function Kategori({ kategori }) {
                 <img loading="lazy" src={img(a.img, 600)} alt={a.title} /><h3>{a.title}</h3>
                 {pm in cat.accPrice && <p className="acc-price"><span data-acc-pmu={pm}>{tl(cat.accPrice[pm])}</span> <small>KDV dahil</small></p>}
                 <p>{a.desc}</p>
-                <div className="btns">{a.url && cat.accStock[pm] !== false && <a className="btn sm" href={a.url} {...ext}>Satın Al</a>}<a className="btn sm btn-wa" href={wa('Merhaba, ' + a.title + ' için stok ve fiyat bilgisi almak istiyorum.')} {...ext}>WhatsApp&apos;tan Sor</a></div>
+                <div className="btns">{a.url && cat.accStock[pm] !== false && <a className="btn sm" href={a.url} {...ext}>Satın Al</a>}<a className="btn sm btn-wa" href={waBilgi(a.title)} {...ext}>WhatsApp&apos;tan Sor</a></div>
               </div>
             );
           })}</div>
@@ -105,7 +105,7 @@ export default function Kategori({ kategori }) {
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       <section className="wrap sec reveal">
         <div className="svc"><div><h2>Model önerisi</h2><p>Nerede ve kimle kullanacağınızı yazın, uygun modeli söyleyelim.</p></div>
-          <a className="btn btn-wa" href={wa(`Merhaba, ${k.h1} için model önerisi almak istiyorum.`)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
+          <a className="btn btn-wa" href={waBilgi(k.h1, 'Model önerisi almak istiyorum.')} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
       </section>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
     </Shell>

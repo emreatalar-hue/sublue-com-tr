@@ -1,4 +1,4 @@
-import { CMP, wa, cleanLinks, konumLd } from '@/lib/site';
+import { CMP, cleanLinks, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { pyNum } from '@/lib/util';
@@ -79,7 +79,7 @@ export default function Karsilastirma() {
       </section>
       <section className="wrap sec cta reveal">
         <p>Nerede kullanacağınızı yazın, model önerelim.</p>
-        <div className="btns" style={{ justifyContent: 'center' }}><a className="btn btn-wa" href={wa('Merhaba, bana uygun SUBLUE modelini öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
+        <div className="btns" style={{ justifyContent: 'center' }}><a className="btn btn-wa" href={waBilgi('SUBLUE modelleri', 'Bana uygun modeli öğrenmek istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a></div>
       </section>
       <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Karşılaştırma', '/karsilastirma/']])} />
     </Shell>

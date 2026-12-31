@@ -1,4 +1,4 @@
-import { ORG, SITECFG, CONTACT, MAPQ, STORES, wa, konumLd } from '@/lib/site';
+import { ORG, SITECFG, CONTACT, MAPQ, STORES, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Trust, JsonLd, ext } from '@/components/parcalar';
@@ -22,7 +22,7 @@ export default function Hakkimizda() {
         <p>SUBLUE ürünlerini Türkiye&apos;ye <a href={SITECFG.importer.url} {...ext}>Erke Marine</a> ithal ediyor. Bu sitedeki ürünler <b>2 yıl garantilidir</b>; bakım, orijinal yedek parça ve onarım Erke Marine&apos;in yetkili servisinde yapılır.</p>
         <p>sublue.com.tr, Erke Marine&apos;in yetkili satıcısı <b>{CONTACT.unvan}</b> tarafından işletilir. Online siparişler sualtiscooter.com mağazamızda tamamlanır; hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoya verilir.</p>
         <h2>Mağaza</h2>
-        <p>{CONTACT.adres} adresindeki mağazamızda teşhir ürünü yok: bütün ürünler orijinal, açılmamış kapalı kutusunda satılır ve kutuyu ilk açan siz olursunuz. Mağazaya gelip ürününüzü kapalı kutusunda teslim alabilir, model seçimi, kullanım ve bakımla ilgili sorularınızı yüz yüze sorabilirsiniz. Gelmeden önce <a href={wa('Merhaba, mağazanıza gelmek istiyorum. Hangi gün uygun?')} {...ext}>WhatsApp&apos;tan yazarsanız</a> ilgilendiğiniz modelin stokta olup olmadığına bakarız.</p>
+        <p>{CONTACT.adres} adresindeki mağazamızda teşhir ürünü yok: bütün ürünler orijinal, açılmamış kapalı kutusunda satılır ve kutuyu ilk açan siz olursunuz. Mağazaya gelip ürününüzü kapalı kutusunda teslim alabilir, model seçimi, kullanım ve bakımla ilgili sorularınızı yüz yüze sorabilirsiniz. Gelmeden önce <a href={waBilgi('SUBLUE ürünleri', 'Mağazanıza gelmek istiyorum, hangi gün uygun?')} {...ext}>WhatsApp&apos;tan yazarsanız</a> ilgilendiğiniz modelin stokta olup olmadığına bakarız.</p>
         <ul className="ticks">
           <li><Ic n="check" size={18} /> {STORES.map((x) => x.name).join(', ')} mağazalarında da aynı garanti ve servis geçerli</li>
           <li><Ic n="check" size={18} /> Satış öncesi ve sonrası Türkçe destek: {CONTACT.saat}</li>

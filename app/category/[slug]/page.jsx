@@ -1,6 +1,6 @@
 // Eski WordPress blog kategori adresleri (/category/<slug>/) korunur
 import { notFound } from 'next/navigation';
-import { GUIDES, GCATS, GCAT_INTRO, NOINDEX_PAGES, wa, konumLd } from '@/lib/site';
+import { GUIDES, GCATS, GCAT_INTRO, NOINDEX_PAGES, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, GuideCard, JsonLd, ext } from '@/components/parcalar';
@@ -27,7 +27,7 @@ export default async function BlogKategori({ params }) {
         <p className="lead">{ps.length} yazı</p>
         <div className="gcards gall">{ps.map((x) => <GuideCard key={x.slug} g={x} />)}</div></section>
       <section className="wrap sec"><div className="svc wa-mod"><div><h2>Sorunuz mu var?</h2><p>Model seçimi ve kullanım için WhatsApp&apos;tan yazın.</p></div>
-        <a className="btn btn-wa" href={wa('Merhaba, bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div></section>
+        <a className="btn btn-wa" href={waBilgi('SUBLUE ürünleri')} {...ext}>WhatsApp&apos;tan Sorun</a></div></section>
       <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Blog', '/blog/'], [c[1], `/category/${c[0]}/`]])} />
     </Shell>
   );

@@ -1,6 +1,6 @@
 // "Hangi scooter bana uygun?" testi: 5 soru, puanlama tarayıcıda (inline), sonuç ürün kartı + fiyat/stok
 import { tl } from '@/lib/util';
-import { wa, img, konumLd } from '@/lib/site';
+import { img, konumLd, bilgiMsg, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, InlineScript, JsonLd, js, ext } from '@/components/parcalar';
@@ -61,7 +61,7 @@ export default function Test() {
     ['Uçakla taşınabilen su altı scooter hangisi?', '160 Wh altı bataryalı modeller (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi uçakla taşınamaz. Uçuştan önce havayolunuza sorun.']];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: SORULAR.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   return (
-    <Shell cat={cat} waMsg="Merhaba, bana uygun su altı scooter modelini öğrenmek istiyorum.">
+    <Shell cat={cat} waMsg={bilgiMsg('Su altı scooter modelleri', 'Bana uygun modeli öğrenmek istiyorum.')}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Hangi Scooter Bana Uygun?</nav>
       <section className="wrap sec narrow quiz" id="quiz">
         <h1>Hangi su altı scooter bana uygun?</h1>
@@ -79,7 +79,7 @@ export default function Test() {
           <div className="qz-cards" />
           <p className="qz-alt" />
           <div className="btns"><button type="button" className="btn btn-alt qz-again">Testi yeniden çöz</button>
-            <a className="btn btn-wa qz-wa" href={wa('Merhaba, testte bana önerilen model hakkında bilgi almak istiyorum.')} {...ext}>WhatsApp&apos;tan Danışın</a>
+            <a className="btn btn-wa qz-wa" href={waBilgi('Testte bana önerilen model')} {...ext}>WhatsApp&apos;tan Danışın</a>
             <a className="btn btn-alt" href="/karsilastirma/">Modelleri Karşılaştır</a></div>
           <p className="muted"><small>Öneriler kullanım amacına göre genel bir yönlendirmedir. Karar vermeden önce mağazamıza uğrayabilir ya da WhatsApp'tan danışabilirsiniz.</small></p>
         </div>
@@ -92,7 +92,7 @@ export default function Test() {
 function show(i){st.forEach(function(s,j){s.hidden=j!==i});res.hidden=i<st.length;bar.style.width=(Math.min(i,st.length)/st.length*100)+'%';}
 function done(){var sc={};A.forEach(function(a,i){var o=Z.q[i][2].find(function(x){return x[0]===a});o&&Object.keys(o[2]).forEach(function(k){sc[k]=(sc[k]||0)+o[2][k]})});
 var top=Object.keys(Z.d).sort(function(a,b){return (sc[b]||0)-(sc[a]||0)}).slice(0,2);var h='';top.forEach(function(s,i){var d=Z.d[s];h+='<a class="qz-c'+(i?'':' best')+'" href='+JSON.stringify(d.u)+'><img src='+JSON.stringify(d.i)+' alt="" loading="lazy"><div><small>'+(i?'Alternatif':'En uygun model')+'</small><b>'+d.n+'</b><p>'+d.w+'</p>'+(d.f?'<span class="qz-p">'+d.f+(d.s?' · Stokta':'')+'</span>':'')+'<span class="more">İncele →</span></div></a>'});
-r.querySelector('.qz-cards').innerHTML=h;var wa=r.querySelector('.qz-wa');wa.href=wa.href.split('?')[0]+'?text='+encodeURIComponent('Merhaba, testte bana '+Z.d[top[0]].n+' önerildi. Bilgi almak istiyorum.');show(st.length);
+r.querySelector('.qz-cards').innerHTML=h;var wa=r.querySelector('.qz-wa');wa.href=wa.href.split('?')[0]+'?text='+encodeURIComponent('Merhaba Sublue Türkiye! '+Z.d[top[0]].n+' hakkında bilgi alabilir miyim? (Testte bana önerildi.)');show(st.length);
 if(window.gtag)gtag('event','quiz_complete',{item_id:top[0]});}
 r.addEventListener('click',function(e){var o=e.target.closest('.qz-o');if(o){var i=+o.closest('.qz-step').dataset.i;A[i]=o.dataset.v;A.length=i+1;i+1<st.length?show(i+1):done();return}
 var b=e.target.closest('.qz-back');if(b){show(+b.closest('.qz-step').dataset.i-1);return}if(e.target.closest('.qz-again')){A=[];show(0)}});show(0);})();`} />

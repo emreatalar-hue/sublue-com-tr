@@ -45,7 +45,7 @@
         return '<a class="f-card" href="' + p.u + '"><b>' + esc(p.n) + '</b><span>' + esc(p.t) + '</span><em class="' + (p.s ? 'in' : 'out') + '">' + (p.s ? 'Stokta' : 'Stokta yok · talep edin') + '</em></a>';
       }).join('');
       var names = pick().map(function (s) { return (window.FINDER[s] || {}).n; }).join(', ');
-      var msg = encodeURIComponent('Merhaba, model bulucu bana şunları önerdi: ' + names + '. Bilgi almak istiyorum.');
+      var msg = encodeURIComponent('Merhaba Sublue Türkiye! ' + names + ' hakkında bilgi alabilir miyim? (Model bulucu bunları önerdi.)');
       res.innerHTML = '<h3>Size önerimiz</h3><div class="f-cards">' + list + '</div><div class="btns"><a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/' + window.WA + '?text=' + msg + '">Önerileri WhatsApp\'tan Sor</a><button type="button" class="btn btn-ghost f-reset">Yeniden Başla</button></div>';
       res.hidden = false;
       var rh = res.querySelector('h3'); rh.tabIndex = -1; rh.focus();
@@ -479,7 +479,7 @@
       var st = box.querySelector('.vstock'); st.className = 'stock vstock ' + (ins ? 'in' : 'out'); st.textContent = ins ? '● Stokta' : '● Bu renk şu an stokta yok';
       box.querySelector('.voos').hidden = ins;
       var b = box.querySelector('.vbuy'); b.href = c.dataset.u; b.textContent = ins ? 'Satın Al' : "sualtiscooter.com'da Gör";
-      var w = box.querySelector('.vwa'), msg = 'Merhaba, ' + (prod.slice(-n.length) === n ? prod : prod + ' (' + n + ')') + ' ' + (ins ? 'hakkında bilgi almak istiyorum.' : 'için talepte bulunmak istiyorum.');
+      var w = box.querySelector('.vwa'), msg = 'Merhaba Sublue Türkiye! ' + (prod.slice(-n.length) === n ? prod : prod + ' (' + n + ')') + ' hakkında bilgi alabilir miyim?' + (ins ? '' : ' Talepte bulunmak istiyorum.');
       w.href = w.href.split('?')[0] + '?text=' + encodeURIComponent(msg); w.textContent = ins ? "WhatsApp'tan Sor" : "WhatsApp'tan Talep Et";
       var nf = box.querySelector('.vnotify'); nf.hidden = ins; var rk = nf.querySelector('[name=renk]'); if (rk) rk.value = n;
       var sb = document.querySelector('.sbuy'); if (sb && ins) { sb.href = c.dataset.u; var sp = document.querySelector('.spv'); if (sp) sp.textContent = c.dataset.p; }
@@ -535,7 +535,7 @@
       var btn = f.querySelector('button'); btn.disabled = true; msg.textContent = 'Gönderiliyor…';
       var urun = f.urun.value + (f.renk.value ? ' (' + f.renk.value + ')' : '');
       var waFallback = function (hata) {
-        var t = 'Merhaba, ' + urun + ' stoğa girdiğinde haber almak istiyorum. Ad: ' + ad + ' · Tel: ' + tel;
+        var t = 'Merhaba Sublue Türkiye! ' + urun + ' hakkında bilgi alabilir miyim? Stoğa girdiğinde haber almak istiyorum. Ad: ' + ad + ' · Tel: ' + tel;
         var waNo = ((document.querySelector('a[href*="wa.me/"]') || {}).href || '').replace(/^.*wa\.me\/(\d+).*$/, '$1') || '905321714864';
         msg.textContent = hata ? hata + ' ' : '';
         msg.insertAdjacentHTML('beforeend', 'Talebinizi WhatsApp üzerinden iletmek için <a href="https://wa.me/' + waNo + '?text=' + encodeURIComponent(t) + '" target="_blank" rel="noopener">buraya dokunun</a>.');

@@ -1,7 +1,7 @@
 // Ana sayfa: sublue.com.tr'nin kendi tasarımı (video hero, öne çıkan 4 model, kullanım amaçları, kategori ızgarası,
 // karşılaştırma, videolar, blog, ödüller, satış noktaları, SSS). Stiller globals.css → ".h1v" bloğu.
 import { tl } from '@/lib/util';
-import { CATN, CONTACT, KPAGES, ORG, ORG_ID, SITE, STORES, wa, img, newestGuides, GCATN } from '@/lib/site';
+import { CATN, CONTACT, KPAGES, ORG, ORG_ID, SITE, STORES, img, newestGuides, GCATN, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd, InlineScript, ext } from '@/components/parcalar';
@@ -221,7 +221,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         <section className="cta-band"><div className="wrap cta-in">
           <div><h2>Bize yazın</h2><p>Nerede kullanacağınızı yazın, model önerelim. {CONTACT.saat} arası dönüyoruz.</p></div>
           <div className="cta-btns">
-            <a className="btn btn-wa btn-lg" href={wa('Merhaba, bana uygun Sublue modelini seçmek için yardım istiyorum.')} {...ext}>WhatsApp&apos;tan Sorun</a>
+            <a className="btn btn-wa btn-lg" href={waBilgi('SUBLUE modelleri', 'Bana uygun modeli seçmek için yardım istiyorum.')} {...ext}>WhatsApp&apos;tan Sorun</a>
             <a className="btn btn-ghost btn-lg" href="/hangi-scooter/">30 Saniyelik Test</a>
           </div>
         </div></section>

@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, productGuides, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, wa, img } from '@/lib/site';
+import { CATN, productGuides, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, img, bilgiMsg, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, StoreLinks, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, colorIndex, InlineScript, js, ext } from '@/components/parcalar';
@@ -58,7 +58,7 @@ export default function Urun({ slug }) {
   const alt = p.notSold && p.altSlug ? cat.PM[p.altSlug] : null;
 
   return (
-    <Shell cat={cat} waMsg={`Merhaba, ${p.name} hakkında bilgi almak istiyorum.`}>
+    <Shell cat={cat} waMsg={bilgiMsg(p.name)}>
       <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › <a href={catPage(p.cat)}>{catPageName(p.cat)}</a> › {short(p)}</nav>
       <section className="wrap phead">
         <small>{CATN[p.cat]}</small><h1>{p.h1 || p.name}</h1><p className="tag">{p.tagline}</p>
@@ -87,7 +87,7 @@ export default function Urun({ slug }) {
           {p.notSold
             ? <div className="nsold" role="note"><b>{short(p)} hakkında bilgi ve talep için bize yazın.</b>
               <p>Model, fiyat ve teslim bilgisi için WhatsApp&apos;tan ulaşabilirsiniz.{alt && <> Benzer kullanım için <a href={`/${alt.slug}/`}>{short(alt)}</a> modeline de göz atabilirsiniz.</>}</p>
-              <a className="btn" href={wa(`Merhaba, ${short(p)} hakkında bilgi almak istiyorum.`)} {...ext}>WhatsApp&apos;tan Yazın</a>
+              <a className="btn" href={waBilgi(short(p))} {...ext}>WhatsApp&apos;tan Yazın</a>
               {alt && <a className="btn btn-alt" href={`/${alt.slug}/`}>{short(alt).replace('SUBLUE ', '')} modelini inceleyin</a>}</div>
             : <><div className="buy"><BuyBlock p={p} cat={cat} /></div><StoreLinks p={p} /></>}
           <Share p={p} />
@@ -96,7 +96,7 @@ export default function Urun({ slug }) {
           <section className="pfaq" aria-labelledby="pfaq-h">
             <h2 id="pfaq-h"><Ic n="star" size={18} /> Sık sorulan sorular</h2>
             {faq.map((x, i) => <details key={i} open={i === 0}><summary>{x.q}</summary><p>{x.a}</p></details>)}
-            <p className="pfaq-more">Başka sorunuz mu var? <a href={wa('Merhaba, ' + p.name + ' hakkında bir sorum var.')} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan sorun</a> · <a href="/sss/">Tüm sorular</a> · <a href="/hangi-scooter/">Hangi model bana uygun?</a></p>
+            <p className="pfaq-more">Başka sorunuz mu var? <a href={waBilgi(p.name)} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan sorun</a> · <a href="/sss/">Tüm sorular</a> · <a href="/hangi-scooter/">Hangi model bana uygun?</a></p>
           </section>
         )}
       </section>

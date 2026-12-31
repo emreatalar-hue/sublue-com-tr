@@ -202,7 +202,7 @@ test('Markdown: HTML işlenmez, yalnız site adresleri, dış bağlantı yalnız
   for (const f of ['components/asistan/AsistanPanel.jsx', 'components/asistan/AsistanMd.jsx', 'components/asistan/AsistanLauncher.jsx', 'components/asistan/AsistanSlot.jsx']) assert.doesNotMatch(read(f), /dangerouslySetInnerHTML|PEKA/, f);
   assert.match(read('components/asistan/AsistanMd.jsx'), /className="as-tw"/);
   assert.match(read('app/globals.css'), /\.as-tw\{overflow-x:auto/);
-  assert.match(T.handoffText(), /^Merhaba, sublue\.com\.tr'deki yapay zekâ asistanıyla görüştüm/);
+  assert.match(T.handoffText(), /^Merhaba Sublue Türkiye! Ürünleriniz hakkında bilgi alabilir miyim\? Sitedeki yapay zekâ asistanıyla görüştüm/);
 });
 
 // ---------------------------------------------------------------- Motor

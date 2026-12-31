@@ -1,4 +1,4 @@
-import { GUIDES, GCATS, wa, img, konumLd } from '@/lib/site';
+import { GUIDES, GCATS, img, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, GuideCard, JsonLd, ext } from '@/components/parcalar';
@@ -30,7 +30,7 @@ export default function BlogIndex() {
       </section>
       <section className="wrap sec">
         <div className="svc wa-mod"><div><h2>Sorunuzu doğrudan yazın</h2><p>Hafta içi 10.00–17.00 arası WhatsApp&apos;tan dönüyoruz.</p></div>
-          <a className="btn btn-wa" href={wa('Merhaba, SUBLUE ürünleri hakkında bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
+          <a className="btn btn-wa" href={waBilgi('SUBLUE ürünleri')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>
       <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Blog', '/blog/']])} />
     </Shell>

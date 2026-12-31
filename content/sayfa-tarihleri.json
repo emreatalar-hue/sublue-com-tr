@@ -2,16 +2,16 @@
  "_aciklama": "Sitemap lastmod tarihleri; elle düzenlemeyin: sabit sayfa veya ürün içeriği değişince \"npm run tarihler\" çalıştırın (scripts/sayfa-tarihleri.mjs).",
  "sayfalar": {
   "/sss/": {
-   "ozet": "94fef3aea98580a9423b2eff9e33c8448e5ee50a67da3580637ec3d9cff14088",
-   "tarih": "2026-12-23"
+   "ozet": "be99715db9dcc441a9ed520c4869abb4fca27354a86dc96e77fe76c7b18079ce",
+   "tarih": "2026-12-31"
   },
   "/iletisim/": {
-   "ozet": "14a962dda24cd02d96bde7899781e614bf1e7abf96465480decf7a441bcac223",
-   "tarih": "2026-12-28"
+   "ozet": "dfc9f81b20e2ac8568728311a911a1f83153bc44f54f8b696162073d4dc519ef",
+   "tarih": "2026-12-31"
   },
   "/hakkimizda/": {
-   "ozet": "72e539d86965f238d956064b63c5bbd5fdba854fe74bc1b2c1454321aacb4efe",
-   "tarih": "2026-12-30"
+   "ozet": "de63f13f39fd5ff72b61a98a2132d46e52b23e2cd4a5c67d9cb5082fa425e92a",
+   "tarih": "2026-12-31"
   },
   "/videos/": {
    "ozet": "fa3811c2d216809429987a1cdea1d183d0229458ad383f1e1461b38b862e106c",
@@ -34,8 +34,8 @@
    "tarih": "2026-12-28"
   },
   "/karsilastirma/": {
-   "ozet": "1a8427f8c20553d66dc9aba28a3e85a0fadaafdb589a861ba881e637894d3ec4",
-   "tarih": "2026-12-29"
+   "ozet": "9d6f3f16363ae34aff900cd2c916e1677666d71ee50f71a39d1a0243d7809c09",
+   "tarih": "2026-12-31"
   },
   "/vapor-pro/": {
    "ozet": "5f86cee177b697d43875d56c9a3841b6ca28b9da32851eb5a8881c1c49766f3f",

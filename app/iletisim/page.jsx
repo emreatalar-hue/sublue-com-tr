@@ -1,4 +1,4 @@
-import { CONTACT, INSTAGRAM, IG_HANDLE, MAPQ, ORG, wa } from '@/lib/site';
+import { CONTACT, INSTAGRAM, IG_HANDLE, MAPQ, ORG, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Email, JsonLd, ext } from '@/components/parcalar';
@@ -9,7 +9,7 @@ export const metadata = meta('', '/iletisim/', 'İletişim | SUBLUE Türkiye', `
 export default function Iletisim() {
   const cat = liveCatalog();
   const mapsLink = `https://www.google.com/maps/search/?api=1&query=${MAPQ}`;
-  const waLink = wa('Merhaba, bilgi almak istiyorum.');
+  const waLink = waBilgi('SUBLUE ürünleri');
   return (
     <Shell cat={cat}>
       <section className="wrap sec">

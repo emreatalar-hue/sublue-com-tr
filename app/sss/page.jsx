@@ -1,4 +1,4 @@
-import { SSS, wa } from '@/lib/site';
+import { SSS, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd, ext } from '@/components/parcalar';
@@ -28,7 +28,7 @@ export default function Sss() {
           </div>
         ))}
         <p className="fq-none" hidden>Eşleşen soru bulunamadı.</p>
-        <div className="btns" style={{ marginTop: 24 }}><a className="btn btn-wa" href={wa('Merhaba, bir sorum var.')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
+        <div className="btns" style={{ marginTop: 24 }}><a className="btn btn-wa" href={waBilgi('SUBLUE ürünleri')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>
       <JsonLd data={faqLd} />
     </Shell>
