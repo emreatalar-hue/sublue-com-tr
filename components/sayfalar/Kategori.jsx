@@ -105,7 +105,7 @@ export default function Kategori({ kategori }) {
       {guides.length > 0 && <section className="wrap sec"><h2>İlgili yazılar</h2><div className="gcards">{guides.map((g) => <GuideCard key={g.slug} g={g} />)}</div></section>}
       <section className="wrap sec reveal">
         <div className="svc"><div><h2>Model önerisi</h2><p>Nerede ve kimle kullanacağınızı yazın, uygun modeli söyleyelim.</p></div>
-          <a className="btn btn-wa" href={waBilgi(k.h1, 'Model önerisi almak istiyorum.')} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
+          <a className="btn btn-wa" href={waBilgi(k.h1, k.slug === 'aksesuarlar' ? 'Hangi aksesuarın bana uygun olduğunu öğrenmek istiyorum.' : 'Model önerisi almak istiyorum.')} {...ext} data-ev="whatsapp_click">WhatsApp&apos;tan Danışın</a></div>
       </section>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
     </Shell>
