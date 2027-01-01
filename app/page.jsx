@@ -213,7 +213,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         <section className="sec safety-teaser"><div className="wrap narrow full">
           <div className="note-box"><Shield /><div><h3>Kullanmadan önce okuyun</h3>
             <ul style={{ margin: '8px 0 12px 18px', lineHeight: 1.5 }}>
-              <li>8 yaşın altındaki çocuklar için önerilmez; 8 yaşından büyükler yalnız bir yetişkinin gözetiminde kullanır.</li>
+              <li>Yaş sınırına uyun: Hagul EZ 8, Mix ve MixPro 14, Navbow ve VAPOR serisi 16 yaş altı için önerilmez. Çocuklar ve gençler yalnız bir yetişkinin gözetiminde kullanır.</li>
               <li>Saçınızı, giysinizi ve parmaklarınızı pervaneden uzak tutun; uzun saç varsa bone takın.</li>
               <li>Bataryayı asla su içinde değiştirmeyin; ekipman ve elleriniz kuru olsun.</li>
             </ul>

@@ -2,7 +2,7 @@
  "_aciklama": "Sitemap lastmod tarihleri; elle düzenlemeyin: sabit sayfa veya ürün içeriği değişince \"npm run tarihler\" çalıştırın (scripts/sayfa-tarihleri.mjs).",
  "sayfalar": {
   "/sss/": {
-   "ozet": "8eca125ce5d7ad4363f5a45629f86c4e9b1aa14ddadab0dfc204231c36333c3e",
+   "ozet": "ddb89e74dd7fc69afef5145d03ee9d31e64c9768e46ed956bf260908dccad54a",
    "tarih": "2027-01-01"
   },
   "/iletisim/": {
@@ -10,8 +10,8 @@
    "tarih": "2027-01-01"
   },
   "/hakkimizda/": {
-   "ozet": "de63f13f39fd5ff72b61a98a2132d46e52b23e2cd4a5c67d9cb5082fa425e92a",
-   "tarih": "2026-12-31"
+   "ozet": "25de66de5dd466ab01eb77963d20e5ccc960739342c3ea3b01272e8ef46d051b",
+   "tarih": "2027-01-01"
   },
   "/videos/": {
    "ozet": "fa3811c2d216809429987a1cdea1d183d0229458ad383f1e1461b38b862e106c",
@@ -22,8 +22,8 @@
    "tarih": "2027-01-01"
   },
   "/guvenlik/": {
-   "ozet": "3bb00e27b30cda40cfaa152562fed7c45b1fa86c494563b8624d2c3601e82414",
-   "tarih": "2026-12-29"
+   "ozet": "b13b95f48b2222a8d03d762825f6283789bcbafcdc5b73174b91000d93c73fb6",
+   "tarih": "2027-01-01"
   },
   "/gizlilik/": {
    "ozet": "fd37d67e4780f86638dbd42b5a16827399480a5c8c2cb68df20714bde23fb34b",
@@ -34,31 +34,31 @@
    "tarih": "2027-01-01"
   },
   "/karsilastirma/": {
-   "ozet": "9d6f3f16363ae34aff900cd2c916e1677666d71ee50f71a39d1a0243d7809c09",
-   "tarih": "2026-12-31"
+   "ozet": "abf458125358ed1b9344472dbd60afda6987a6c934406c427c2e8176a4336fb0",
+   "tarih": "2027-01-01"
   },
   "/vapor-pro/": {
-   "ozet": "2e245692bc7fd0b014ec521cbf325798402d2df8fe518ffa381fd9433bbbcc30",
+   "ozet": "6b77e36fc045be9d395e86a2dfa38a2b36868dd37b70d07baa7508db982e567f",
    "tarih": "2027-01-01"
   },
   "/vapor/": {
-   "ozet": "86cda5dbf78955286dabf4b8b3df0782f8e5e4f0179373e9d0bb4afff571ea57",
+   "ozet": "4b9c72de4b4a9cbe281382c50ef67f13d04bdd3e428c2efcccc2c93f99895927",
    "tarih": "2027-01-01"
   },
   "/navbow-plus/": {
-   "ozet": "0913b9bf4d9514c0f826297f455c60c5d81158606354f0e759b52aea79e41111",
+   "ozet": "9a7c682ea654be480b217f3177fced04344edfeb76d1258d0a0d5ac97ff040ff",
    "tarih": "2027-01-01"
   },
   "/navbow/": {
-   "ozet": "8b414791f1a33ac9ba6240b6000b880146eb552dea708b1343d8ec82b8ae0308",
+   "ozet": "87a0afdfffe7265c30d78f4e523a92ec545acd9cd9eee0d926c0d1545a585423",
    "tarih": "2027-01-01"
   },
   "/whiteshark-mixpro/": {
-   "ozet": "c8a2956a343b8ad204a8b0556c7d1aaef08256b52571161a94c68cbc43cb4680",
+   "ozet": "3da9089d3febd7b362904ab607a3e6d03dba676f2158439f97123040fa612bdd",
    "tarih": "2027-01-01"
   },
   "/sublue-mix/": {
-   "ozet": "6bb7512f57c2eaa65af12dca6b323e3ae0a800ab2b77938b328e375f9619185e",
+   "ozet": "34bc87f9c710b3d773a20c044a17e601baeb751ea8f5d307321e219651128b32",
    "tarih": "2027-01-01"
   },
   "/hagul/": {
@@ -74,7 +74,7 @@
    "tarih": "2027-01-01"
   },
   "/bluenexus-pro/": {
-   "ozet": "3e711edb12f4d279fc6fff38b2db07e90037440ee37e55c4fdb8787dcb2a36bd",
+   "ozet": "1288f7192d11b14a47cdb521e11132bcc812e93bbec75fb9c311fd3a73ce5bb0",
    "tarih": "2027-01-01"
   },
   "/bluenexus/": {

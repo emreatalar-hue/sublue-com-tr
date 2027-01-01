@@ -17,7 +17,7 @@
   {
    "key": "aile",
    "name": "Aile ve Tatil",
-   "desc": "Tüm aile için hafif, kolay scooter'lar",
+   "desc": "14 yaş ve üzeri için hafif, kolay scooter'lar",
    "page": "su-alti-scooter"
   },
   {
@@ -147,6 +147,10 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri, iyi yüzenler (SUBLUE yardım merkezine göre)"
     ]
    ],
    "modes": [
@@ -399,6 +403,10 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "modes": [
@@ -741,6 +749,10 @@
     [
      "Bağlantı",
      "2 evrensel montaj noktası (¼″ vida) ve D-halka tokası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "modes": [
@@ -960,6 +972,10 @@
     [
      "Opsiyonel aksesuarlar",
      "2 saatlik hızlı şarj cihazı, dalış ağırlık kemeri, hızlı bağlantılı kamera tutucu, su geçirmez sırt çantası, fotoğraf taban plakası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
     ]
    ],
    "modes": [
@@ -1257,7 +1273,7 @@
     ],
     [
      "Derinlik",
-     "40 m"
+     "40 m (şamandıra takılıyken 5 m)"
     ],
     [
      "Batarya",
@@ -1274,6 +1290,10 @@
     [
      "Bağlantı",
      "Aksiyon kamerası noktası · telefon tutucu (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
     ]
    ],
    "modes": [
@@ -1408,11 +1428,11 @@
    "title": "WhiteShark MixPro Su Altı Scooter | Sublue Türkiye",
    "tagline": "Ailece kullanılan iki hızlı scooter; telefon tutucu kutudan çıkar.",
    "summary": "Aile ve tatil için kolay kullanımlı scooter. 1,8 m/s, 60 dk, 40 m; telefon tutucu dahil.",
-   "intro": "WhiteShark MixPro'yu kullanmak için tuşa basmanız yeter; bıraktığınızda durur. Bu yüzden ailede herkes kısa sürede alışır. 1,2 ve 1,8 m/s olmak üzere iki hız var; havuzda da denizde de kullanılır. Çıkarılabilir 122 Wh batarya aralıklı kullanımda 60 dakikaya kadar dayanır. Telefon tutucu ve hızlı şarj cihazı kutudan çıkar.",
+   "intro": "WhiteShark MixPro'yu kullanmak için tuşa basmanız yeter; bıraktığınızda durur. Bu yüzden 14 yaş ve üzeri aile üyeleri kısa sürede alışır. 1,2 ve 1,8 m/s olmak üzere iki hız var; havuzda da denizde de kullanılır. Çıkarılabilir 122 Wh batarya aralıklı kullanımda 60 dakikaya kadar dayanır. Telefon tutucu ve hızlı şarj cihazı kutudan çıkar.",
    "features": [
     [
      "Bas çalışsın, bırak dursun",
-     "Çocuklar sakin suda, yetişkin gözetiminde ve düşük hızda kullanabilir."
+     "14 yaşından büyük gençler sakin suda, yetişkin gözetiminde ve düşük hızda kullanabilir."
     ],
     [
      "Hız modları: 1,2 / 1,8 m/s",
@@ -1439,7 +1459,7 @@
    ],
    "steps": [
     "122 Wh bataryayı dahil hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru ortamda takın.",
-    "Yüzeyde kullanacaksanız şamandırayı takın; derine inecekseniz çıkarın. Kayıp önleyici ipi bağlayın.",
+    "Yüzeyde kullanacaksanız şamandırayı takın; 5 metreden derine inecekseniz çıkarın. Kayıp önleyici ipi bağlayın.",
     "Tuşa basınca ilerler, bırakınca durur; 1,2 m/s ile başlayın, alışınca 1,8 m/s'ye geçin.",
     "Batarya bitmeden kıyıya dönün.",
     "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."
@@ -1452,7 +1472,7 @@
     },
     {
      "q": "Çocuklar kullanabilir mi?",
-     "a": "Yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilirler. Üretici 8 yaş altı için önermez."
+     "a": "Üretici 14 yaş altı için önermez. 14 yaşından büyük gençler yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilir. Daha küçük çocuklar için Hagul EZ'ye bakın (8 yaş altı için önerilmez)."
     },
     {
      "q": "Uçakla götürebilir miyim?",
@@ -1464,7 +1484,7 @@
     },
     {
      "q": "Şamandıra ne işe yarar?",
-     "a": "Scooter'ın suda yüzmesini sağlar; elinizden kaçarsa yüzeye çıkar. Derine inecekseniz şamandırayı çıkarın; gövde 40 metreye kadar dayanıklıdır."
+     "a": "Scooter'ın suda yüzmesini sağlar; elinizden kaçarsa yüzeye çıkar. 5 metreden derine inecekseniz şamandırayı çıkarın; gövde 40 metreye kadar dayanıklıdır."
     }
    ],
    "colorImgs": [
@@ -1541,7 +1561,7 @@
     ],
     [
      "Derinlik",
-     "40 m (şamandıra takılıyken 10 m)"
+     "40 m (şamandıra takılıyken 5 m)"
     ],
     [
      "Batarya",
@@ -1558,6 +1578,10 @@
     [
      "Bağlantı",
      "1 aksiyon kamerası noktası"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
     ]
    ],
    "modes": [
@@ -1698,7 +1722,7 @@
     ],
     [
      "Çıkarılabilir şamandıra",
-     "Takılıyken yüzeyde daha dengelidir ve 10 metreye kadar kullanılır; çıkarıldığında 40 metreye kadar."
+     "Takılıyken yüzeyde daha dengelidir ve 5 metreye kadar kullanılır; çıkarıldığında 40 metreye kadar."
     ],
     [
      "Değiştirilebilir batarya",
@@ -1721,7 +1745,7 @@
    ],
    "steps": [
     "122 Wh bataryayı doldurun (standart şarjla yaklaşık 4 saat) ve kuru ortamda takın.",
-    "Şamandırayı takın; takılıyken 10 metreye, çıkarıldığında 40 metreye kadar kullanılır. Kayıp önleyici ipi bağlayın.",
+    "Şamandırayı takın; takılıyken 5 metreye, çıkarıldığında 40 metreye kadar kullanılır. Kayıp önleyici ipi bağlayın.",
     "Sakin suda tuşa basınca ilerler, bırakınca durur; tek hızı 1,5 m/s'dir.",
     "Batarya bitmeden kıyıya dönün; aralıklı kullanımda süre 30 dakikaya kadardır.",
     "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."
@@ -1746,7 +1770,7 @@
     },
     {
      "q": "Çocuklar kullanabilir mi?",
-     "a": "Yetişkin gözetiminde, havuzda ya da sakin ve sığ suda kullanabilirler. Üretici 8 yaş altı için önermez."
+     "a": "SUBLUE, Mix'i 14 yaş ve üzeri için önerir. 14 yaşından büyük gençler velileriyle birlikte, havuzda ya da sakin ve sığ suda kullanabilir. Daha küçük çocuklar için Hagul EZ'ye bakın (8 yaş altı için önerilmez)."
     }
    ],
    "colorImgs": [
@@ -2347,7 +2371,7 @@
    ],
    "highlights": [
     [
-     "18 m³/saat",
+     "21 m³/saat",
      "Emiş"
     ],
     [
@@ -2415,7 +2439,7 @@
     ],
     [
      "Pompa debisi",
-     "18 m³/saat"
+     "21 m³/saat"
     ],
     [
      "Şarj süresi",
@@ -2506,8 +2530,8 @@
    "h1": "BlueNexus Pro Kablosuz Havuz Robotu",
    "title": "BlueNexus Pro (BN Pro) Kablosuz Havuz Robotu – 400 m² | Sublue Türkiye",
    "tagline": "400 m²'ye kadar büyük havuzlar için kablosuz robot.",
-   "summary": "400 m²'ye kadar havuzlar için kablosuz robot. 18 m³/saat emiş, 180 dk, paletli tekerlek, 70/180 μm filtre.",
-   "intro": "BlueNexus Pro (BN Pro), villa, site ve otel havuzu gibi 400 m²'ye kadar büyük havuzlar için kablosuz bir robot. 100 W motor saatte 18 m³ suyu filtreden geçirir; 70 ve 180 μm'lik iki katmanlı filtre yaprağı da ince tozu da tutar. Paletli tekerlekler 3 cm'ye kadar engelleri aşar; robot duvara tırmanıp su hattını da temizler. 28600 mAh batarya tek şarjla 180 dakikaya kadar çalışır.",
+   "summary": "400 m²'ye kadar havuzlar için kablosuz robot. 21 m³/saat emiş, 180 dk, paletli tekerlek, 70/180 μm filtre.",
+   "intro": "BlueNexus Pro (BN Pro), villa, site ve otel havuzu gibi 400 m²'ye kadar büyük havuzlar için kablosuz bir robot. 100 W motor saatte 21 m³ suyu filtreden geçirir; 70 ve 180 μm'lik iki katmanlı filtre yaprağı da ince tozu da tutar. Paletli tekerlekler 3 cm'ye kadar engelleri aşar; robot duvara tırmanıp su hattını da temizler. 28600 mAh batarya tek şarjla 180 dakikaya kadar çalışır.",
    "features": [
     [
      "400 m²'ye kadar havuz",
@@ -2522,7 +2546,7 @@
      "Yaprak, kum ve ince toz 4,5 litrelik filtre kutusunda toplanır."
     ],
     [
-     "18 m³/saat emiş, 100 W motor",
+     "21 m³/saat emiş, 100 W motor",
      "BlueNexus'ta pompa debisi 17 m³/saat."
     ],
     [

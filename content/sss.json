@@ -22,7 +22,7 @@
     },
     {
      "q": "Çocuklar SUBLUE scooter kullanabilir mi?",
-     "a": "Çocuklar ve yeni başlayanlar için en uygun model Hagul EZ: tetiklerden biri bırakılınca durur, hızı 1,1 ve 1,4 m/s, derinlik sınırı 15 m. Üretici 8 yaş altı için önermez; daha büyük çocuklar yetişkin gözetiminde kullanmalıdır. Ailece kullanımda WhiteShark Mix ve MixPro da kolaydır."
+     "a": "Çocuklar ve yeni başlayanlar için en uygun model Hagul EZ: tetiklerden biri bırakılınca durur, hızı 1,1 ve 1,4 m/s, derinlik sınırı 15 m. Üretici 8 yaş altı için önermez; daha büyük çocuklar yetişkin gözetiminde kullanmalıdır. WhiteShark Mix ve MixPro 14 yaş, Navbow, Navbow+, VAPOR ve VAPOR Pro 16 yaş ve üzeri içindir."
     }
    ]
   },
@@ -69,7 +69,7 @@
    "items": [
     {
      "q": "Scooter'lar ne kadar derine inebilir?",
-     "a": "VAPOR Pro, VAPOR, Navbow, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix'te şamandıra takılıyken 10 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
+     "a": "VAPOR Pro, VAPOR, Navbow, MixPro ve Mix 40 metreye kadar derinlikte kullanılabilir (Mix ve MixPro'da şamandıra takılıyken 5 m). Hagul EZ 15 metreye kadar derinlik için tasarlanmıştır. VAPOR serisinde ayarlanabilir derinlik uyarıları sınırı aşmadan önce sizi uyarır."
     },
     {
      "q": "Deniz suyunda kullandıktan sonra bakım nasıl yapılır?",

@@ -173,7 +173,7 @@ test('araçlar: katalogdan fiyat/stok (sitedeki biçim), Navbow+ bilgi ve talep,
   assert.ok(v.options.length >= 2 && v.options.every((o) => /KDV dahil|Fiyat için/.test(o.price)));
   assert.match(v.price_note, /^sualtiscooter\.com fiyatı · .+ · KDV dahil$/);
   assert.ok(v.comparison && v.comparison['En yüksek hız']);
-  assert.equal((await TL.runTool('get_product', { slug: 'bluenexus-pro' }, CAT)).comparison['Emiş gücü'], '18 m³/saat');
+  assert.equal((await TL.runTool('get_product', { slug: 'bluenexus-pro' }, CAT)).comparison['Emiş gücü'], '21 m³/saat');
   assert.match((await TL.runTool('get_product', { slug: 'whiteshark-mini-h' }, CAT)).price, /teklif/i);
   const none = await TL.runTool('search_products', { query: 'Seabob F5' }, CAT);
   assert.equal(none.total, 0);

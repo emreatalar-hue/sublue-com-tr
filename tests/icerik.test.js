@@ -230,3 +230,19 @@ test('başlık yardımcısı: yalnız uzun başlıkta site eki atılır, asıl k
   const uzun = 'Su Altı Scooter ile Video Çekimi: Kamera Nereye Takılır?';
   for (const ek of [' | Sublue Türkiye', ' | SUBLUE Türkiye', ' | Sublue Türkiye Blog']) assert.strictEqual(kisaBaslik(uzun + ek), uzun);
 });
+
+// =============== kılavuz değerleri (Emre'nin kararı, 2027-01-01: kılavuz ve sublue.com'da ne yazıyorsa o)
+test('güvenlik bilgileri kılavuzla uyumlu: şamandıra 5 m, BN Pro 21 m³/saat', () => {
+  const dosyalar = fs.readdirSync(path.join(ROOT, 'content'), { recursive: true }).map(String).filter((f) => /\.(json|html)$/.test(f) && !f.includes('yorumlar'));
+  const errs = [];
+  for (const f of dosyalar) {
+    const s = fs.readFileSync(path.join(ROOT, 'content', f), 'utf8');
+    for (const re of [/şamandıra(yla)?( takılıyken)?[^.;<"]{0,30}\b10 ?(m\b|metre)/i, /(?<![\d.,])18\s*(m³|m3|m&sup3;|m<sup>3|metreküp)|saatte\s+(yaklaşık\s+)?18(?![\d.,])/i]) { const m = re.exec(s); if (m) errs.push(`${f}: ${m[0]}`); }
+  }
+  assert.deepStrictEqual(errs, []);
+});
+test('BN Pro eski emiş değerinin bütün yazımları yakalanır', () => {
+  const re = /(?<![\d.,])18\s*(m³|m3|m&sup3;|m<sup>3|metreküp)|saatte\s+(yaklaşık\s+)?18(?![\d.,])/i;
+  for (const t of ['18 m³/saat', '18m³', '18 m3', '18 metreküp', 'saatte 18 m³', 'saatte yaklaşık 18']) assert.match(t, re);
+  for (const t of ['21 m³/saat', '1,18 m³', 'saatte 180', '18 dk yüksek hız']) assert.doesNotMatch(t, re);
+});

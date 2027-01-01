@@ -9,7 +9,7 @@ export const revalidate = 600;
 export const metadata = meta('', '/hangi-scooter/', 'Hangi Su Altı Scooter Bana Uygun? 30 Saniyelik Test | Sublue Türkiye',
   "5 soruyu yanıtlayın, kullanım yerinize, deneyiminize ve bütçenize en uygun SUBLUE su altı scooter'ını önerelim.");
 
-// [soru, anahtar, [[değer, etiket, {ürün: puan}]]]
+// [soru, anahtar, [[değer, etiket, {ürün: puan}]]]; -50 = kılavuzdaki yaş sınırı nedeniyle hiç önerilmez (Hagul EZ 8, Mix/MixPro 14, Navbow/VAPOR serisi 16 yaş)
 const Q = [
   ['Scooter\'ı en çok nerede kullanacaksınız?', 'yer', [
     ['havuz', 'Havuz ve sakin koylar', { hagul: 3, 'sublue-mix': 3, 'whiteshark-mixpro': 2 }],
@@ -17,8 +17,8 @@ const Q = [
     ['dalis', 'Tüplü dalış / serbest dalış', { navbow: 3, vapor: 1, 'whiteshark-mixpro': 1 }],
     ['tekne', 'Tekne, yat, açık deniz', { 'vapor-pro': 3, vapor: 3, navbow: 1 }]]],
   ['Kim kullanacak?', 'kim', [
-    ['cocuk', 'Çocuklar (yetişkin gözetiminde)', { hagul: 3, 'sublue-mix': 2 }],
-    ['aile', 'Tüm aile, sırayla', { 'whiteshark-mixpro': 3, 'sublue-mix': 2, vapor: 1 }],
+    ['cocuk', 'Çocuklar (8 yaş ve üzeri, yetişkin gözetiminde)', { hagul: 3, 'sublue-mix': -50, 'whiteshark-mixpro': -50, navbow: -50, vapor: -50, 'vapor-pro': -50 }],
+    ['aile', 'Ailece, sırayla (14 yaş ve üzeri)', { 'whiteshark-mixpro': 3, 'sublue-mix': 2, navbow: -50, vapor: -50, 'vapor-pro': -50 }],
     ['yetiskin', 'Yetişkin, ilk kez deneyecek', { 'whiteshark-mixpro': 2, navbow: 2, hagul: 1 }],
     ['deneyimli', 'Deneyimli yüzücü / dalgıç', { 'vapor-pro': 2, vapor: 2, navbow: 2 }]]],
   ['Sizin için en önemlisi?', 'oncelik', [
@@ -39,9 +39,9 @@ const WHY = {
   'vapor-pro': 'Serinin en güçlüsü: 12 km/sa, 249 N, iki bataryayla 120 dakika. Tekne ve açık deniz için.',
   vapor: 'Pompa-jet gücü, 10 km/sa hız ve 4,3 inç ekran. Akıntılı koylarda bile güçlü.',
   navbow: 'Sessiz motorlu, hafif dalış ve fotoğraf scooter\'ı. 60 dakikaya kadar kullanım; batarya kabinde taşınabilir, izin havayolunun kuralına bağlıdır.',
-  'whiteshark-mixpro': 'Ailece kullanılan iki hızlı scooter; aralıklı kullanımda 60 dakikaya kadar gider. Telefon tutucu kutuda, tatil bagajına sığar.',
-  'sublue-mix': 'Tek hızlı, 3,5 kg\'lık başlangıç modeli. Havuzda ve sakin koylarda kullanılır.',
-  hagul: 'Çift tetikli güvenli kontrol; bırakınca durur. İlk scooter ve havuz keyfi için.',
+  'whiteshark-mixpro': 'Ailece kullanılan iki hızlı scooter; aralıklı kullanımda 60 dakikaya kadar gider. Telefon tutucu kutuda, tatil bagajına sığar. 14 yaş ve üzeri için.',
+  'sublue-mix': 'Tek hızlı, 3,5 kg\'lık başlangıç modeli. Havuzda ve sakin koylarda kullanılır. 14 yaş ve üzeri için.',
+  hagul: 'Çift tetikli güvenli kontrol; bırakınca durur. İlk scooter ve havuz keyfi için. 8 yaş altı için önerilmez.',
 };
 
 export default function Test() {
@@ -56,7 +56,7 @@ export default function Test() {
   const QS = Q.map(([q, k, os]) => [q, k, os.map(([v, l, sc]) => [v, l, sc])]);
   // Bu sorular sayfada da görünür (görünmeyen FAQ işaretlemesi Google'da yok sayılabilir)
   const SORULAR = [
-    ['Yeni başlayanlar için hangi su altı scooter uygun?', 'Havuz ve sakin sularda Hagul EZ veya WhiteShark Mix, ailece kullanımda WhiteShark MixPro en kolay alışılan modellerdir.'],
+    ['Yeni başlayanlar için hangi su altı scooter uygun?', 'Havuz ve sakin sularda Hagul EZ veya WhiteShark Mix, ailece kullanımda WhiteShark MixPro en kolay alışılan modellerdir. Hagul EZ 8, Mix ve MixPro 14 yaş altı için önerilmez.'],
     ['En güçlü SUBLUE su altı scooter hangisi?', 'VAPOR Pro: 12 km/sa hız, 249 N itki ve kutudan çıkan iki bataryayla 120 dakikaya kadar kullanım.'],
     ['Uçakla taşınabilen su altı scooter hangisi?', '160 Wh altı bataryalı modeller (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi uçakla taşınamaz. Uçuştan önce havayolunuza sorun.']];
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: SORULAR.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
@@ -91,7 +91,7 @@ export default function Test() {
       <InlineScript code={`window.QZ=${js({ q: QS, d: D })};(function(){var Z=window.QZ,r=document.getElementById('quiz');if(!r)return;var st=r.querySelectorAll('.qz-step'),bar=r.querySelector('.qz-bar i'),res=r.querySelector('.qz-res'),A=[];
 function show(i){st.forEach(function(s,j){s.hidden=j!==i});res.hidden=i<st.length;bar.style.width=(Math.min(i,st.length)/st.length*100)+'%';}
 function done(){var sc={};A.forEach(function(a,i){var o=Z.q[i][2].find(function(x){return x[0]===a});o&&Object.keys(o[2]).forEach(function(k){sc[k]=(sc[k]||0)+o[2][k]})});
-var top=Object.keys(Z.d).sort(function(a,b){return (sc[b]||0)-(sc[a]||0)}).slice(0,2);var h='';top.forEach(function(s,i){var d=Z.d[s];h+='<a class="qz-c'+(i?'':' best')+'" href='+JSON.stringify(d.u)+'><img src='+JSON.stringify(d.i)+' alt="" loading="lazy"><div><small>'+(i?'Alternatif':'En uygun model')+'</small><b>'+d.n+'</b><p>'+d.w+'</p>'+(d.f?'<span class="qz-p">'+d.f+(d.s?' · Stokta':'')+'</span>':'')+'<span class="more">İncele →</span></div></a>'});
+var top=Object.keys(Z.d).filter(function(k){return (sc[k]||0)>-20}).sort(function(a,b){return (sc[b]||0)-(sc[a]||0)}).slice(0,2);var h='';top.forEach(function(s,i){var d=Z.d[s];h+='<a class="qz-c'+(i?'':' best')+'" href='+JSON.stringify(d.u)+'><img src='+JSON.stringify(d.i)+' alt="" loading="lazy"><div><small>'+(i?'Alternatif':'En uygun model')+'</small><b>'+d.n+'</b><p>'+d.w+'</p>'+(d.f?'<span class="qz-p">'+d.f+(d.s?' · Stokta':'')+'</span>':'')+'<span class="more">İncele →</span></div></a>'});
 r.querySelector('.qz-cards').innerHTML=h;var wa=r.querySelector('.qz-wa');wa.href=wa.href.split('?')[0]+'?text='+encodeURIComponent('Merhaba Sublue Türkiye! '+Z.d[top[0]].n+' hakkında bilgi alabilir miyim? (Testte bana önerildi.)');show(st.length);
 if(window.gtag)gtag('event','quiz_complete',{item_id:top[0]});}
 r.addEventListener('click',function(e){var o=e.target.closest('.qz-o');if(o){var i=+o.closest('.qz-step').dataset.i;A[i]=o.dataset.v;A.length=i+1;i+1<st.length?show(i+1):done();return}

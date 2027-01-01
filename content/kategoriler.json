@@ -3,6 +3,7 @@
  "pages": [
   {
    "slug": "su-alti-scooter",
+   "updated": "2027-01-01",
    "h1": "Su Altı Scooter",
    "title": "Su Altı Scooter Modelleri ve Fiyatları | Sublue Türkiye",
    "desc": "SUBLUE su altı scooter modelleri: VAPOR Pro, VAPOR, Navbow, MixPro, Mix ve Hagul EZ. Güncel fiyat, stok, karşılaştırma ve 2 yıl garanti.",
@@ -21,13 +22,13 @@
     {
      "id": "nasil-secilir",
      "h2": "Su altı scooter nasıl seçilir?",
-     "html": "<p><b>Nerede kullanacaksınız?</b> Havuz ve sakin koylar için Hagul EZ veya Mix yeterlidir. Açık deniz, akıntı ve tekne kullanımı için pompa-jet itkili VAPOR ya da VAPOR Pro'ya bakın. Tüplü dalış ve fotoğraf için sessiz ve hafif Navbow ailesi uygundur.</p><p><b>Kim kullanacak?</b> Ailece kullanımda tek tuşla çalışan MixPro'ya herkes kısa sürede alışır. Çocuklar her zaman yetişkin gözetiminde, sığ ve sakin suda kullanmalıdır.</p><p><b>Seyahat edecek misiniz?</b> Uçak yolculuğunda batarya kapasitesi belirleyicidir: 160 Wh altındaki bataryalar (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi kara ve deniz yolculukları içindir.</p>"
+     "html": "<p><b>Nerede kullanacaksınız?</b> Havuz ve sakin koylar için Hagul EZ veya Mix yeterlidir. Açık deniz, akıntı ve tekne kullanımı için pompa-jet itkili VAPOR ya da VAPOR Pro'ya bakın. Tüplü dalış ve fotoğraf için sessiz ve hafif Navbow ailesi uygundur.</p><p><b>Kim kullanacak?</b> Ailece kullanımda tek tuşla çalışan MixPro'ya kısa sürede alışılır. Mix ve MixPro 14 yaş ve üzeri içindir; çocuklar için Hagul EZ'ye bakın (8 yaş altı için önerilmez). Çocuklar her zaman yetişkin gözetiminde, sığ ve sakin suda kullanmalıdır.</p><p><b>Seyahat edecek misiniz?</b> Uçak yolculuğunda batarya kapasitesi belirleyicidir: 160 Wh altındaki bataryalar (Navbow, MixPro, Mix, Hagul EZ) kabin bagajında taşınabilir; izin ve adet sınırı havayolunun kuralına bağlıdır. VAPOR serisi kara ve deniz yolculukları içindir.</p>"
     }
    ],
    "faq": [
     {
      "q": "Su altı scooter kaç metreye iner?",
-     "a": "Modele göre değişir: Hagul EZ 15 m, Mix, MixPro, Navbow, VAPOR ve VAPOR Pro 40 m derinliğe kadar kullanılabilir. Dalış derinliğiniz sertifikanızın izin verdiği sınırı aşmamalıdır."
+     "a": "Modele göre değişir: Hagul EZ 15 m, Mix, MixPro, Navbow, VAPOR ve VAPOR Pro 40 m derinliğe kadar kullanılabilir (Mix ve MixPro'da şamandıra takılıyken 5 m). Dalış derinliğiniz sertifikanızın izin verdiği sınırı aşmamalıdır."
     },
     {
      "q": "Su altı scooter fiyatları neye göre değişir?",

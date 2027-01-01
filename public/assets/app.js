@@ -22,7 +22,7 @@
       var y = ans.yer, k = ans.kim, o = ans.oncelik;
       if (y === 'temizlik') return ['bn-pro', 'bluenexus'];
       if (y === 'cekim') return o === 'hafif' ? ['navbow', 'h1-plus'] : ['navbow-plus', 'navbow', 'h1-plus'];
-      if (k === 'cocuk') return y === 'havuz' ? ['hagul', 'sublue-mix'] : ['hagul', 'sublue-mix'];
+      if (k === 'cocuk') return ['hagul'];
       if (y === 'tekne') return o === 'hafif' ? ['navbow', 'vapor'] : ['vapor-pro', 'vapor'];
       if (y === 'dalis') {
         if (k === 'aile') return ['mixpro', 'navbow'];

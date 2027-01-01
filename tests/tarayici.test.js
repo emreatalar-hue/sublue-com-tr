@@ -126,6 +126,13 @@ test('etkileşimler', { skip }, async () => {
   assert.ok(await pg.isVisible('.qz-res'), 'test sonuç vermeli');
   assert.strictEqual(await pg.$eval('.qz-c.best', (a) => a.getAttribute('href')), '/vapor-pro/', 'tekne + hız + en iyisi → VAPOR Pro');
   await pg.click('.qz-again'); assert.ok(await pg.isVisible('.qz-step[data-i="0"]'));
+  // yaş sınırı: çocuk seçilirse yalnız Hagul EZ, aile (14+) seçilirse Navbow/VAPOR serisi çıkmaz
+  for (const [kim, izin] of [['cocuk', ['/hagul/']], ['aile', ['/whiteshark-mixpro/', '/sublue-mix/', '/hagul/']]]) {
+    await pg.goto(BASE + '/hangi-scooter/');
+    for (const v of ['tekne', kim, 'hiz', 'hayir', 'pro']) { await pg.click(`.qz-step:not([hidden]) .qz-o[data-v="${v}"]`); await pg.waitForTimeout(80); }
+    const r = await pg.$$eval('.qz-c', (a) => a.map((x) => x.getAttribute('href')));
+    assert.ok(r.length && r.every((h) => izin.includes(h)), `${kim}: yaş sınırına uymayan öneri ${r}`);
+  }
   // SSS
   await pg.goto(BASE + '/sss/'); await pg.fill('.fq-s', 'batarya'); await pg.waitForTimeout(150);
   assert.ok((await pg.evaluate(() => [...document.querySelectorAll('.faq')].filter((f) => f.offsetParent).length)) >= 1);

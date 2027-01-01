@@ -17,7 +17,7 @@ export default function Hakkimizda() {
         <p className="lead">SUBLUE ürünlerini İzmir Bayraklı&apos;daki mağazamızdan ve sualtiscooter.com üzerinden satıyoruz.</p>
         <h2>SUBLUE</h2>
         <p>SUBLUE, Sublue Technology Inc. şirketinin markası. Su altı scooter&apos;ları, su geçirmez telefon kılıfları, kablosuz havuz robotları ve su altı drone&apos;ları (ROV) geliştirip üretiyor. Şirket, kendini taşınabilir ve eğlence amaçlı su altı scooter&apos;ının öncülerinden biri olarak tanımlıyor; Deepinfar&apos;ın su altı robotiği ve deniz mühendisliği birikimine dayandığını belirtiyor.</p>
-        <p>SUBLUE&apos;nun açıkladığı rakamlara göre 80&apos;den fazla ülke ve bölgede 150.000&apos;den fazla cihaz satıldı; şirketin 190&apos;dan fazla teknik patenti var. Ofisleri Los Angeles, Fort Lauderdale, Amsterdam, Tianjin ve Shenzhen&apos;de.</p>
+        <p>SUBLUE&apos;nun açıkladığı rakamlara göre 80&apos;den fazla ülke ve bölgede 150.000&apos;den fazla cihaz satıldı; şirketin 260&apos;tan fazla teknik patenti var. Ofisleri Los Angeles, Fort Lauderdale, Amsterdam, Tianjin ve Shenzhen&apos;de.</p>
         <h2>SUBLUE Türkiye</h2>
         <p>SUBLUE ürünlerini Türkiye&apos;ye <a href={SITECFG.importer.url} {...ext}>Erke Marine</a> ithal ediyor. Bu sitedeki ürünler <b>2 yıl garantilidir</b>; bakım, orijinal yedek parça ve onarım Erke Marine&apos;in yetkili servisinde yapılır.</p>
         <p>sublue.com.tr, Erke Marine&apos;in yetkili satıcısı <b>{CONTACT.unvan}</b> tarafından işletilir. Online siparişler sualtiscooter.com mağazamızda tamamlanır; hafta içi 14.00&apos;e kadar verilen siparişler aynı gün kargoya verilir.</p>
