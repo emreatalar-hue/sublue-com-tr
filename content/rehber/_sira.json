@@ -96,6 +96,11 @@
   {
    "key": "havuz",
    "name": "Havuz & Bahçe"
+  },
+  {
+   "key": "su-alti-drone",
+   "name": "Su Altı Drone",
+   "intro": "Su altı drone'u (ROV), dalgıç indirmeden tekne gövdesine, pervaneye, demir zincirine ya da bir balık kafesinin ağına bakmanızı sağlar. Bu bölümde ROV'ların nasıl çalıştığını, neden kabloyla bağlandığını ve tekne altı kontrolünün nasıl yapıldığını anlatan yazılar bulunur. SUBLUE'nun iki modeli WhiteShark Mini H ve HeTun V-C <a href=\"/arama-kurtarma-dronelari/\">su altı drone sayfasında</a> yan yana listelenir."
   }
  ]
 }

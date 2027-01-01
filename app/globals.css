@@ -343,6 +343,10 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 .gbody ul.ticks li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#e3f1fb;color:#0a6ebd;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .gbody ol.nums{padding-left:22px;margin:0 0 18px}.gbody ol.nums li{margin-bottom:10px;padding-left:4px}
 .gbody ol.nums li::marker{color:#e8721c;font-weight:800}
+/* blog tabloları (tüm genişlikler): çerçeve, hücre boşluğu, başlık zemini; ≤620 px kuralları aşağıda yatay kaydırmayı ekler */
+.gbody table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55;margin:0 0 20px}
+.gbody th,.gbody td{border:1px solid #dfe6ec;padding:10px 12px;text-align:left;vertical-align:top}
+.gbody th{background:#f4f8fb;font-weight:700}
 .tip,.warn{border-radius:14px;padding:16px 18px;margin:22px 0;font-size:16px}
 .tip{background:#eaf6ee;border:1px solid #bfe3cb}.warn{background:#fff4e8;border:1px solid #f4cfa6}
 .fact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 8px}
