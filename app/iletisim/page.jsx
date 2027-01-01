@@ -1,4 +1,4 @@
-import { CONTACT, INSTAGRAM, IG_HANDLE, MAPQ, ORG, waBilgi } from '@/lib/site';
+import { CONTACT, INSTAGRAM, IG_HANDLE, MAPQ, ORG, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, Email, JsonLd, ext } from '@/components/parcalar';
@@ -12,11 +12,12 @@ export default function Iletisim() {
   const waLink = waBilgi('SUBLUE ürünleri');
   return (
     <Shell cat={cat}>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › İletişim</nav>
       <section className="wrap sec">
         <h1>İletişim</h1><p className="lead">Ürünler, stok, fiyat ve servis için bize ulaşın.</p>
         <div className="contact">
           <div className="ccard">
-            <h3>{CONTACT.unvan}</h3>
+            <h2>{CONTACT.unvan}</h2>
             <p><b>Adres</b><br />{CONTACT.adres}</p>
             <p><b>Telefon</b><br /><a href={`tel:${CONTACT.tel_href}`}>{CONTACT.tel}</a></p>
             <p><b>WhatsApp / GSM</b><br /><a href={waLink} {...ext}>{CONTACT.gsm}</a></p>
@@ -33,6 +34,7 @@ export default function Iletisim() {
         </div>
       </section>
       <JsonLd data={{ ...ORG, hasMap: mapsLink }} />
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['İletişim', '/iletisim/']])} />
     </Shell>
   );
 }

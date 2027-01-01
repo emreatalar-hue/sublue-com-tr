@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { CATN, productGuides, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, img, bilgiMsg, waBilgi } from '@/lib/site';
+import { CATN, productGuides, SITE, srcset, catPage, catPageName, abs, ogImage, SERVIS, SLUGS, IG_GENERAL, DISTRICTS, short, boyut, img, bilgiMsg, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, BuyBlock, StoreLinks, Card, GuideCard, Videos, Insta, Modes, Share, StickyBar, RecentlyViewed, Yorumlar, JsonLd, colorIndex, InlineScript, js, ext } from '@/components/parcalar';
@@ -47,7 +47,12 @@ export default function Urun({ slug }) {
   const tabs = [
     ['ozellik', 'Özellikler', <div className="feats">{p.features.map(([t, d], i) => (
       <div key={i} className="feat"><div className="f-ic"><Ic n={pickIcon(t) !== 'star' ? pickIcon(t) : pickIcon(d)} /></div><h3>{t}</h3><p>{d}</p></div>))}</div>],
-    ...(p.uses ? [['kullanim', 'Kullanım Alanları', <ul className="uses">{p.uses.map((u) => <li key={u}><Ic n="check" size={18} /> {u}</li>)}</ul>]] : []),
+    // uses: kime / hangi işe uygun; steps: kullanım adımları (content/urunler.json)
+    ...(p.uses ? [['kullanim', 'Kullanım Alanları', <>
+      <ul className="uses">{p.uses.map((u) => <li key={u}><Ic n="check" size={18} /> {u}</li>)}</ul>
+      {p.steps && <div className="ksteps"><h3>Nasıl kullanılır?</h3><ol>{p.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+        {['amiral', 'performans', 'aile', 'cocuk'].includes(p.cat) && <p className="note">Suya girmeden önce <a href="/guvenlik/">güvenli kullanım uyarılarının</a> tamamını ve ürünün kılavuzunu okuyun.</p>}</div>}
+    </>]] : []),
     ['teknik', 'Teknik Özellikler', <div className="tech">
       <table className="specs"><tbody>{p.specs.map(([a, b], i) => <tr key={i}><th><Ic n={pickIcon(a)} size={18} /> {a}</th><td>{b}</td></tr>)}</tbody></table>
       {p.box && <div className="boxl"><h3><Ic n="box" /> Kutu içeriği</h3><ul>{p.box.map((x, i) => <li key={i}><Ic n="check" size={18} /> {x}</li>)}</ul></div>}
@@ -73,7 +78,7 @@ export default function Urun({ slug }) {
       </section>
       <section className="wrap pd">
         <div className="gal">
-          <img id="main-img" className="zoomable" src={gal[0].main} alt={p.name} fetchPriority="high" decoding="async"
+          <img id="main-img" className="zoomable" src={gal[0].main} {...boyut(gal[0].u, 1600)} alt={p.name} fetchPriority="high" decoding="async"
             srcSet={srcset(gal[0].u)} sizes="(max-width: 860px) 100vw, 50vw" title="Büyütmek için tıklayın" data-zoom={gal[0].zoom} />
           <div className="thumbs">{gal.length > 1 && gal.map((g, i) => (
             <img key={i} src={g.thumb} data-full={g.main} data-zoom={g.zoom} loading="lazy" decoding="async" width="72" height="72" alt={`${p.name} görsel ${i + 1}`} />))}</div>

@@ -51,7 +51,9 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
  "img": "<dosya>.jpg (bir ürünün imgs listesindeki dosya adı) veya https://cdn.shopify.com/s/files/1/0036/9203/6214/files/<dosya>.jpg?width=1600",
  "related": ["vapor", "navbow"],
  "videos": ["YouTubeID"],
- "date": "YYYY-AA-GG (bugünün tarihi, İstanbul saatiyle)"
+ "date": "YYYY-AA-GG (bugünün tarihi, İstanbul saatiyle)",
+ "kisaCevap": "Başlıktaki soruyu doğrudan cevaplayan 40–60 kelimelik düz metin",
+ "kaynaklar": [["Kurum: Sayfa adı (dil)", "https://…"]]
 }
 -->
 ```
@@ -59,6 +61,10 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 - `cat`: yalnızca `content/rehber/_sira.json` → `categories` içindeki `key` değerleri geçerlidir (test başka değeri reddeder): `uncategorized` (Su Altı Scooter Fiyatları), `en-iyi-su-alti-scooter-modelleri`, `su-alti-scooter-markalari`, `su-alti-scooter-ozellikleri`, `su-alti-scooter-nasil-kullanilir`, `su-alti-scooter-yorumlari`, `su-alti-scooter-aksesuarlari`, `su-alti-scooter-akusu`, `su-alti-scooter-hakkinda-bilmeniz-gereken-her-sey`, `yasam` (Yaşam & Tatil), `aile` (Aile & Çocuk), `havuz` (Havuz & Bahçe).
 - `img`: store.sublue.com'daki resmi fotoğraflardan konuya uyan, üzerinde yazı ya da kampanya etiketi olmayan, en az 1600 px genişliğinde bir fotoğraf. Tercihen bir ürünün `content/urunler.json` → `imgs` listesinde zaten bulunan dosya adı yazılır (ör. `AT9A8007.jpg`); yoksa izinli bir CDN adresi (cdn.shopify.com vb.).
 - `videos`: yalnızca ürünlerin `videos` listesinde zaten bulunan video kimlikleri (yeni video önce Görev B kurallarıyla ürüne eklenir).
+- **`kisaCevap` (2027-01-02'den itibaren zorunlu, test denetler):** soruyu doğrudan cevaplayan 40–60 kelime, düz metin (HTML yok), tek başına anlaşılır. Yalnız yazının gövdesinde de yer alan doğru bilgiden yazılır. Sayfa başında "Kısa cevap:" etiketiyle kendiliğinden gösterilir; etiketi metne yazma, gövdede ikinci bir "Kısa cevap" açma ve giriş paragrafında aynı cümleleri tekrarlama.
+- **`kaynaklar` (2027-01-02'den itibaren zorunlu, test denetler):** yazıdaki teknik, hukuki ya da sayısal bilgileri destekleyen en az 1, tercihen 2–5 kaynak. Önce üretici (sublue.com, store.sublue.com, kılavuz PDF'leri) ve resmî kurumlar (IATA, SHGM, NWS, CDC vb.). Her adresi eklemeden önce aç: 200 dönmeli ve içerik yazıdaki bilgiyi gerçekten desteklemeli. Doğrulayamadığın kaynağı yazma. Yazının sonunda "Kaynaklar" başlığıyla kendiliğinden listelenir.
+- Yayımlanmış bir yazının içeriği anlamlı biçimde değişirse ön bilgiye `"updated": "YYYY-AA-GG"` yazılır; `date` değişmez (sayfada ikisi de görünür).
+- Başlık sırası: gövdede `<h2>` altına `<h3>` gelir; `<h2>`'den `<h4>`'e atlama.
 - Gövde: **600–1400 kelime**; konu ne kadar gerektiriyorsa o kadar (test 600'ün altını reddeder). Başta `<p class="lede">…</p>` giriş paragrafı, en az **3 adet `<h2>`** ara başlık, kısa paragraflar, gerektiğinde `<ul>`, `<ol>` ve `<table>`. Yazıların hepsi aynı iskelette olmasın: H2 sayısı, liste/tablo kullanımı ve uzunluk konuya göre değişsin.
 - Kutu (`<div class="tip"><b>Dikkat:</b> …</div>`) **zorunlu değildir**; yalnız gerçekten atlanmaması gereken bir güvenlik uyarısı varsa ve yazıda en çok bir kez kullanılır. Her yazıya "İpucu" kutusu koyma; ipucu normal paragraf olarak da yazılabilir.
 - İç bağlantılar kök adresli ve sonu `/` ile biter: ürünlere `/<ürün-slug>/` (ör. `/navbow/`), diğer rehberlere `/<rehber-slug>/`, sabit sayfalara `/karsilastirma/`, `/hangi-scooter/`, `/guvenlik/`, `/sss/`, `/iletisim/`, `/blog/` vb. `../urunler/<slug>.html` ya da `<slug>.html` biçimi test tarafından reddedilir. Dış bağlantılar `https://` ile başlar. En az 2 ürün ve 1 rehber bağlantısı ver.

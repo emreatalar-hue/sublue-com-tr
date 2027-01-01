@@ -67,6 +67,22 @@ test('rehber yazıları: ön bilgi, uzunluk, güvenlik, kalite', () => {
     if (yeni && !g.date) e('yeni yazıda "date" (yayın tarihi) zorunlu');
     if (n < (yeni ? 600 : 250)) e(`çok kısa (${n} kelime; en az ${yeni ? 600 : 250})`);
     if (yeni && (body.match(/<h2>/g) || []).length < 3) e('en az 3 ara başlık (<h2>) olmalı');
+    // Kısa cevap + kaynaklar (OTOMASYON.md): 2027-01-02'den sonraki yazılarda zorunlu, eskilerde varsa biçimi denetlenir
+    const zorunlu = (g.date || '') >= '2027-01-02';
+    if (g.kisaCevap !== undefined || zorunlu) {
+      const k = typeof g.kisaCevap === 'string' ? g.kisaCevap : ''; const kn = words(k);
+      if (kn < 40 || kn > 60) e(`kisaCevap 40–60 kelime olmalı (${kn})`);
+      if (/[<>]|https?:/.test(k) || /^kısa cevap/i.test(k)) e('kisaCevap düz metin olmalı; "Kısa cevap" etiketi kendiliğinden eklenir');
+      for (const re of [...BAD, ...KALIP]) if (re.test(k)) e(`kisaCevap içinde yasak ifade: ${re}`);
+      if (/>\s*Kısa cevap:/i.test(body)) e('gövdede ikinci "Kısa cevap" olmamalı');
+    }
+    if (g.kaynaklar !== undefined || zorunlu) {
+      const ks = Array.isArray(g.kaynaklar) ? g.kaynaklar : [];
+      if (!ks.length || ks.length > 8) e('kaynaklar 1–8 kayıt olmalı');
+      for (const x of ks) if (!Array.isArray(x) || x.length !== 2 || typeof x[0] !== 'string' || x[0].length < 5 || !/^https:\/\/[^\s"<>]+$/.test(x[1]) || /\/\/(www\.)?sublue\.com\.tr/.test(x[1])) e(`kaynak geçersiz: ${JSON.stringify(x)}`);
+      if (new Set(ks.map((x) => x[1])).size !== ks.length) e('aynı kaynak iki kez yazılmış');
+    }
+    if (/<h[4-6][\s>]/i.test(body)) e('gövdede h2 ve h3 dışında başlık olmamalı');
     if (/<(script|iframe|style|object|embed|form|input|link|meta)\b/i.test(body)) e('izin verilmeyen etiket (script/iframe/style/form…)');
     if (/\son[a-z]+\s*=/i.test(body) || /javascript:/i.test(body)) e('olay özniteliği veya javascript: bağlantısı');
     if (/<h1[\s>]/i.test(body)) e('gövdede <h1> olmamalı (başlık otomatik)');

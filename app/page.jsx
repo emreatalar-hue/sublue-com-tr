@@ -1,7 +1,7 @@
 // Ana sayfa: sublue.com.tr'nin kendi tasarımı (video hero, öne çıkan 4 model, kullanım amaçları, kategori ızgarası,
 // karşılaştırma, videolar, blog, ödüller, satış noktaları, SSS). Stiller globals.css → ".h1v" bloğu.
 import { tl } from '@/lib/util';
-import { CATN, CONTACT, KPAGES, ORG, ORG_ID, SITE, STORES, img, newestGuides, GCATN, waBilgi } from '@/lib/site';
+import { CATN, CONTACT, KPAGES, ORG, ORG_ID, SITE, STORES, boyut, img, newestGuides, GCATN, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd, InlineScript, ext } from '@/components/parcalar';
@@ -14,7 +14,7 @@ export const metadata = meta('', '/', 'Sublue Su Altı Scooterları | Sublue Tü
 
 const WP = '/wp-content/uploads/2024/09/';
 const HERO_POSTER = '/img/68de57ff7987-1600.webp';
-const DISCOVER = ['/img/0725451a75d9-960.webp', '/img/bb399bd14688-960.webp', '/img/49b83e23c531-960.webp'];
+const DISCOVER = [['/img/0725451a75d9-960.webp', 960, 768], ['/img/bb399bd14688-960.webp', 960, 640], ['/img/49b83e23c531-960.webp', 960, 960]]; // [görsel, genişlik, yükseklik]
 const FEATURED = [
   ['vapor', 'Tekne ve açık deniz', '/img/4bc90d4b334b-960.webp'],
   ['whiteshark-mixpro', 'Aile ve tatil', '/img/eac75b7500c4-960.webp'],
@@ -37,6 +37,8 @@ const COMPARE = [
 // [video, kapak, başlık] — video1 ana sayfa banner videosuyla aynı olduğu için listede yok
 const VIDEOS = [[2, 'Köpekbalıklarıyla dalış'], [3, 'Su altı heykelleri arasında'], [4, 'Berrak sularda keşif'], [5, 'Kumsaldan denize']].map(([i, t]) => [`${WP}video${i}.mp4`, `/assets/video/video${i}-poster.webp`, t]);
 const AWARDS = [1, 2, 3, 4, 5, 6].map((i) => `${WP}x${i}.png`);
+// satış noktası logolarının piksel boyutu (public/assets/magaza); site.json → stores[].key
+const LOGO_BOYUT = { sualti: [326, 120], zentra: [721, 120], pesinkaca: [517, 120], teknoloji: [241, 85], atalar: [239, 120], marine: [467, 96] };
 const FAQ = [
   ['Sublue ürünleri Türkiye garantili mi?', 'Evet. Ürünler garanti belgeli satılır ve 2 yıl garantilidir; bakım ve onarımı Türkiye ithalatçısı Erke Marine\'in yetkili servisi yapar.'],
   ['Sublue.com.tr kime ait?', "Sublue.com.tr, SUBLUE Türkiye ithalatçısı Erke Marine'in yetkili satıcısı Batı Teknoloji Elektronik Ticaret Ltd. Şti. tarafından işletilmektedir. Satış noktalarımızın hepsinde aynı garanti ve servis geçerlidir."],
@@ -126,7 +128,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         <section className="sec alt"><div className="wrap">
           <div className="sec-h"><h2>Size Hangisi Uygun?</h2><p className="lead">Önce nerede ve kimle kullanacağınıza bakın.</p></div>
           <div className="uses">{USES.map(([t, d, i, u, c]) => (
-            <a key={t} className="use" href={u}><img src={DISCOVER[i]} alt="" loading="lazy" />
+            <a key={t} className="use" href={u}><img src={DISCOVER[i][0]} width={DISCOVER[i][1]} height={DISCOVER[i][2]} alt="" loading="lazy" />
               <div className="use-b"><h3>{t}</h3><p>{d}</p><span>{c} <Arrow /></span></div></a>
           ))}</div>
         </div></section>
@@ -141,7 +143,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
                 const ins = cat.isIn(p);
                 return (
                   <a key={p.slug} className="pcard" href={`/${p.slug}/`}>
-                    <div className="pcard-img"><img src={img(p.card, 480)} alt={p.name} loading="lazy" /></div>
+                    <div className="pcard-img"><img src={img(p.card, 480)} {...boyut(p.card, 480)} alt={p.name} loading="lazy" /></div>
                     <div className="pcard-b">
                       <span className="pcard-t">{CATN[p.cat]}</span><h3>{p.name}</h3><p>{p.tagline}</p>
                       <div className="chips">{chips(p).map((b) => <span key={b}>{b}</span>)}</div>
@@ -179,7 +181,7 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
           <div className="catrow-h"><h2>Su Altı Scooter Rehberleri</h2><a href="/blog/">Tüm yazılar <Arrow /></a></div>
           <div className="grid">{newestGuides(3).map((g) => (
             <a key={g.slug} className="pcard post" href={`/${g.slug}/`}>
-              <div className="pcard-img cover"><img src={img(g.img, 960)} alt={g.title} loading="lazy" /></div>
+              <div className="pcard-img cover"><img src={img(g.img, 960)} {...boyut(g.img, 960)} alt={g.title} loading="lazy" /></div>
               <div className="pcard-b"><span className="pcard-t">{GCATN[g.cat]}</span><h3>{g.title}</h3><span className="pcard-cta">Yazıyı oku <Arrow /></span></div>
             </a>
           ))}</div>
@@ -188,14 +190,14 @@ var x0=null;r.addEventListener('touchstart',function(e){x0=e.touches[0].clientX}
         <section className="sec awards"><div className="wrap">
           <h2 className="sm">Tasarım ve inovasyonda ödüllü</h2>
           <p className="lead">SUBLUE ürünlerinin aldığı ödüllerden bazıları.</p>
-          <div className="awards-row">{AWARDS.map((x) => <img key={x} src={x} alt="Ödül" loading="lazy" />)}</div>
+          <div className="awards-row">{AWARDS.map((x) => <img key={x} src={x} width="120" height="120" alt="Ödül" loading="lazy" />)}</div>
         </div></section>
 
         <section className="sec stores-sec" id="satis-noktalari"><div className="wrap">
           <h2>Satış Noktaları</h2><p className="lead">Bu mağazaların hepsinde aynı garanti ve servis geçerlidir.</p>
           <div className="stores">{STORES.map((s) => (
             <a key={s.key} className="store" href={s.url} {...ext}>
-              {s.logo ? <img src={s.logo} alt="" loading="lazy" /> : null}
+              {s.logo ? <img src={s.logo} width={LOGO_BOYUT[s.key]?.[0]} height={LOGO_BOYUT[s.key]?.[1]} alt="" loading="lazy" /> : null}
               <span className={s.logo ? 'store-n' : 'store-n store-l'}>{s.name}</span>
               <span className="store-d">{s.domain} ↗</span>
             </a>

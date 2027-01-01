@@ -12,7 +12,7 @@ export default function BlogIndex() {
     <Shell cat={liveCatalog()}>
       <section className="ghero gidx" style={{ backgroundImage: `url('${img(GUIDES[0].img, 1600)}')` }}>
         <div className="wrap">
-          <nav className="bc"><a href="/">Ana Sayfa</a> › <span>Blog</span></nav>
+          <nav className="bc" aria-label="Konum"><a href="/">Ana Sayfa</a> › <span>Blog</span></nav>
           <h1>Sublue Türkiye Blog</h1>
           <p>Scooter seçimi, bakım, seyahat, havuz robotları ve çocuklarla kullanım üzerine {GUIDES.length} yazı.</p>
         </div>
@@ -25,7 +25,7 @@ export default function BlogIndex() {
             {GCATS.filter(([k]) => GUIDES.some((x) => x.cat === k)).map(([k, n]) => <button key={k} className="gch" data-c={k}>{n}</button>)}
           </div>
         </div>
-        <div className="gcards gall">{GUIDES.map((x) => <GuideCard key={x.slug} g={x} />)}</div>
+        <div className="gcards gall">{GUIDES.map((x) => <GuideCard key={x.slug} g={x} H="h2" />)}</div>
         <p className="gnone" hidden>Aramanızla eşleşen yazı bulunamadı.</p>
       </section>
       <section className="wrap sec">

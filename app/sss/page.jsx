@@ -1,4 +1,4 @@
-import { SSS, waBilgi } from '@/lib/site';
+import { SSS, konumLd, waBilgi } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd, ext } from '@/components/parcalar';
@@ -13,6 +13,7 @@ export default function Sss() {
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: allq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) };
   return (
     <Shell cat={cat}>
+      <nav className="wrap crumbs" aria-label="Konum"><a href="/">Ana Sayfa</a> › Sıkça Sorulan Sorular</nav>
       <section className="wrap sec narrow full">
         <h1>Sıkça Sorulan Sorular</h1>
         <p className="lead">{allq.length} soru ve cevap. Aradığınızı bulamazsanız WhatsApp&apos;tan yazın.</p>
@@ -31,6 +32,7 @@ export default function Sss() {
         <div className="btns" style={{ marginTop: 24 }}><a className="btn btn-wa" href={waBilgi('SUBLUE ürünleri')} {...ext}>WhatsApp&apos;tan Sorun</a></div>
       </section>
       <JsonLd data={faqLd} />
+      <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Sıkça Sorulan Sorular', '/sss/']])} />
     </Shell>
   );
 }

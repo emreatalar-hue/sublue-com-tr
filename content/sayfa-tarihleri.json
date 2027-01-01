@@ -2,12 +2,12 @@
  "_aciklama": "Sitemap lastmod tarihleri; elle düzenlemeyin: sabit sayfa veya ürün içeriği değişince \"npm run tarihler\" çalıştırın (scripts/sayfa-tarihleri.mjs).",
  "sayfalar": {
   "/sss/": {
-   "ozet": "be99715db9dcc441a9ed520c4869abb4fca27354a86dc96e77fe76c7b18079ce",
-   "tarih": "2026-12-31"
+   "ozet": "8eca125ce5d7ad4363f5a45629f86c4e9b1aa14ddadab0dfc204231c36333c3e",
+   "tarih": "2027-01-01"
   },
   "/iletisim/": {
-   "ozet": "dfc9f81b20e2ac8568728311a911a1f83153bc44f54f8b696162073d4dc519ef",
-   "tarih": "2026-12-31"
+   "ozet": "062ee8e1f44cb58acf193dcaec8718bb9f703a7f9cdc7952d38dd4e847dc9ec6",
+   "tarih": "2027-01-01"
   },
   "/hakkimizda/": {
    "ozet": "de63f13f39fd5ff72b61a98a2132d46e52b23e2cd4a5c67d9cb5082fa425e92a",
@@ -18,100 +18,100 @@
    "tarih": "2026-12-29"
   },
   "/urun-ozellikleri/": {
-   "ozet": "49f51124b7951efdd0e32117efc5b84e5b963a46b4b7b385d4f51098b32bc206",
-   "tarih": "2026-12-30"
+   "ozet": "7c2d8289ebfd1dbb98bddd17568f267195a9941fd66e0e0e46dcecb06747a638",
+   "tarih": "2027-01-01"
   },
   "/guvenlik/": {
    "ozet": "3bb00e27b30cda40cfaa152562fed7c45b1fa86c494563b8624d2c3601e82414",
    "tarih": "2026-12-29"
   },
   "/gizlilik/": {
-   "ozet": "0fad6868b384886585b75c35f60676cbf1a60ade5440c58ba1542b4014a31dc6",
-   "tarih": "2026-12-28"
+   "ozet": "fd37d67e4780f86638dbd42b5a16827399480a5c8c2cb68df20714bde23fb34b",
+   "tarih": "2027-01-01"
   },
   "/cerez-politikasi/": {
-   "ozet": "be5845923d253ec99286b868b06f2dabf6dc6e9e1acd3ebfa202b35ff0dc68bb",
-   "tarih": "2026-12-28"
+   "ozet": "607b0143ae6e8dc2263356f17bb2b63a9abbfc96070b98768b1a18a80fdad4d7",
+   "tarih": "2027-01-01"
   },
   "/karsilastirma/": {
    "ozet": "9d6f3f16363ae34aff900cd2c916e1677666d71ee50f71a39d1a0243d7809c09",
    "tarih": "2026-12-31"
   },
   "/vapor-pro/": {
-   "ozet": "5f86cee177b697d43875d56c9a3841b6ca28b9da32851eb5a8881c1c49766f3f",
-   "tarih": "2026-12-23"
+   "ozet": "2e245692bc7fd0b014ec521cbf325798402d2df8fe518ffa381fd9433bbbcc30",
+   "tarih": "2027-01-01"
   },
   "/vapor/": {
-   "ozet": "5c8f404a548f82af4ea36449a0276528977636c7e0d1ce2a094532c47b6815e5",
-   "tarih": "2026-12-23"
+   "ozet": "86cda5dbf78955286dabf4b8b3df0782f8e5e4f0179373e9d0bb4afff571ea57",
+   "tarih": "2027-01-01"
   },
   "/navbow-plus/": {
-   "ozet": "8326866d91cbc983751e85eb83f916211a120448b51ddffdc330c6c68e0b4b2e",
-   "tarih": "2026-12-23"
+   "ozet": "0913b9bf4d9514c0f826297f455c60c5d81158606354f0e759b52aea79e41111",
+   "tarih": "2027-01-01"
   },
   "/navbow/": {
-   "ozet": "96f32c7d4363e2ad5020febefc6d1a43c85277417b9876df9db69c0661beaae5",
-   "tarih": "2026-12-23"
+   "ozet": "8b414791f1a33ac9ba6240b6000b880146eb552dea708b1343d8ec82b8ae0308",
+   "tarih": "2027-01-01"
   },
   "/whiteshark-mixpro/": {
-   "ozet": "6b9fc151e89b3832d2c330653cf9324c427d67d5c985985515dde3b7554265dc",
-   "tarih": "2026-12-23"
+   "ozet": "c8a2956a343b8ad204a8b0556c7d1aaef08256b52571161a94c68cbc43cb4680",
+   "tarih": "2027-01-01"
   },
   "/sublue-mix/": {
-   "ozet": "0289bff9351b85069947923a77f31b235056294e4c19331eae2520910c80c508",
-   "tarih": "2026-12-23"
+   "ozet": "6bb7512f57c2eaa65af12dca6b323e3ae0a800ab2b77938b328e375f9619185e",
+   "tarih": "2027-01-01"
   },
   "/hagul/": {
-   "ozet": "45b0831c2dd8f21cae33d71243ea72c9ac72705683eb2a9c44ae8435acb0c86e",
-   "tarih": "2026-12-23"
+   "ozet": "3334216dbdb72e06843345e5ecbb975d302d1e56fd27bd347bc717f7e7143ed7",
+   "tarih": "2027-01-01"
   },
   "/h1-plus-waterproof/": {
-   "ozet": "33926ebc08ba857b3b3c41d68022881936000ec19547bb0fe05b5643c1b9e245",
-   "tarih": "2026-12-23"
+   "ozet": "68fec2a568eb06aa9ad66dd49f157e6200e7bcb29b9a8c8aa78a805f0b52939a",
+   "tarih": "2027-01-01"
   },
   "/h1-waterproof/": {
-   "ozet": "3f685e570e306d07d5febf19ea8eba5bc14f9375c24dadbb92e21ae81a4fde54",
-   "tarih": "2026-12-23"
+   "ozet": "351367995eaa862dce342e3c4f98eecfecd18c89d328c63f5bf844595084540c",
+   "tarih": "2027-01-01"
   },
   "/bluenexus-pro/": {
-   "ozet": "7a7d6b4d21d7718dc2472a40344d77502cf2101beb2f2f94b4c19b9ad8b6180f",
-   "tarih": "2026-12-23"
+   "ozet": "3e711edb12f4d279fc6fff38b2db07e90037440ee37e55c4fdb8787dcb2a36bd",
+   "tarih": "2027-01-01"
   },
   "/bluenexus/": {
-   "ozet": "bec1a7558c9e4665b4357c4ee37adc6e91099b364d9a138a582f0692a190a84b",
-   "tarih": "2026-12-23"
+   "ozet": "b8c73ea9fde3c1682e1c1a7677b8cab330587099aa8756a7bb55a166056ec839",
+   "tarih": "2027-01-01"
   },
   "/whiteshark-mini-h/": {
-   "ozet": "f4d8c919da17f87902066af698c4b83ba1921e6787513fb6f04c4b44e80c06ca",
-   "tarih": "2026-12-23"
+   "ozet": "6dd62fe14570b4466c1ffbb96235548a0802f48af9d305e6e3cc80bfeed66541",
+   "tarih": "2027-01-01"
   },
   "/hetun-v-c/": {
-   "ozet": "cb15581936428ef6833fcaec2575fdd33f150aa63c70ef2476e851946b5e7a2a",
-   "tarih": "2026-12-23"
+   "ozet": "35898a1c1210e1b270bf2066f9807bd02f2e8adda07eb4207d46d1a28635e94b",
+   "tarih": "2027-01-01"
   },
   "/fotografik-temel-aparati/": {
-   "ozet": "68213446e6e0f6ece939b8cda09db536ea14ba919eda14c3ac06142f1946d273",
-   "tarih": "2026-12-23"
+   "ozet": "95dbc0fc00982ad14687fa39670ba493e6d28d1bba4ef5a44b7160cfeebd0b5d",
+   "tarih": "2027-01-01"
   },
   "/dalis-kayisi/": {
-   "ozet": "c82a6ebd435f8f9846edc7d0c1d8b06b911ab7672c34baa859e14ffd62bedf00",
-   "tarih": "2026-12-23"
+   "ozet": "bc80c0fff8bcc650a0b174d4dea6578a84081413b8503f0e31c87ba10e0dd57e",
+   "tarih": "2027-01-01"
   },
   "/su-gecirmez-canta/": {
-   "ozet": "84586b4d9e25be4b3d05fd95f2f56cb5a9b39de5a81bee53b54619a1b9d916d0",
-   "tarih": "2026-12-23"
+   "ozet": "d266d473e8464b87c5fd9b8c53329d04c632cb172c4cb7d51086da49861aaf89",
+   "tarih": "2027-01-01"
   },
   "/fast-charge-a/": {
-   "ozet": "e8baecc9b5eca992c40e1c8057ac038add426a64826d051ccae8fa58f6c15a1f",
-   "tarih": "2026-12-23"
+   "ozet": "1914f53b594611e90b600787ee39faf9d14e4013bbb4600f0cd49219290895ca",
+   "tarih": "2027-01-01"
   },
   "/fast-charge-b/": {
-   "ozet": "efcb9aed0acea662340938402c1e2bb4d77124280fa5b68c1e27905098095dad",
-   "tarih": "2026-12-23"
+   "ozet": "9a523621cd5aa7a5fd270b4247ab27dcdf54b9117b2403fb5c20614484339348",
+   "tarih": "2027-01-01"
   },
   "/kaydirmaz-etiket/": {
-   "ozet": "124067a84e1087cc50ae204c860256be744ce410484075313f0bd75545f21414",
-   "tarih": "2026-12-23"
+   "ozet": "67e1fbe6d3473f2b21f47d6ca390a48184d3e0e047b427b0a38eab84ce08a091",
+   "tarih": "2027-01-01"
   }
  }
 }

@@ -144,7 +144,9 @@ test('etkileşimler', { skip }, async () => {
   assert.ok(!(await pg.isVisible('.lb-x')));
   // sekmeler klavyeyle: sağ ok bir sonraki sekmeyi açar ve aria-selected güncellenir
   await pg.focus('.tabbar button.on'); await pg.keyboard.press('ArrowRight'); await pg.waitForTimeout(80);
-  assert.strictEqual(await pg.$eval('.tabbar button[aria-selected="true"]', (e) => e.dataset.t), 'teknik');
+  const ikinci = await pg.$eval('.tabbar button:nth-of-type(2)', (e) => e.dataset.t);
+  assert.strictEqual(ikinci, 'kullanim', 'ikinci sekme Kullanım Alanları olmalı');
+  assert.strictEqual(await pg.$eval('.tabbar button[aria-selected="true"]', (e) => e.dataset.t), ikinci);
   await pg.keyboard.press('ArrowLeft');
   for (const t of await pg.$$('.tabbar button')) { await t.click(); await pg.waitForTimeout(50); }
   await pg.click(".vc[data-n='Dravit Gri']");

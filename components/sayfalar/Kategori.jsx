@@ -1,7 +1,7 @@
 // Kategori ve yerel açılış sayfaları: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter
 // Metinler content/kategoriler.json'dan gelir; ürün listesi canlı fiyat/stokla gösterilir.
 import { notFound } from 'next/navigation';
-import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, AKS, OOS_TXT, cleanLinks, ogImage, img, bilgiMsg, waBilgi } from '@/lib/site';
+import { CATEGORIES, CATN, GUIDES, KPAGES, SITE, AKS, OOS_TXT, cleanLinks, ogImage, boyut, img, bilgiMsg, waBilgi } from '@/lib/site';
 import { tl } from '@/lib/util';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
@@ -58,7 +58,7 @@ export default function Kategori({ kategori }) {
             const pm = a.url ? a.url.split('-').pop() : '';
             return (
               <div key={a.title} className="acc">
-                <img loading="lazy" src={img(a.img, 600)} alt={a.title} /><h3>{a.title}</h3>
+                <img loading="lazy" src={img(a.img, 600)} {...boyut(a.img, 600)} alt={a.title} /><h3>{a.title}</h3>
                 {pm in cat.accPrice && <p className="acc-price"><span data-acc-pmu={pm}>{tl(cat.accPrice[pm])}</span> <small>KDV dahil</small></p>}
                 <p>{a.desc}</p>
                 <div className="btns">{a.url && cat.accStock[pm] !== false && <a className="btn sm" href={a.url} {...ext}>Satın Al</a>}<a className="btn sm btn-wa" href={waBilgi(a.title)} {...ext}>WhatsApp&apos;tan Sor</a></div>

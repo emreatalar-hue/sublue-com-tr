@@ -251,6 +251,19 @@
      "Kamera gövdeye takılır. Ekranda hız, derinlik ve batarya seviyesi görünür."
     ]
    ],
+   "uses": [
+    "Yat ve tekneden açık denize çıkanlar",
+    "Akıntılı koylarda güçlü itki isteyenler",
+    "Gün boyu kullanım: iki bataryayla 120 dakikaya kadar",
+    "Hareket hâlinde aksiyon kamerasıyla çekim"
+   ],
+   "steps": [
+    "Bataryayı dahil hızlı şarj cihazıyla doldurun (yaklaşık 1,5 saat) ve kuru ortamda yerine takın.",
+    "Güvenlik ipini takın; cihazı suya girdikten sonra çalıştırın, su dışında çalıştırmayın.",
+    "6 km/sa ile başlayın; alıştıkça 8 ve 10 km/sa kademelerine geçin. 12 km/sa iki dakikalık atak modudur.",
+    "Ekrandan hız, derinlik ve batarya seviyesini izleyin; batarya bitmeden dönün.",
+    "Denizden sonra cihazı tatlı suya koyup otomatik temizleme modunu başlatın."
+   ],
    "search": "vapor pro",
    "faq": [
     {
@@ -580,6 +593,19 @@
      "544 × 379 × 288 mm; bataryayla 8,6 kg. Otomobil bagajına ve tekne dolabına sığar."
     ]
    ],
+   "uses": [
+    "Tekneyle açık denize çıkanlar",
+    "Kıyı boyunca uzun turlar",
+    "Hızını ve derinliğini ekrandan izlemek isteyenler",
+    "Aksiyon kamerasıyla eller serbest çekim"
+   ],
+   "steps": [
+    "Bataryayı doldurun (standart şarjla yaklaşık 3 saat) ve kuru ortamda yerine takın.",
+    "Güvenlik ipini bileğinize takın; cihazı suya girdikten sonra çalıştırın.",
+    "6 km/sa ile başlayın, alıştıkça 8 ve 10 km/sa kademelerine geçin.",
+    "Derinlik uyarısını kendi sınırınıza göre ayarlayın; ekrandan bataryayı izleyip bitmeden dönün.",
+    "Denizden sonra cihazı tatlı suyla durulayın."
+   ],
    "search": "vapor",
    "faq": [
     {
@@ -801,6 +827,19 @@
      "İki ¼″ montaj noktası",
      "Aksiyon kamerası, ışık ya da fotoğraf taban plakası takılabilir. Otomatik temizleme SublueGo uygulamasından başlatılır."
     ]
+   ],
+   "uses": [
+    "Yönünü, derinliğini ve su sıcaklığını ekranda görmek isteyen dalgıçlar",
+    "Görüşün az olduğu suda ve gece dalışında dönüş yönünü izlemek",
+    "Su altı fotoğrafı ve video",
+    "Tek elle sürüş"
+   ],
+   "steps": [
+    "158 Wh bataryayı dahil hızlı şarj cihazıyla doldurun (yaklaşık 2 saat) ve kuru ortamda takın.",
+    "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
+    "Serbest modda (1 m/s) başlayın, mesafe katederken Spor ya da Turbo moda geçin.",
+    "Ekrandan pusulayı, derinliği ve bataryayı izleyin; batarya bitmeden dönün.",
+    "Denizden sonra SublueGo'dan otomatik temizlemeyi başlatıp cihazı tamamen tatlı suya batırın."
    ],
    "search": "navbow",
    "faq": [
@@ -1109,6 +1148,19 @@
      "Hızlı bağlantılı kamera tutucu ve fotoğraf taban plakası ayrıca alınabilir. D-halka tokası ve tek el ipiyle scooter'ı gövdenize bağlayıp tek elle sürersiniz."
     ]
    ],
+   "uses": [
+    "Tüplü dalış",
+    "Sessiz motorla balıklara yaklaşmak isteyen su altı fotoğrafçıları",
+    "Kıyıdan ve tekneden dalış",
+    "Scooter'ını seyahate götürmek isteyenler"
+   ],
+   "steps": [
+    "158 Wh bataryayı doldurun (standart şarjla yaklaşık 3,5 saat) ve kuru ortamda takın.",
+    "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
+    "Serbest modda (1 m/s) başlayın; Spor 1,5 m/s, Turbo 2 m/s'dir ve bataryayı daha çabuk tüketir.",
+    "Tek elle sürecekseniz D-halka tokasını ve tek el kullanım ipini kullanın.",
+    "Denizden sonra SublueGo'dan otomatik temizlemeyi başlatıp pervane bölümünü tatlı suya batırın."
+   ],
    "search": "navbow",
    "faq": [
     {
@@ -1379,6 +1431,19 @@
      "Tatil bagajına sığar. Şamandıra çıkarıldığında gövde 40 metreye kadar dayanır."
     ]
    ],
+   "uses": [
+    "Sırayla kullanacak aileler",
+    "Şnorkel turları ve serbest dalış",
+    "Havuz ve deniz",
+    "Telefonla ya da aksiyon kamerasıyla su altı çekimi"
+   ],
+   "steps": [
+    "122 Wh bataryayı dahil hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru ortamda takın.",
+    "Yüzeyde kullanacaksanız şamandırayı takın; derine inecekseniz çıkarın. Kayıp önleyici ipi bağlayın.",
+    "Tuşa basınca ilerler, bırakınca durur; 1,2 m/s ile başlayın, alışınca 1,8 m/s'ye geçin.",
+    "Batarya bitmeden kıyıya dönün.",
+    "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."
+   ],
    "search": "mixpro",
    "faq": [
     {
@@ -1648,6 +1713,19 @@
      "Plaj çantasına ya da bavula sığar."
     ]
    ],
+   "uses": [
+    "Scooter'ı ilk kez deneyecekler",
+    "Tatil ve plaj",
+    "Havuz ve sakin sular",
+    "Hız ayarıyla uğraşmak istemeyenler"
+   ],
+   "steps": [
+    "122 Wh bataryayı doldurun (standart şarjla yaklaşık 4 saat) ve kuru ortamda takın.",
+    "Şamandırayı takın; takılıyken 10 metreye, çıkarıldığında 40 metreye kadar kullanılır. Kayıp önleyici ipi bağlayın.",
+    "Sakin suda tuşa basınca ilerler, bırakınca durur; tek hızı 1,5 m/s'dir.",
+    "Batarya bitmeden kıyıya dönün; aralıklı kullanımda süre 30 dakikaya kadardır.",
+    "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."
+   ],
    "search": "whiteshark mix",
    "faq": [
     {
@@ -1870,6 +1948,18 @@
      "Havuz kenarında ve bagajda az yer kaplar."
     ]
    ],
+   "uses": [
+    "Scooter'ı ilk kez deneyecekler",
+    "Havuzda kullanmak isteyen aileler",
+    "Sakin ve sığ denizde şnorkel"
+   ],
+   "steps": [
+    "Manyetik şarj cihazıyla doldurun (yaklaşık 2,5 saat).",
+    "Cihaz her açılışta yüksek hızdadır. Sol düğmeyi basılı tutup sağ düğmeye bir saniye içinde iki kez basarak 1,1 m/s'ye düşürün, alışınca 1,4 m/s'ye geçin.",
+    "Havuzda ya da sakin, sığ suda iki tetiğe birlikte basın; birini bırakınca motor durur.",
+    "15 metreden derine inmeyin; batarya bitmeden dönün.",
+    "Kullanımdan sonra cihazı tatlı suyla durulayıp kurutun."
+   ],
    "search": "hagul",
    "faq": [
     {
@@ -2036,6 +2126,17 @@
      "Telefonun kamerasıyla 4K ya da 1080p, 30 fps çekim."
     ]
    ],
+   "uses": [
+    "Telefonuyla su altında fotoğraf ve 4K video çekmek isteyenler",
+    "Derinlik ve sıcaklık verisini çekime eklemek isteyenler",
+    "Scooter üzerinde çekim"
+   ],
+   "steps": [
+    "Kılıfı telefonsuz olarak birkaç dakika suda tutup sızdırmazlığını kontrol edin; contaları kum ve saçtan temizleyin.",
+    "SublueGo uygulamasını telefonunuza kurun, Bluetooth kumandanın şarjını kontrol edin.",
+    "Telefonu kılıfa yerleştirip kapağı kapatın.",
+    "Su altında çekim, mod değiştirme ve yakınlaştırmayı kumandadaki tuşlarla yapın; 10 metreden derine inmeyin."
+   ],
    "search": "sublue h1",
    "faq": [
     {
@@ -2191,6 +2292,16 @@
      "Telefon boyutu: en çok 165 × 79 × 10 mm",
      "Modelinizi bize yazarak uyumu kontrol ettirebilirsiniz."
     ]
+   ],
+   "uses": [
+    "Şnorkelde, tekne turunda ve havuzda telefonuyla çekim yapmak isteyenler",
+    "Su altında kaybolan renkleri düzeltmek isteyenler"
+   ],
+   "steps": [
+    "Telefonunuzun 165 × 79 × 10 mm'den büyük olmadığını kontrol edin.",
+    "Kılıfı telefonsuz olarak kısa süre suda test edin.",
+    "SublueGo uygulamasını kurun, Bluetooth kumandanın şarjını kontrol edin ve telefonu kılıfa yerleştirin.",
+    "Su altında fotoğraf ve videoyu kumandadaki tuşlarla çekin; 10 metreden derine inmeyin."
    ],
    "search": "sublue h1",
    "faq": [
@@ -2419,6 +2530,18 @@
      "Opsiyonel karşı ağırlıkla tuzlu su havuzlarında dengeli çalışır."
     ]
    ],
+   "uses": [
+    "400 m²'ye kadar villa, site ve otel havuzları",
+    "Zemin, duvar ve su hattı temizliği",
+    "Yaprağın ve ince tozun biriktiği havuzlar",
+    "Opsiyonel karşı ağırlıkla tuzlu su havuzları"
+   ],
+   "steps": [
+    "Robotu doldurun (yaklaşık 3,5 saat).",
+    "Su derinliğinin 0,4–3 m aralığında olduğunu kontrol edin ve robotu havuza bırakın. Havuzda insan ya da hayvan olmasın; filtre sistemi varsa kapatın.",
+    "Temizlik bittiğinde ya da batarya %5'in altına düştüğünde robot havuz kenarına yanaşır; uygulamadaki LIFT komutuyla da su hattına gelir.",
+    "Her çalışmadan sonra 4,5 litrelik filtre kutusunu boşaltıp tatlı suyla durulayın."
+   ],
    "search": "bluenexus",
    "faq": [
     {
@@ -2610,6 +2733,18 @@
      "Bu yüzeylerin hepsinde çalışır."
     ]
    ],
+   "uses": [
+    "200 m²'ye kadar ev havuzları",
+    "Basamaklı havuzlar",
+    "Vinil, fayans, beton ve fiberglas yüzeyler",
+    "Kablo istemeyen havuz sahipleri"
+   ],
+   "steps": [
+    "Robotu doldurun (yaklaşık 3,5 saat).",
+    "Su derinliğinin 0,4–3 m aralığında olduğunu kontrol edin ve robotu suya bırakın; rotasını kendi çizer. Havuzda insan ya da hayvan olmasın; filtre sistemi varsa kapatın.",
+    "Her çalışmadan sonra filtre kutusunu boşaltıp tatlı suyla durulayın.",
+    "Filtreyi ayda bir yumuşak fırçayla temizleyin."
+   ],
    "search": "bluenexus",
    "faq": [
     {
@@ -2730,6 +2865,12 @@
      "100 metre çalışma derinliği",
      "Yat ve tekne kontrolü, balıkçılık, su ürünleri tesisi izleme, arkeolojik keşif, eğitim ve havuz bakımı için."
     ]
+   ],
+   "steps": [
+    "Drone'u kablosuyla kontrol kutusuna bağlayın.",
+    "Tek kişi taşıyıp suya bırakın.",
+    "Kumandayla yönlendirin; kamera dikeyde ±50° eğilir.",
+    "İncelemek istediğiniz derinlikte tek tuşla derinlik sabitlemeyi açın ve görüntüye bakın."
    ],
    "search": "whiteshark mini",
    "faq": [
@@ -2874,6 +3015,12 @@
      "Korozyona dayanıklı kablo güç ve görüntüyü gecikmesiz taşır."
     ]
    ],
+   "steps": [
+    "Gövdeyi, 150 metrelik ana kabloyu ve PCU konsolu kurun.",
+    "Birkaç kişiyle küçük bir tekneden suya indirin.",
+    "Konsoldan canlı görüntüyü ve sensör verilerini izleyerek yönlendirin; karanlık suda LED dizilerini açın.",
+    "Gerekiyorsa sonar, robot kol ya da USBL gibi ek ekipmanı takın."
+   ],
    "search": "hetun",
    "faq": [
     {
@@ -2978,6 +3125,15 @@
      "Ek parçalar",
      "360° döner taban, top kafa, dalış ışıkları ve yüzer kol ayrıca eklenebilir."
     ]
+   ],
+   "uses": [
+    "Navbow ile fotoğraf ve video çekenler",
+    "Kamerayı, ışığı ve yüzer kolu birlikte takmak isteyenler"
+   ],
+   "steps": [
+    "Hızlı montaj plakasını kutudaki vidalarla scooter'ın montaj noktasına takın.",
+    "Kamerayı ¼″ kamera vidasıyla tablaya bağlayın.",
+    "Işık ya da yüzer kol kullanacaksanız tablaya ekleyin; bunlar ayrıca satılır."
    ],
    "search": "sublue",
    "faq": [
@@ -3088,6 +3244,16 @@
      "350 g",
      "Dalış çantasında yer kaplamaz. Navbow ile gelen D-halka ve çekme ipiyle doğrudan kullanılır."
     ]
+   ],
+   "uses": [
+    "Navbow'u uzun dalışlarda tek elle sürenler",
+    "Diğer elini kulak dengelemesi, kamera ya da ışık için serbest bırakmak isteyenler"
+   ],
+   "steps": [
+    "Askıyı BCD ve ağırlık kemerinin üzerine takın; beli 75–130 cm, bacağı 50–70 cm aralığında ayarlayın.",
+    "Scooter'ın D-halkasındaki çekme ipini askıya bağlayın.",
+    "Ekipmanınızın hareketini kısıtlamadığını kontrol edin.",
+    "Deniz kullanımından sonra tatlı suyla durulayıp gölgede kurutun."
    ],
    "search": "sublue",
    "faq": [
@@ -3207,6 +3373,16 @@
      "Kalın omuz pedleri ve nefes alan sırt yüzeyi."
     ]
    ],
+   "uses": [
+    "Navbow, Mix ya da MixPro'yu plaja ve tekneye taşımak",
+    "Scooter, yedek batarya, kamera ve kıyafeti tek çantada toplamak",
+    "Islak ve kuru eşyayı ayırmak"
+   ],
+   "steps": [
+    "Scooter'ı ve aksesuarlarını yerleştirin; ıslak ve kuru eşyayı ayrı gözlere koyun.",
+    "Çantayı yağmur ve dalga sıçramasında kullanın; uzun süre su altında tutmayın.",
+    "Tuzlu sudan sonra içini ve dışını tatlı suyla durulayın, ağzı açık hâlde gölgede kurutun."
+   ],
    "search": "sublue",
    "faq": [
     {
@@ -3291,6 +3467,15 @@
      "Mix standart şarj cihazıyla gelir; bu cihaz Mix için ayrıca alınır."
     ]
    ],
+   "uses": [
+    "Mix'in şarj süresini yaklaşık 4 saatten 2 saate indirmek isteyenler",
+    "İkinci bir şarj noktası isteyen MixPro sahipleri"
+   ],
+   "steps": [
+    "Bataryanın 122 Wh Mix / MixPro bataryası olduğunu kontrol edin.",
+    "Kuru bir yerde, elleriniz kuruyken bataryayı takın.",
+    "Şarj sırasında cihazın üzerini örtmeyin; boş batarya yaklaşık 2 saatte dolar."
+   ],
    "search": "sublue",
    "faq": [
     {
@@ -3369,6 +3554,15 @@
      "98 Wh bataryaya takmayın",
      "Cihaz yalnız 158 Wh bataryalar için; 98 Wh bataryada kullanılmamalı."
     ]
+   ],
+   "uses": [
+    "Navbow'un şarj süresini yaklaşık 3,5 saatten 2 saate indirmek isteyenler",
+    "Yedek bataryayı gün içinde dönüşümlü kullananlar"
+   ],
+   "steps": [
+    "Bataryanın 158 Wh Navbow / Navbow+ bataryası olduğunu kontrol edin; 98 Wh bataryayı bu cihazla şarj etmeyin.",
+    "Kuru bir yerde, elleriniz kuruyken bataryayı takın.",
+    "Batarya yaklaşık 2 saatte tam dolar."
    ],
    "search": "sublue",
    "faq": [
@@ -3473,6 +3667,15 @@
      "95 × 70 × 1,3 mm",
      "Gri ve Kırmızı."
     ]
+   ],
+   "uses": [
+    "Mix ya da MixPro'yu ıslak elle daha sıkı kavramak isteyenler",
+    "Uzun şnorkel turlarında avuç içini korumak"
+   ],
+   "steps": [
+    "Tutamak yüzeyini temizleyip kurulayın.",
+    "Etiketi hizalayıp bastırın.",
+    "İlk kullanımdan önce birkaç saat bekleyin."
    ],
    "search": "sublue",
    "faq": [

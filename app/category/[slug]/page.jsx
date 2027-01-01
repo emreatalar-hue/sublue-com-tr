@@ -25,7 +25,7 @@ export default async function BlogKategori({ params }) {
       <section className="wrap sec"><h1>{c[1]}</h1>
         {GCAT_INTRO[c[0]] && <p className="lead kbody" dangerouslySetInnerHTML={{ __html: GCAT_INTRO[c[0]] }} />}
         <p className="lead">{ps.length} yazı</p>
-        <div className="gcards gall">{ps.map((x) => <GuideCard key={x.slug} g={x} />)}</div></section>
+        <div className="gcards gall">{ps.map((x) => <GuideCard key={x.slug} g={x} H="h2" />)}</div></section>
       <section className="wrap sec"><div className="svc wa-mod"><div><h2>Sorunuz mu var?</h2><p>Model seçimi ve kullanım için WhatsApp&apos;tan yazın.</p></div>
         <a className="btn btn-wa" href={waBilgi('SUBLUE ürünleri')} {...ext}>WhatsApp&apos;tan Sorun</a></div></section>
       <JsonLd data={konumLd([['Ana Sayfa', '/'], ['Blog', '/blog/'], [c[1], `/category/${c[0]}/`]])} />

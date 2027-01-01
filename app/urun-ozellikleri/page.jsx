@@ -1,5 +1,5 @@
 // Eski adresler: /urun-ozellikleri/?specs_img=724 vb.
-import { SITECFG, img, konumLd } from '@/lib/site';
+import { SITECFG, boyut, img, konumLd } from '@/lib/site';
 import { liveCatalog } from '@/lib/sunucu';
 import { meta } from '@/lib/meta';
 import { Shell, JsonLd } from '@/components/parcalar';
@@ -23,7 +23,7 @@ export default async function Ozellikler({ searchParams }) {
           <div key={p.slug} className="spec-blk" id={p.slug}>
             <h2><a href={`/${p.slug}/`}>{p.name}</a></h2>
             <table className="specs"><tbody>{p.specs.map(([a, b]) => <tr key={a}><th>{a}</th><td>{b}</td></tr>)}</tbody></table>
-            {Object.entries(NAMES).filter(([, s]) => s === p.slug).map(([k]) => <img key={k} loading="lazy" src={img(SITECFG.specs[k], 1600)} alt={`${p.name} teknik özellikler`} style={{ width: '100%', borderRadius: 12, marginTop: 12 }} />)}
+            {Object.entries(NAMES).filter(([, s]) => s === p.slug).map(([k]) => <img key={k} loading="lazy" src={img(SITECFG.specs[k], 1600)} {...boyut(SITECFG.specs[k], 1600)} alt={`${p.name} teknik özellikler`} style={{ width: '100%', borderRadius: 12, marginTop: 12 }} />)}
           </div>
         ))}
       </section>
