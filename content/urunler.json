@@ -151,6 +151,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri, iyi yüzenler (SUBLUE yardım merkezine göre)"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
@@ -407,6 +411,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
@@ -753,6 +761,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
@@ -851,7 +863,7 @@
     "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
     "Serbest modda (1 m/s) başlayın, mesafe katederken Spor ya da Turbo moda geçin.",
     "Ekrandan pusulayı, derinliği ve bataryayı izleyin; batarya bitmeden dönün.",
-    "Denizden sonra SublueGo'dan otomatik temizlemeyi başlatıp cihazı tamamen tatlı suya batırın."
+    "Denizden sonra cihazı tamamen tatlı suya batırıp SublueGo'dan otomatik temizlemeyi başlatın."
    ],
    "search": "navbow",
    "faq": [
@@ -976,6 +988,10 @@
     [
      "Yaş önerisi",
      "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
@@ -1175,7 +1191,7 @@
     "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
     "Serbest modda (1 m/s) başlayın; Spor 1,5 m/s, Turbo 2 m/s'dir ve bataryayı daha çabuk tüketir.",
     "Tek elle sürecekseniz D-halka tokasını ve tek el kullanım ipini kullanın.",
-    "Denizden sonra SublueGo'dan otomatik temizlemeyi başlatıp pervane bölümünü tatlı suya batırın."
+    "Denizden sonra pervane bölümünü tatlı suya batırıp SublueGo'dan otomatik temizlemeyi başlatın."
    ],
    "search": "navbow",
    "faq": [
@@ -1294,6 +1310,10 @@
     [
      "Yaş önerisi",
      "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
@@ -1582,6 +1602,10 @@
     [
      "Yaş önerisi",
      "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "modes": [
