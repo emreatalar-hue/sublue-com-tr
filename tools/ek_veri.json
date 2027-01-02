@@ -521,6 +521,14 @@
   ],
   "color_imgs": [
    [
+    "kırmızı ve yedek",
+    "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg"
+   ],
+   [
+    "yeşil ve yedek",
+    "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg"
+   ],
+   [
     "kırmızı",
     "Navbow_3.jpg"
    ],
@@ -532,7 +540,17 @@
   "swatch_fix": {
    "Alev Kırmızı": "linear-gradient(135deg,#d0202a 50%,#111 50%)",
    "Alev Kırmızı ve Yedek Akü Paketi": "linear-gradient(135deg,#d0202a 50%,#9aa0a6 50%)"
-  }
+  },
+  "imgs_add": [
+   "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg",
+   "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg"
+  ],
+  "imgs_first": [
+   "Navbow_3.jpg",
+   "Navbow_3_bd767abf-8ab6-496b-96fe-19de48017dcd.jpg",
+   "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg",
+   "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg"
+  ]
  },
  "whiteshark-mixpro": {
   "videos_add": [

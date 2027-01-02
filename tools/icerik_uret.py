@@ -63,6 +63,8 @@ for t in P:
         p['notSold'] = True
         p['altSlug'] = x.get('not_sold_alt')
         p['instagram'] = []
+    if 'imgs_add' in x:  # sitenin kendi ürettiği görseller (public/img/yerel; ör. Navbow + yedek batarya paketi)
+        p['imgs'] = p['imgs'] + [u for u in x['imgs_add'] if u not in p['imgs']]
     if 'imgs_drop' in x:  # kaynağında yalnızca küçük boyutu olan (≤800 px) görseller galeride bulanık görünür
         p['imgs'] = [u for u in p['imgs'] if u not in set(x['imgs_drop'])]
     if 'imgs_first' in x or 'imgs_last' in x:  # sıra: gerçek ürün fotoğrafları önde, yapay zekâ/yaşam görselleri sonda

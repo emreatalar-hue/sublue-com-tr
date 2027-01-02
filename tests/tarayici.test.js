@@ -285,6 +285,34 @@ test('cihaz profilleri: iPhone, Android, iPad, masaüstü — temel akışlar', 
   assert.deepStrictEqual(fails, []);
 });
 
+test('renk/paket seçimi: fotoğraf o renge geçer, telefonda fotoğrafa kaydırır; açılışta kaydırma yok', { skip }, async () => {
+  const fails = [];
+  const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'img', 'manifest.json'), 'utf8')).images;
+  const paket = { 'Alev Kırmızı ve Yedek Akü Paketi': man['/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg'].id, 'Aktif Yeşil ve Yedek Akü Paketi': man['/img/yerel/navbow-aktif-yesil-yedek-aku.jpg'].id };
+  for (const [w, h, tel] of [[390, 844, true], [1440, 900, false]]) {
+    const ctx = await browser.newContext({ viewport: { width: w, height: h } });
+    await ctx.addInitScript(() => { try { localStorage.setItem('sublue_consent', 'necessary'); } catch (e) {} });
+    const pg = await ctx.newPage();
+    await pg.goto(BASE + '/navbow/'); await pg.waitForTimeout(1200);
+    if (await pg.evaluate(() => scrollY) !== 0) fails.push(`${w}: sayfa açılışında kaydırma yapıldı`);
+    for (const n of await pg.$$eval('.pd .vc', (a) => a.map((x) => x.dataset.n))) {
+      const sel = `.pd .vc[data-n="${n}"]`;
+      await pg.evaluate((s) => { document.documentElement.style.scrollBehavior = 'auto'; document.querySelector(s).scrollIntoView({ block: 'center' }); document.documentElement.style.scrollBehavior = ''; }, sel);
+      const y0 = await pg.evaluate(() => scrollY);
+      await pg.click(sel); await pg.waitForTimeout(1000);
+      const r = await pg.evaluate((s) => { const m = document.getElementById('main-img'), c = document.querySelector(s), t = document.querySelectorAll('.thumbs img')[+c.dataset.gi];
+        const b = m.getBoundingClientRect(), hb = document.querySelector('.hdr').getBoundingClientRect().bottom;
+        return { src: m.getAttribute('src'), want: t && t.dataset.full, top: b.top - hb, bottom: b.bottom, y: scrollY }; }, sel);
+      if (!r.want || r.src !== r.want) fails.push(`${w} ${n}: ana fotoğraf seçilen renge geçmedi (${r.src})`);
+      if (paket[n] && !r.src.includes(paket[n])) fails.push(`${w} ${n}: yedek bataryalı paket fotoğrafı açılmadı (${r.src})`);
+      if (tel && (r.top < -2 || r.bottom > h + 2)) fails.push(`${w} ${n}: telefonda fotoğrafa kaydırılmadı (üst ${Math.round(r.top)}, alt ${Math.round(r.bottom)})`);
+      if (!tel && r.y !== y0) fails.push(`${w} ${n}: masaüstünde gereksiz kaydırma (${y0} → ${r.y})`);
+    }
+    await ctx.close();
+  }
+  assert.deepStrictEqual(fails, []);
+});
+
 test('masaüstü tarayıcı motorları: Firefox ve Safari (WebKit) — sayfalar ve renk seçimi', { skip }, async () => {
   const fails = []; let ran = 0;
   for (const type of ['firefox', 'webkit']) {

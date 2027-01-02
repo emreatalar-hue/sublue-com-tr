@@ -896,6 +896,8 @@
    "imgs": [
     "Navbow_3.jpg",
     "Navbow_3_bd767abf-8ab6-496b-96fe-19de48017dcd.jpg",
+    "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg",
+    "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg",
     "navbow06.png",
     "Morgan-Phillips-Photography-4758.jpg",
     "2021-10-09-13-23-11-06-select_EOS_R6.jpg",
@@ -1217,6 +1219,14 @@
     }
    ],
    "colorImgs": [
+    [
+     "kırmızı ve yedek",
+     "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg"
+    ],
+    [
+     "yeşil ve yedek",
+     "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg"
+    ],
     [
      "kırmızı",
      "Navbow_3.jpg"

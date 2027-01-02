@@ -18,7 +18,11 @@ const today = new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); // �
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const validDate = (d) => ISO.test(d) && !Number.isNaN(Date.parse(d)) && d >= '2020-01-01' && d <= today;
 const IMG_HOSTS = ['cdn.shopify.com', 'sublue.fr', 'www.sublue.fr', 'www.sublue.cn', 'sublue.cn', 'www.sublue.com', 'sublue-statics.oss-us-west-1.aliyuncs.com'];
-const imgOk = (u) => (u.startsWith('https://') ? IMG_HOSTS.includes(new URL(u).host) : /^\/wp-content\/[\w./%()-]+\.(jpe?g|png|webp|gif)$/i.test(u) || /^[\w.%()-]+\.(jpe?g|png|webp)$/i.test(u));
+// /img/yerel/…: sitenin kendi ürettiği görsel (ör. Navbow + yedek batarya); orijinali public/img/yerel'de, boyutları manifestte olmalı
+const MAN = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'img', 'manifest.json'), 'utf8')).images;
+const yerelOk = (u) => /^\/img\/yerel\/[\w.-]+\.(jpe?g|png)$/i.test(u) && fs.existsSync(path.join(ROOT, 'public', u))
+  && !!MAN[u] && MAN[u].w.every((w) => fs.existsSync(path.join(ROOT, 'public', 'img', `${MAN[u].id}-${w}.webp`)));
+const imgOk = (u) => (u.startsWith('https://') ? IMG_HOSTS.includes(new URL(u).host) : /^\/wp-content\/[\w./%()-]+\.(jpe?g|png|webp|gif)$/i.test(u) || /^[\w.%()-]+\.(jpe?g|png|webp)$/i.test(u) || yerelOk(u));
 const IG = /^https:\/\/www\.instagram\.com\/(sublueturkey|sublue\.global)\/(p|reel)\/[A-Za-z0-9_-]{5,}\/$/;
 const BAD = [/lorem ipsum/i, /\bTODO\b/, /yapay zek[aâ] olarak/i, /as an ai/i, /\{\{|\}\}/, /\[(?:ürün|link|kaynak|isim)[^\]]*\]/i, /undefined|NaN/];
 // Eski sublue.com.tr WordPress'ten taşınan ilk 9 yazı (ara başlıksız, kısa); sonra eklenen her yazı "yeni" kuralına tabidir (tarih zorunlu, ≥600 kelime, ≥3 <h2>)

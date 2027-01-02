@@ -122,15 +122,26 @@
     });
     // renk seçimi galeride o rengin fotoğrafını açar (data-gi = küçük önizleme sırası)
     var baseAlt = main.alt;
-    window.__galGo = function (i, renk) {
+    // kaydir: kullanıcı fotoğrafların hemen altındaki renk/paket düğmesine bastı (otomatik seçimde kaydırma yok)
+    window.__galGo = function (i, renk, kaydir) {
       var t = thumbs[i]; if (!t) return;
       window.__galAuto = true; t.click(); window.__galAuto = false;
       if (renk) main.alt = baseAlt + ' – ' + renk;
       var bar = t.parentNode; if (bar && bar.scrollWidth > bar.clientWidth) bar.scrollLeft = t.offsetLeft - bar.clientWidth / 2 + t.clientWidth / 2;
-      // fotoğraf ekranın dışındaysa (ör. telefonda alttaki renk kutusu) kısa bir bildirim: dokununca galeriye çıkar
-      var r = main.getBoundingClientRect();
-      if (renk && (r.bottom < 60 || r.top > innerHeight)) {
-        var n = document.querySelector('.gal-toast');
+      if (!renk) return;
+      // fotoğrafın ne kadarı görünüyor (yapışkan başlığın altında kalan kısım görünmez sayılır)
+      var r = main.getBoundingClientRect(), hdr = document.querySelector('.hdr');
+      var hb = hdr ? Math.max(0, hdr.getBoundingClientRect().bottom) : 0;
+      var gor = Math.min(r.bottom, innerHeight) - Math.max(r.top, hb);
+      if (gor >= r.height * 0.6) return;
+      var n = document.querySelector('.gal-toast');
+      if (kaydir) {   // telefonda fotoğraf yukarıda kaldıysa sayfa yumuşakça fotoğrafa kayar
+        if (n) n.hidden = true;
+        window.scrollTo({ top: Math.max(0, scrollY + r.top - hb - 8), behavior: reduce ? 'auto' : 'smooth' });
+        return;
+      }
+      // kaydırılmayan durumda (ör. sayfanın altındaki satın alma kutusu) kısa bir bildirim: dokununca galeriye çıkar
+      if (r.bottom < hb + 20 || r.top > innerHeight) {
         if (!n) { n = document.createElement('button'); n.type = 'button'; n.className = 'gal-toast'; document.body.appendChild(n);
           n.addEventListener('click', function () { main.scrollIntoView({ behavior: 'smooth', block: 'center' }); n.hidden = true; }); }
         n.textContent = 'Fotoğraf: ' + renk + ' ↑'; n.hidden = false; clearTimeout(n.__t); n.__t = setTimeout(function () { n.hidden = true; }, 3500);
@@ -462,7 +473,7 @@
       var c = ev.target.closest('.vc'); if (!c) return;
       // kullanıcı seçimi her zaman o rengin fotoğrafını açar; otomatik (canlı fiyat) seçimi yalnızca renk değiştiyse ve kullanıcı galeriye dokunmadıysa
       var auto = window.__silentSel || window.__syncSel;
-      if (c.dataset.gi && window.__galGo && (!auto || (c !== box.__last && !window.__galTouched && !window.__syncSel))) window.__galGo(+c.dataset.gi, c.dataset.n);
+      if (c.dataset.gi && window.__galGo && (!auto || (c !== box.__last && !window.__galTouched && !window.__syncSel))) window.__galGo(+c.dataset.gi, c.dataset.n, !auto && !!box.closest('.pd'));
       box.__last = c;
       if (!window.__syncSel) {   // sayfadaki diğer renk kutusunu (alttaki satın alma bölümü) aynı renge eşitle
         window.__syncSel = true;
@@ -495,7 +506,7 @@
     g.addEventListener('click', function (ev) {
       var c = ev.target.closest('.cchip'); if (!c) return;
       g.querySelectorAll('.cchip').forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); x.classList.toggle('on', x === c); });
-      if (c.dataset.gi && window.__galGo) window.__galGo(+c.dataset.gi, c.textContent);
+      if (c.dataset.gi && window.__galGo) window.__galGo(+c.dataset.gi, c.textContent, true);
     });
   });
 

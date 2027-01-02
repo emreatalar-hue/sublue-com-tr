@@ -1,5 +1,31 @@
 {
  "images": {
+  "/img/yerel/navbow-aktif-yesil-yedek-aku.jpg": {
+   "id": "efef8401efc0",
+   "w": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "ow": 2400,
+   "oh": 2400,
+   "v": 2,
+   "alindi": "2027-01-02"
+  },
+  "/img/yerel/navbow-alev-kirmizi-yedek-aku.jpg": {
+   "id": "7fb5d41f86de",
+   "w": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "ow": 2400,
+   "oh": 2400,
+   "v": 2,
+   "alindi": "2027-01-02"
+  },
   "https://cdn.shopify.com/s/files/1/0036/9203/6214/files/04P_bf101ffd-961e-42cf-9dc9-d50369890e67.jpg": {
    "id": "0e5734973ffe",
    "w": [
