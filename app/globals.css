@@ -378,10 +378,10 @@ html{scroll-padding-bottom:90px}.ptabs [id]{scroll-margin-top:130px}
 /* v9: menü başlık hizası + buton hizası */
 .mcol{display:flex;flex-direction:column}
 .mcol .mcat{min-height:2.6em;box-sizing:content-box;display:flex;align-items:flex-end;line-height:1.3}
-.vbox .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vbox .btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .vbox .btns .btn{width:100%;display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;margin:0}
 .oosb .btns .btn{min-width:min(100%,320px);justify-content:center}
-@media(max-width:400px){.vbox .btns{grid-template-columns:1fr}}
+@media(max-width:460px){.vbox .btns{grid-template-columns:1fr}}
 .gvid{margin-top:34px}
 dl.gloss{margin:0 0 20px;display:grid;grid-template-columns:minmax(160px,230px) 1fr;border-top:1px solid #e3eaf0}
 dl.gloss dt,dl.gloss dd{padding:10px 0;border-bottom:1px solid #e3eaf0;margin:0}
@@ -1001,3 +1001,6 @@ body:has(.ck:not([hidden])) .as-panel{bottom:calc(var(--ckh,46px) + 12px);height
 .gbody .gkisa{margin:0 0 22px}
 .gsrc ul{padding-left:20px;margin:0 0 18px;font-size:15px;line-height:1.6}.gsrc li{margin-bottom:6px;overflow-wrap:anywhere}
 .ksteps{max-width:760px;margin:26px auto 0}.ksteps h3{font-size:18px;margin-bottom:10px}.ksteps ol{padding-left:22px}.ksteps li{margin-bottom:8px;padding-left:4px}.ksteps .note a{text-decoration:underline}
+
+/* Mobil ürün sayfası: renk/paket seçimi ve fiyat fotoğrafların hemen altında, öne çıkan değerler ondan sonra (Emre, 2027-01-02) */
+@media(max-width:860px){.pd>.info{display:flex;flex-direction:column}.pd>.info>*{order:3}.pd>.info>.colors,.pd>.info>.buy,.pd>.info>.nsold{order:1}.pd>.info>.hl{order:2}}
