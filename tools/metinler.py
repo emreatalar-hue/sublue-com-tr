@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 """sublue.com.tr ürün metinleri (özgün, SEO odaklı). tools/icerik_uret.py bunları teknik verilerle birleştirip content/urunler.json üretir.
 src: sublueizmir içeriğindeki teknik veri kaynağı (görsel, özellik tablosu, varyant, video). None ise teknik veri burada tanımlıdır.
+uses (kullanım alanları) ve steps (kullanım adımları) isteğe bağlıdır; verilmezse eski sitedeki liste kullanılır.
+content/urunler.json elle düzenlenmez: metin burada değiştirilir, sonra python3 tools/icerik_uret.py çalıştırılır.
 
 Yazım notları: garanti ve kapalı kutu bilgisi ürün sayfasındaki güven şeridinde zaten var; ürün metninde en çok bir kez geçer.
 Özellik başlıkları bilgi verir (slogan değil); özellik sayısı ürüne göre değişir (en az 3). SSS ürün başına 5 (icerik_uret.py denetler).
@@ -24,6 +26,17 @@ P = [
   ["Otomatik temizleme", "Denizden dönünce scooter'ı tatlı suya koyup temizleme modunu başlatın; itki kanalındaki tuz ve kum dışarı atılır."],
   ["Ölçü ve ağırlık", "544 × 379 × 288 mm; bataryayla 8,7 kg, bataryanın kendisi 3 kg."],
   ["Aksiyon kamerası bağlantısı kutuda", "Kamera gövdeye takılır. Ekranda hız, derinlik ve batarya seviyesi görünür."]],
+ "uses": [
+  "Yat ve tekneden açık denize çıkanlar",
+  "Akıntılı koylarda güçlü itki isteyenler",
+  "Gün boyu kullanım: iki bataryayla 120 dakikaya kadar",
+  "Hareket hâlinde aksiyon kamerasıyla çekim"],
+ "steps": [
+  "Bataryayı dahil hızlı şarj cihazıyla doldurun (yaklaşık 1,5 saat) ve kuru ortamda yerine takın.",
+  "Güvenlik ipini takın; cihazı suya girdikten sonra çalıştırın, su dışında çalıştırmayın.",
+  "6 km/sa ile başlayın; alıştıkça 8 ve 10 km/sa kademelerine geçin. 12 km/sa iki dakikalık atak modudur.",
+  "Ekrandan hız, derinlik ve batarya seviyesini izleyin; batarya bitmeden dönün.",
+  "Denizden sonra cihazı tatlı suya koyup otomatik temizleme modunu başlatın."],
  "faq": [
   ["VAPOR Pro ile VAPOR arasındaki fark nedir?", "VAPOR Pro'da itki 249 N, en yüksek hız 12 km/sa ve dört hız modu var; VAPOR'da 210 N, 10 km/sa ve üç mod. VAPOR Pro'nun kutusundan iki batarya ve hızlı şarj cihazı çıkar; otomatik temizleme de yalnız VAPOR Pro'da bulunur."],
   ["Bir şarjla ne kadar kullanılır?", "Normal kullanımda batarya başına 60 dakikaya kadar, kutudaki iki bataryayla toplam 120 dakikaya kadar. Dahil hızlı şarj cihazıyla bir batarya yaklaşık 1,5 saatte dolar."],
@@ -42,6 +55,17 @@ P = [
   ["4,3 inç ekran", "Hız, derinlik, su sıcaklığı ve batarya seviyesi aynı ekranda görünür. Derinlik uyarısını kendi sınırınıza göre ayarlarsınız."],
   ["Renkler: Aventurin Kırmızı, Şimşek Sarı, Dravit Gri, Aqua Mavi", "Her renk ayrı bir ürün kodudur; güncel fiyatı ve stok durumunu renk seçicide görürsünüz."],
   ["Ölçü ve ağırlık", "544 × 379 × 288 mm; bataryayla 8,6 kg. Otomobil bagajına ve tekne dolabına sığar."]],
+ "uses": [
+  "Tekneyle açık denize çıkanlar",
+  "Kıyı boyunca uzun turlar",
+  "Hızını ve derinliğini ekrandan izlemek isteyenler",
+  "Aksiyon kamerasıyla eller serbest çekim"],
+ "steps": [
+  "Bataryayı doldurun (standart şarjla yaklaşık 3 saat) ve kuru ortamda yerine takın.",
+  "Güvenlik ipini bileğinize takın; cihazı suya girdikten sonra çalıştırın.",
+  "6 km/sa ile başlayın, alıştıkça 8 ve 10 km/sa kademelerine geçin.",
+  "Derinlik uyarısını kendi sınırınıza göre ayarlayın; ekrandan bataryayı izleyip bitmeden dönün.",
+  "Denizden sonra cihazı tatlı suyla durulayın."],
  "faq": [
   ["Şarj süresi ne kadar?", "Standart şarj cihazıyla yaklaşık 3 saat. Opsiyonel hızlı şarj cihazıyla 1 saatte %85'e, 1,5 saatte %100'e ulaşır."],
   ["VAPOR uçakla taşınabilir mi?", "Hayır. 384,8 Wh batarya yolcu uçaklarındaki 160 Wh sınırının üzerinde. Kara ve deniz yolculukları için uygundur."],
@@ -61,6 +85,17 @@ P = [
   ["Hız modları: 1 / 1,5 / 2 m/s", "Serbest, Spor ve Turbo. Çekim yaparken Serbest, mesafe katederken Turbo; geçiş tek tuşla."],
   ["Hızlı şarj cihazı ve şarj standı kutuda", "158 Wh batarya yaklaşık 2 saatte dolar."],
   ["İki ¼″ montaj noktası", "Aksiyon kamerası, ışık ya da fotoğraf taban plakası takılabilir. Otomatik temizleme SublueGo uygulamasından başlatılır."]],
+ "uses": [
+  "Yönünü, derinliğini ve su sıcaklığını ekranda görmek isteyen dalgıçlar",
+  "Görüşün az olduğu suda ve gece dalışında dönüş yönünü izlemek",
+  "Su altı fotoğrafı ve video",
+  "Tek elle sürüş"],
+ "steps": [
+  "158 Wh bataryayı dahil hızlı şarj cihazıyla doldurun (yaklaşık 2 saat) ve kuru ortamda takın.",
+  "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
+  "Serbest modda (1 m/s) başlayın, mesafe katederken Spor ya da Turbo moda geçin.",
+  "Ekrandan pusulayı, derinliği ve bataryayı izleyin; batarya bitmeden dönün.",
+  "Denizden sonra cihazı tamamen tatlı suya batırıp SublueGo'dan otomatik temizlemeyi başlatın."],
  "faq": [
   ["Navbow+ ile Navbow arasındaki fark nedir?", "Hız (2 m/s), itki (137 N), 40 m derinlik ve 60 dakikalık süre aynıdır. Navbow+'ta ek olarak dijital pusula, derinlik ve sıcaklık sensörleri ve kutudan çıkan hızlı şarj cihazı bulunur."],
   ["Uçakla seyahatte yanıma alabilir miyim?", "158 Wh batarya yalnız kabin bagajında taşınabilir, kayıtlı bagaja verilmez. İzin ve adet sınırı havayolunun kuralına bağlıdır; uçuştan önce havayolunuza sorun."],
@@ -79,6 +114,17 @@ P = [
   ["Hız modları: 1 / 1,5 / 2 m/s", "Serbest, Spor ve Turbo. Sürekli kullanımda Serbest modda 45, Spor'da 20, Turbo'da 8 dakika."],
   ["486 × 327 × 177 mm, bataryasız 3,4 kg", "Tekne dalışında, kıyıdan girişte ve seyahatte taşıması kolaydır."],
   ["İki ¼″-20 montaj noktası", "Hızlı bağlantılı kamera tutucu ve fotoğraf taban plakası ayrıca alınabilir. D-halka tokası ve tek el ipiyle scooter'ı gövdenize bağlayıp tek elle sürersiniz."]],
+ "uses": [
+  "Tüplü dalış",
+  "Sessiz motorla balıklara yaklaşmak isteyen su altı fotoğrafçıları",
+  "Kıyıdan ve tekneden dalış",
+  "Scooter'ını seyahate götürmek isteyenler"],
+ "steps": [
+  "158 Wh bataryayı doldurun (standart şarjla yaklaşık 3,5 saat) ve kuru ortamda takın.",
+  "Güvenlik ipini bağlayın; yüzerliği kutudaki denge çubuğuyla ayarlayın.",
+  "Serbest modda (1 m/s) başlayın; Spor 1,5 m/s, Turbo 2 m/s'dir ve bataryayı daha çabuk tüketir.",
+  "Tek elle sürecekseniz D-halka tokasını ve tek el kullanım ipini kullanın.",
+  "Denizden sonra pervane bölümünü tatlı suya batırıp SublueGo'dan otomatik temizlemeyi başlatın."],
  "faq": [
   ["Hangi renk ve paket seçenekleri var?", "Alev Kırmızı ve Aktif Yeşil; her iki renk yedek bataryalı paket olarak da satılır. Her seçenek sualtiscooter.com'daki kendi sayfasına yönlenir; güncel fiyat ve stok renk seçicide görünür."],
   ["Şarj süresi ne kadar?", "Standart şarj cihazıyla yaklaşık 3,5 saat, opsiyonel hızlı şarj cihazıyla yaklaşık 2 saat."],
@@ -91,19 +137,30 @@ P = [
  "title": "WhiteShark MixPro Su Altı Scooter | Sublue Türkiye",
  "tagline": "Ailece kullanılan iki hızlı scooter; telefon tutucu kutudan çıkar.",
  "summary": "Aile ve tatil için kolay kullanımlı scooter. 1,8 m/s, 60 dk, 40 m; telefon tutucu dahil.",
- "intro": "WhiteShark MixPro'yu kullanmak için tuşa basmanız yeter; bıraktığınızda durur. Bu yüzden ailede herkes kısa sürede alışır. 1,2 ve 1,8 m/s olmak üzere iki hız var; havuzda da denizde de kullanılır. Çıkarılabilir 122 Wh batarya aralıklı kullanımda 60 dakikaya kadar dayanır. Telefon tutucu ve hızlı şarj cihazı kutudan çıkar.",
+ "intro": "WhiteShark MixPro'yu kullanmak için tuşa basmanız yeter; bıraktığınızda durur. Bu yüzden 14 yaş ve üzeri aile üyeleri kısa sürede alışır. 1,2 ve 1,8 m/s olmak üzere iki hız var; havuzda da denizde de kullanılır. Çıkarılabilir 122 Wh batarya aralıklı kullanımda 60 dakikaya kadar dayanır. Telefon tutucu ve hızlı şarj cihazı kutudan çıkar.",
  "features": [
-  ["Bas çalışsın, bırak dursun", "Çocuklar sakin suda, yetişkin gözetiminde ve düşük hızda kullanabilir."],
+  ["Bas çalışsın, bırak dursun", "14 yaşından büyük gençler sakin suda, yetişkin gözetiminde ve düşük hızda kullanabilir."],
   ["Hız modları: 1,2 / 1,8 m/s", "1,2 m/s şnorkel turu için, 1,8 m/s serbest dalış için. Geçiş tek dokunuşla."],
   ["Değiştirilebilir 122 Wh batarya", "Yedek bataryayla gün içinde süreyi uzatırsınız. Dahil hızlı şarj cihazıyla şarj 2 saate kadar sürer."],
   ["Telefon tutucu kutuda", "Gövdede aksiyon kamerası noktası da var; su altında çektiklerinizi yüzeye çıkınca paylaşabilirsiniz."],
   ["465 × 230 × 230 mm, 3,55 kg", "Tatil bagajına sığar. Şamandıra çıkarıldığında gövde 40 metreye kadar dayanır."]],
+ "uses": [
+  "Sırayla kullanacak aileler",
+  "Şnorkel turları ve serbest dalış",
+  "Havuz ve deniz",
+  "Telefonla ya da aksiyon kamerasıyla su altı çekimi"],
+ "steps": [
+  "122 Wh bataryayı dahil hızlı şarj cihazıyla doldurun (2 saate kadar) ve kuru ortamda takın.",
+  "Yüzeyde kullanacaksanız şamandırayı takın; 5 metreden derine inecekseniz çıkarın. Kayıp önleyici ipi bağlayın.",
+  "Tuşa basınca ilerler, bırakınca durur; 1,2 m/s ile başlayın, alışınca 1,8 m/s'ye geçin.",
+  "Batarya bitmeden kıyıya dönün.",
+  "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."],
  "faq": [
   ["MixPro ile Mix arasındaki fark nedir?", "MixPro iki hız (1,2 / 1,8 m/s) ve 60 dakikaya kadar kullanım sunar, telefon tutucu ve hızlı şarj cihazı kutudan çıkar. Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar kullanılır."],
-  ["Çocuklar kullanabilir mi?", "Yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilirler. Üretici 8 yaş altı için önermez."],
+  ["Çocuklar kullanabilir mi?", "Üretici 14 yaş altı için önermez. 14 yaşından büyük gençler yetişkin gözetiminde, havuzda veya sakin ve sığ suda, düşük hızda kullanabilir. Daha küçük çocuklar için Hagul EZ'ye bakın (8 yaş altı için önerilmez)."],
   ["Uçakla götürebilir miyim?", "122 Wh batarya kabin bagajında taşınabilir, kayıtlı bagaja verilmez. İzin ve adet sınırı havayolunun kuralına bağlıdır; uçuştan önce havayolunuza sorun."],
   ["Hangi renk seçenekleri var?", "Beyaz ve Siyah. Her renk sualtiscooter.com'daki kendi sayfasına yönlenir; güncel fiyat ve stok renk seçicide görünür."],
-  ["Şamandıra ne işe yarar?", "Scooter'ın suda yüzmesini sağlar; elinizden kaçarsa yüzeye çıkar. Derine inecekseniz şamandırayı çıkarın; gövde 40 metreye kadar dayanıklıdır."]]},
+  ["Şamandıra ne işe yarar?", "Scooter'ın suda yüzmesini sağlar; elinizden kaçarsa yüzeye çıkar. 5 metreden derine inecekseniz şamandırayı çıkarın; gövde 40 metreye kadar dayanıklıdır."]]},
 {"slug": "sublue-mix", "src": "mix", "cat": "aile", "search": "whiteshark mix",
  "name": "SUBLUE WhiteShark Mix", "h1": "SUBLUE Mix Su Altı Scooter",
  "title": "SUBLUE Mix Su Altı Scooter – Hafif Tatil Scooter'ı | Sublue Türkiye",
@@ -112,16 +169,27 @@ P = [
  "intro": "WhiteShark Mix, scooter'ı ilk kez deneyecekler için hafif ve renkli bir model. Tek hızı var (1,5 m/s); ayar yapmadan basıp gidersiniz. Çıkarılabilir 122 Wh batarya aralıklı kullanımda 30 dakikaya kadar dayanır. Şamandırası da çıkarılabilir.",
  "features": [
   ["Tek hız: 1,5 m/s", "Ayar gerekmez; yeni başlayanlar ve gençler kısa sürede alışır."],
-  ["Çıkarılabilir şamandıra", "Takılıyken yüzeyde daha dengelidir ve 10 metreye kadar kullanılır; çıkarıldığında 40 metreye kadar."],
+  ["Çıkarılabilir şamandıra", "Takılıyken yüzeyde daha dengelidir ve 5 metreye kadar kullanılır; çıkarıldığında 40 metreye kadar."],
   ["Değiştirilebilir batarya", "122 Wh batarya saniyeler içinde değişir; yedek bataryayla süre iki katına çıkar."],
   ["Renkler: Uzay Mavi, Arktik Beyaz, Aqua Mavi", "Her rengin güncel fiyatı ve stok durumu renk seçicide."],
   ["465 × 230 × 230 mm, 3,5 kg", "Plaj çantasına ya da bavula sığar."]],
+ "uses": [
+  "Scooter'ı ilk kez deneyecekler",
+  "Tatil ve plaj",
+  "Havuz ve sakin sular",
+  "Hız ayarıyla uğraşmak istemeyenler"],
+ "steps": [
+  "122 Wh bataryayı doldurun (standart şarjla yaklaşık 4 saat) ve kuru ortamda takın.",
+  "Şamandırayı takın; takılıyken 5 metreye, çıkarıldığında 40 metreye kadar kullanılır. Kayıp önleyici ipi bağlayın.",
+  "Sakin suda tuşa basınca ilerler, bırakınca durur; tek hızı 1,5 m/s'dir.",
+  "Batarya bitmeden kıyıya dönün; aralıklı kullanımda süre 30 dakikaya kadardır.",
+  "Denizden sonra cihazı tatlı suyla durulayın ve kurutun."],
  "faq": [
   ["Mix ile MixPro arasındaki fark nedir?", "Mix tek hızlıdır (1,5 m/s) ve 30 dakikaya kadar kullanılır. MixPro iki hız ve 60 dakikaya kadar kullanım sunar; telefon tutucu ve hızlı şarj cihazı kutudan çıkar."],
   ["Şarj süresi ne kadar?", "Standart şarj cihazıyla yaklaşık 4 saat, opsiyonel hızlı şarj cihazıyla yaklaşık 2 saat."],
   ["Uçakla götürebilir miyim?", "122 Wh batarya kabin bagajında taşınabilir, kayıtlı bagaja verilmez. İzin ve adet sınırı havayolunun kuralına bağlıdır; uçuştan önce havayolunuza sorun."],
   ["Kamera takılır mı?", "Evet, gövdede bir aksiyon kamerası bağlantı noktası var. Telefon tutucu Mix'in kutusunda yoktur; MixPro'yla birlikte gelir."],
-  ["Çocuklar kullanabilir mi?", "Yetişkin gözetiminde, havuzda ya da sakin ve sığ suda kullanabilirler. Üretici 8 yaş altı için önermez."]]},
+  ["Çocuklar kullanabilir mi?", "SUBLUE, Mix'i 14 yaş ve üzeri için önerir. 14 yaşından büyük gençler velileriyle birlikte, havuzda ya da sakin ve sığ suda kullanabilir. Daha küçük çocuklar için Hagul EZ'ye bakın (8 yaş altı için önerilmez)."]]},
 # ============================================================ ÇOCUK / BAŞLANGIÇ
 {"slug": "hagul", "src": "hagul-ez", "cat": "cocuk", "search": "hagul",
  "name": "SUBLUE Hagul EZ", "h1": "Hagul EZ Su Altı Scooter",
@@ -135,6 +203,16 @@ P = [
   ["50 dakikaya kadar aralıklı kullanım", "Sürekli kullanımda süre düşük hızda 25, yüksek hızda 18 dakikadır."],
   ["Manyetik şarj, açık giriş yok", "Gövdede kablo girişi olmadığı için sızdırmazlık açısından zayıf nokta azalır."],
   ["375 × 295 × 202 mm, 3,5 kg", "Havuz kenarında ve bagajda az yer kaplar."]],
+ "uses": [
+  "Scooter'ı ilk kez deneyecekler",
+  "Havuzda kullanmak isteyen aileler",
+  "Sakin ve sığ denizde şnorkel"],
+ "steps": [
+  "Manyetik şarj cihazıyla doldurun (yaklaşık 2,5 saat).",
+  "Cihaz her açılışta yüksek hızdadır. Sol düğmeyi basılı tutup sağ düğmeye bir saniye içinde iki kez basarak 1,1 m/s'ye düşürün, alışınca 1,4 m/s'ye geçin.",
+  "Havuzda ya da sakin, sığ suda iki tetiğe birlikte basın; birini bırakınca motor durur.",
+  "15 metreden derine inmeyin; batarya bitmeden dönün.",
+  "Kullanımdan sonra cihazı tatlı suyla durulayıp kurutun."],
  "faq": [
   ["Ne kadar derine inebilir?", "15 metreye kadar. Havuz, şnorkel ve sakin deniz kullanımı için tasarlanmıştır."],
   ["Şarj ne kadar sürer?", "Manyetik şarj cihazıyla yaklaşık 2,5 saat. Şarj cihazı kutudan çıkar."],
@@ -154,6 +232,15 @@ P = [
   ["Yapay zekâ renk düzeltme", "SublueGo uygulaması su altında kaybolan kırmızıyı çekim sırasında geri getirir."],
   ["Derinlik ve sıcaklık verisi", "Derinlik, su sıcaklığı ve süre ekranda görünür; isterseniz fotoğraf ve videoya eklenir. Uygulama bu verilerle dalış günlüğü tutar."],
   ["4K video", "Telefonun kamerasıyla 4K ya da 1080p, 30 fps çekim."]],
+ "uses": [
+  "Telefonuyla su altında fotoğraf ve 4K video çekmek isteyenler",
+  "Derinlik ve sıcaklık verisini çekime eklemek isteyenler",
+  "Scooter üzerinde çekim"],
+ "steps": [
+  "Kılıfı telefonsuz olarak birkaç dakika suda tutup sızdırmazlığını kontrol edin; contaları kum ve saçtan temizleyin.",
+  "SublueGo uygulamasını telefonunuza kurun, Bluetooth kumandanın şarjını kontrol edin.",
+  "Telefonu kılıfa yerleştirip kapağı kapatın.",
+  "Su altında çekim, mod değiştirme ve yakınlaştırmayı kumandadaki tuşlarla yapın; 10 metreden derine inmeyin."],
  "faq": [
   ["H1+ ile H1 arasındaki fark nedir?", "İkisi de 10 m su geçirmezlik, 4K çekim, Bluetooth kumanda ve AI renk düzeltme sunar. H1+ ek olarak derinlik ve sıcaklık sensörüne sahiptir ve bu verileri çekimlere işleyebilir."],
   ["Telefonum uyumlu mu?", "H1 serisi uyumlu akıllı telefonlarla çalışır. Satın almadan önce telefon modelinizi WhatsApp'tan bize yazın, uyumluluğu sizin için kontrol edelim."],
@@ -171,6 +258,14 @@ P = [
   ["10 metre, IPX8", "Sızdırmaz gövde 10 metreye kadar kullanılır."],
   ["%92 ışık geçirgenliği", "Gövde görüntüyü bulanıklaştırmaz."],
   ["Telefon boyutu: en çok 165 × 79 × 10 mm", "Modelinizi bize yazarak uyumu kontrol ettirebilirsiniz."]],
+ "uses": [
+  "Şnorkelde, tekne turunda ve havuzda telefonuyla çekim yapmak isteyenler",
+  "Su altında kaybolan renkleri düzeltmek isteyenler"],
+ "steps": [
+  "Telefonunuzun 165 × 79 × 10 mm'den büyük olmadığını kontrol edin.",
+  "Kılıfı telefonsuz olarak kısa süre suda test edin.",
+  "SublueGo uygulamasını kurun, Bluetooth kumandanın şarjını kontrol edin ve telefonu kılıfa yerleştirin.",
+  "Su altında fotoğraf ve videoyu kumandadaki tuşlarla çekin; 10 metreden derine inmeyin."],
  "faq": [
   ["Kaç metreye kadar su geçirmez?", "10 metreye kadar. Her kullanımdan önce kılıfı telefonsuz olarak kısa süre suda test edin."],
   ["H1 ile H1+ arasındaki fark nedir?", "H1+ ek olarak derinlik ve sıcaklık sensörüne sahiptir ve bu verileri çekimlere işleyebilir. Diğer özellikler ortaktır."],
@@ -182,14 +277,24 @@ P = [
  "name": "SUBLUE BlueNexus Pro (BN Pro)", "h1": "BlueNexus Pro Kablosuz Havuz Robotu",
  "title": "BlueNexus Pro (BN Pro) Kablosuz Havuz Robotu – 400 m² | Sublue Türkiye",
  "tagline": "400 m²'ye kadar büyük havuzlar için kablosuz robot.",
- "summary": "400 m²'ye kadar havuzlar için kablosuz robot. 18 m³/saat emiş, 180 dk, paletli tekerlek, 70/180 μm filtre.",
- "intro": "BlueNexus Pro (BN Pro), villa, site ve otel havuzu gibi 400 m²'ye kadar büyük havuzlar için kablosuz bir robot. 100 W motor saatte 18 m³ suyu filtreden geçirir; 70 ve 180 μm'lik iki katmanlı filtre yaprağı da ince tozu da tutar. Paletli tekerlekler 3 cm'ye kadar engelleri aşar; robot duvara tırmanıp su hattını da temizler. 28600 mAh batarya tek şarjla 180 dakikaya kadar çalışır.",
+ "summary": "400 m²'ye kadar havuzlar için kablosuz robot. 21 m³/saat emiş, 180 dk, paletli tekerlek, 70/180 μm filtre.",
+ "intro": "BlueNexus Pro (BN Pro), villa, site ve otel havuzu gibi 400 m²'ye kadar büyük havuzlar için kablosuz bir robot. 100 W motor saatte 21 m³ suyu filtreden geçirir; 70 ve 180 μm'lik iki katmanlı filtre yaprağı da ince tozu da tutar. Paletli tekerlekler 3 cm'ye kadar engelleri aşar; robot duvara tırmanıp su hattını da temizler. 28600 mAh batarya tek şarjla 180 dakikaya kadar çalışır.",
  "features": [
   ["400 m²'ye kadar havuz", "Zemin, duvar ve su hattı tek şarjla temizlenir."],
   ["Paletli tekerlek", "3 cm'ye kadar engelleri aşar ve duvara tırmanır. Basamakları temizlemek için tasarlanmamıştır."],
   ["Çift katmanlı filtre: 70 / 180 μm", "Yaprak, kum ve ince toz 4,5 litrelik filtre kutusunda toplanır."],
-  ["18 m³/saat emiş, 100 W motor", "BlueNexus'ta pompa debisi 17 m³/saat."],
+  ["21 m³/saat emiş, 100 W motor", "BlueNexus'ta pompa debisi 17 m³/saat."],
   ["Tuzlu su havuzu", "Opsiyonel karşı ağırlıkla tuzlu su havuzlarında dengeli çalışır."]],
+ "uses": [
+  "400 m²'ye kadar villa, site ve otel havuzları",
+  "Zemin, duvar ve su hattı temizliği",
+  "Yaprağın ve ince tozun biriktiği havuzlar",
+  "Opsiyonel karşı ağırlıkla tuzlu su havuzları"],
+ "steps": [
+  "Robotu doldurun (yaklaşık 3,5 saat).",
+  "Su derinliğinin 0,4–3 m aralığında olduğunu kontrol edin ve robotu havuza bırakın. Havuzda insan ya da hayvan olmasın; filtre sistemi varsa kapatın.",
+  "Temizlik bittiğinde ya da batarya %5'in altına düştüğünde robot havuz kenarına yanaşır; uygulamadaki LIFT komutuyla da su hattına gelir.",
+  "Her çalışmadan sonra 4,5 litrelik filtre kutusunu boşaltıp tatlı suyla durulayın."],
  "faq": [
   ["Hangi büyüklükteki havuzlar için uygun?", "400 m²'ye kadar havuzlar ve 0,4–3 m su derinliği için. Tek şarjla 180 dakikaya kadar çalışır, yaklaşık 3,5 saatte şarj olur."],
   ["BlueNexus ile farkı nedir?", "BN Pro 400 m²'ye kadar havuzlar için önerilir (BlueNexus 200 m²). Paletli tekerlekleri, çift katmanlı 70/180 μm filtresi ve tuzlu su uyumluluğu vardır. Basamak temizliği BlueNexus'ta var, BN Pro'da yok."],
@@ -208,6 +313,16 @@ P = [
   ["Kablosuz", "Uzatma kablosu ve dolanma yok; robotu suya bırakmanız yeterli."],
   ["17 m³/saat emiş, 180 μm filtre", "İnce toz için 70 μm filtre ayrıca alınabilir."],
   ["Havuz yüzeyi: vinil, fayans, beton, fiberglas", "Bu yüzeylerin hepsinde çalışır."]],
+ "uses": [
+  "200 m²'ye kadar ev havuzları",
+  "Basamaklı havuzlar",
+  "Vinil, fayans, beton ve fiberglas yüzeyler",
+  "Kablo istemeyen havuz sahipleri"],
+ "steps": [
+  "Robotu doldurun (yaklaşık 3,5 saat).",
+  "Su derinliğinin 0,4–3 m aralığında olduğunu kontrol edin ve robotu suya bırakın; rotasını kendi çizer. Havuzda insan ya da hayvan olmasın; filtre sistemi varsa kapatın.",
+  "Her çalışmadan sonra filtre kutusunu boşaltıp tatlı suyla durulayın.",
+  "Filtreyi ayda bir yumuşak fırçayla temizleyin."],
  "faq": [
   ["Hangi havuzlarda kullanılır?", "200 m²'ye kadar ve 0,4–3 m derinlikteki havuzlarda; vinil, fayans, beton ve fiberglas yüzeylerde."],
   ["Kablo gerekiyor mu?", "Hayır, tamamen kablosuzdur. Dahili bataryasıyla 3 saate kadar çalışır ve yaklaşık 3,5 saatte şarj olur."],
@@ -227,6 +342,11 @@ P = [
   ["HD kamera, dikey ±50°", "Kamera dikeyde yukarı ve aşağı eğilir."],
   ["Kablolu bağlantı", "Su altında kablosuz sinyal çabuk zayıflar; kablo görüntüyü gecikmesiz taşır."],
   ["100 metre çalışma derinliği", "Yat ve tekne kontrolü, balıkçılık, su ürünleri tesisi izleme, arkeolojik keşif, eğitim ve havuz bakımı için."]],
+ "steps": [
+  "Drone'u kablosuyla kontrol kutusuna bağlayın.",
+  "Tek kişi taşıyıp suya bırakın.",
+  "Kumandayla yönlendirin; kamera dikeyde ±50° eğilir.",
+  "İncelemek istediğiniz derinlikte tek tuşla derinlik sabitlemeyi açın ve görüntüye bakın."],
  "faq": [
   ["Kablosuz mu çalışır?", "Hayır. Su altında kablosuz sinyal hızla zayıfladığı için Mini H kontrol kutusuna kablo ile bağlanır; bu sayede görüntü stabil ve gecikmesizdir."],
   ["Kaç metreye kadar iner?", "100 metreye kadar çalışma derinliğine sahiptir."],
@@ -245,6 +365,11 @@ P = [
   ["Düşük ışık kamerası ve 6400 lm aydınlatma", "Kamera 0,001 lux'te görüntü alır; dört LED dizisi bağımsız çalışır."],
   ["Ek ekipman", "Sonar, tek eksenli robot kol, USBL konum belirleme ve uzun kablo makarası takılabilir."],
   ["150 m ana kablo", "Korozyona dayanıklı kablo güç ve görüntüyü gecikmesiz taşır."]],
+ "steps": [
+  "Gövdeyi, 150 metrelik ana kabloyu ve PCU konsolu kurun.",
+  "Birkaç kişiyle küçük bir tekneden suya indirin.",
+  "Konsoldan canlı görüntüyü ve sensör verilerini izleyerek yönlendirin; karanlık suda LED dizilerini açın.",
+  "Gerekiyorsa sonar, robot kol ya da USBL gibi ek ekipmanı takın."],
  "faq": [
   ["Hangi sektörler için uygun?", "Denizcilik, su ürünleri, baraj ve hidro yapılar, liman güvenliği, arama kurtarma, yat ve turizm işletmeleri."],
   ["Kutudan ne çıkar?", "HeTun V-C ROV, 150 m ana kablo, taşıma kasası ve PCU kontrol konsolu."],
@@ -263,6 +388,13 @@ P = [
   ["250 g ağırlık", "Scooter'ın yüzerliğini ve manevrasını belirgin şekilde değiştirmez."],
   ["Kurulum", "Hızlı montaj plakası ve kutudaki vidalarla birkaç dakikada takılır."],
   ["Ek parçalar", "360° döner taban, top kafa, dalış ışıkları ve yüzer kol ayrıca eklenebilir."]],
+ "uses": [
+  "Navbow ile fotoğraf ve video çekenler",
+  "Kamerayı, ışığı ve yüzer kolu birlikte takmak isteyenler"],
+ "steps": [
+  "Hızlı montaj plakasını kutudaki vidalarla scooter'ın montaj noktasına takın.",
+  "Kamerayı ¼″ kamera vidasıyla tablaya bağlayın.",
+  "Işık ya da yüzer kol kullanacaksanız tablaya ekleyin; bunlar ayrıca satılır."],
  "faq": [
   ["Hangi scooter'larla uyumlu?", "Navbow başta olmak üzere SUBLUE scooter'larının montaj noktalarıyla kullanılır. Modelinizi yazın, uyumu teyit edelim."],
   ["Kutudan neler çıkar?", "Hızlı montaj plakası, ¼″ vidalar, naylon contalar, alyan vida ve anahtar, adaptör, destek sütunu ve kamera vidası."],
@@ -280,6 +412,14 @@ P = [
   ["Tek elle sürüş", "Diğer eliniz kulak dengelemesi, kamera veya ışık için serbest kalır."],
   ["Ayar aralığı", "Bel 75–130 cm, bacak 50–70 cm."],
   ["350 g", "Dalış çantasında yer kaplamaz. Navbow ile gelen D-halka ve çekme ipiyle doğrudan kullanılır."]],
+ "uses": [
+  "Navbow'u uzun dalışlarda tek elle sürenler",
+  "Diğer elini kulak dengelemesi, kamera ya da ışık için serbest bırakmak isteyenler"],
+ "steps": [
+  "Askıyı BCD ve ağırlık kemerinin üzerine takın; beli 75–130 cm, bacağı 50–70 cm aralığında ayarlayın.",
+  "Scooter'ın D-halkasındaki çekme ipini askıya bağlayın.",
+  "Ekipmanınızın hareketini kısıtlamadığını kontrol edin.",
+  "Deniz kullanımından sonra tatlı suyla durulayıp gölgede kurutun."],
  "faq": [
   ["Hangi scooter'larla kullanılır?", "D-halka ve çekme ipi bulunan SUBLUE scooter'larıyla, özellikle Navbow ile kullanılır."],
   ["Hangi bedenlere uyar?", "Bel halkası 75–130 cm, bacak halkası 50–70 cm aralığında ayarlanır."],
@@ -298,6 +438,14 @@ P = [
   ["Naylon kompozit TPU kumaş", "Şeklini korur, aşınmaya dayanıklıdır."],
   ["Islak-kuru ayrımı", "Fermuarlı cepler anahtar, gözlük ve bozuk parayı ayrı tutar."],
   ["300 × 180 × 600 mm, 1 kg", "Kalın omuz pedleri ve nefes alan sırt yüzeyi."]],
+ "uses": [
+  "Navbow, Mix ya da MixPro'yu plaja ve tekneye taşımak",
+  "Scooter, yedek batarya, kamera ve kıyafeti tek çantada toplamak",
+  "Islak ve kuru eşyayı ayırmak"],
+ "steps": [
+  "Scooter'ı ve aksesuarlarını yerleştirin; ıslak ve kuru eşyayı ayrı gözlere koyun.",
+  "Çantayı yağmur ve dalga sıçramasında kullanın; uzun süre su altında tutmayın.",
+  "Tuzlu sudan sonra içini ve dışını tatlı suyla durulayın, ağzı açık hâlde gölgede kurutun."],
  "faq": [
   ["Hangi scooter'lar sığar?", "Navbow, MixPro ve Mix gibi kompakt modeller aksesuarlarıyla birlikte sığar. VAPOR ve VAPOR Pro için uygun değildir."],
   ["Tamamen su geçirmez mi?", "IPX6 sınıfındadır: yağmur ve sıçramalara karşı korur, suya düşerse yüzer. Uzun süre su altında tutulmamalıdır."],
@@ -314,6 +462,13 @@ P = [
   ["Yaklaşık 2 saatte tam şarj", "Boştan doluya. Süre bataryanın durumuna, ortam sıcaklığına ve prize göre biraz değişir."],
   ["122 Wh Mix / MixPro bataryası", "Yalnız Mix ve MixPro bataryalarıyla kullanılır."],
   ["MixPro'da kutudan çıkar", "Mix standart şarj cihazıyla gelir; bu cihaz Mix için ayrıca alınır."]],
+ "uses": [
+  "Mix'in şarj süresini yaklaşık 4 saatten 2 saate indirmek isteyenler",
+  "İkinci bir şarj noktası isteyen MixPro sahipleri"],
+ "steps": [
+  "Bataryanın 122 Wh Mix / MixPro bataryası olduğunu kontrol edin.",
+  "Kuru bir yerde, elleriniz kuruyken bataryayı takın.",
+  "Şarj sırasında cihazın üzerini örtmeyin; boş batarya yaklaşık 2 saatte dolar."],
  "faq": [
   ["Hangi ürünlerle uyumlu?", "WhiteShark Mix ve WhiteShark MixPro'nun 122 Wh SUBLUE bataryalarıyla."],
   ["Şarj ne kadar sürer?", "Boş batarya yaklaşık 2 saatte dolar. Bataryanın durumu, ortam sıcaklığı ve kullandığınız priz süreyi biraz değiştirebilir."],
@@ -329,6 +484,13 @@ P = [
  "features": [
   ["Yaklaşık 2 saat", "158 Wh Navbow / Navbow+ bataryası tam dolar."],
   ["98 Wh bataryaya takmayın", "Cihaz yalnız 158 Wh bataryalar için; 98 Wh bataryada kullanılmamalı."]],
+ "uses": [
+  "Navbow'un şarj süresini yaklaşık 3,5 saatten 2 saate indirmek isteyenler",
+  "Yedek bataryayı gün içinde dönüşümlü kullananlar"],
+ "steps": [
+  "Bataryanın 158 Wh Navbow / Navbow+ bataryası olduğunu kontrol edin; 98 Wh bataryayı bu cihazla şarj etmeyin.",
+  "Kuru bir yerde, elleriniz kuruyken bataryayı takın.",
+  "Batarya yaklaşık 2 saatte tam dolar."],
  "faq": [
   ["Hangi bataryalarla kullanılır?", "Navbow ve Navbow+'ın 158 Wh bataryalarıyla. 98 Wh bataryayı şarj etmek için kullanılmamalı."],
   ["Bataryayı kaç saatte doldurur?", "158 Wh bataryayı yaklaşık 2 saatte tam doldurur."],
@@ -346,6 +508,13 @@ P = [
   ["3M yapışkan", "Sağlam tutar, sökerken iz bırakmaz."],
   ["HTV silikon", "Toksik değildir; sıcaklığa ve yaşlanmaya dayanıklıdır."],
   ["95 × 70 × 1,3 mm", "Gri ve Kırmızı."]],
+ "uses": [
+  "Mix ya da MixPro'yu ıslak elle daha sıkı kavramak isteyenler",
+  "Uzun şnorkel turlarında avuç içini korumak"],
+ "steps": [
+  "Tutamak yüzeyini temizleyip kurulayın.",
+  "Etiketi hizalayıp bastırın.",
+  "İlk kullanımdan önce birkaç saat bekleyin."],
  "faq": [
   ["Hangi ürünlerle uyumlu?", "WhiteShark Mix ve WhiteShark MixPro tutamaklarıyla."],
   ["Nasıl uygulanır?", "Tutamak yüzeyini temizleyip kurulayın, etiketi hizalayıp bastırın; ilk kullanımdan önce birkaç saat bekleyin."],

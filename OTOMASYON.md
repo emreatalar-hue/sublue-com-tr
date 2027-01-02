@@ -12,7 +12,7 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 1. **Doğruluk her şeyden önce gelir.** Teknik değer, fiyat, garanti süresi, hız, derinlik ya da süre yalnızca `content/urunler.json` içindeki verilerden veya SUBLUE'nun resmi kaynaklarından (sublue.com, store.sublue.com, kullanım kılavuzları) alınır. Emin olmadığın bilgiyi yazma.
 2. **Asla uydurma:** yorum, alıntı, müşteri hikâyesi, istatistik, ödül, test sonucu.
 3. **Fiyatlara dokunma.** Fiyat ve stok otomatik güncellenir (`lib/fiyat.js`).
-4. **Dokunulmayacak yerler:** `.env*`, `data/`, `Dockerfile`, `docker-entrypoint.sh`, `.github/`, `lib/`, `app/`, `components/`, `public/`, `tests/`, `package*.json`. Görevler yalnızca `content/` klasörünü değiştirir.
+4. **Dokunulmayacak yerler:** `.env*`, `data/`, `Dockerfile`, `docker-entrypoint.sh`, `.github/`, `lib/`, `app/`, `components/`, `public/`, `tests/`, `package*.json`. Görevler yalnızca `content/` klasörünü ve aşağıdaki 14. maddedeki ürün kaynaklarını (`tools/metinler.py`, `tools/izmir_urunler.json`, `tools/ek_veri.json`) değiştirir.
 5. **Dil:** sade, akıcı, doğru Türkçe; "siz" hitabı. Okur hem öğrenmeli hem markaya güvenmeli. Abartılı reklam dili ("muhteşem", "kaçırmayın!!!") kullanma.
 6. **Yayından önce:** `npm install` (ilk kez) → `npm test`. Testler geçmeden **gönderme (push)**. Test düşerse sebebini düzelt; düzeltemiyorsan o değişikliği geri al ve kalanları gönder.
 7. **Commit mesajı** Türkçe ve açıklayıcı olsun, ör. `Rehber: Teknede scooter güvenliği yazısı eklendi` veya `İçerik: Vapor'a 2 YouTube videosu, Mix'e 1 Instagram gönderisi`.
@@ -22,6 +22,7 @@ Değişiklikler **doğrudan yayına girer**: `main` dalına gönderilen her değ
 11. **Kargo ifadesi:** "aynı gün kargo" yalnızca "hafta içi 14.00'e kadar verilen siparişler" koşuluyla yazılır. Garanti: "garanti belgeli, 2 yıl yasal garanti" (ayrıcalık gibi sunma). Üstü çizili eski fiyat veya "%X indirim" yazma.
 12. **Görseller:** içeriğe yalnızca görselin kaynak adresini (store.sublue.com / Shopify CDN) yaz. Görseller gönderimden sonra "Görseller" iş akışıyla otomatik olarak kendi sunucumuza (`public/img`) alınır; `public/` klasörüne elle dosya koyma.
 13. **Kategori sayfaları** (`content/kategoriler.json`: /su-alti-scooter, /havuz-robotu, /su-alti-goruntuleme, /izmir-su-alti-scooter): yeni rehber yazısı bir kategoriye uyuyorsa o sayfanın `guides` listesine ekle. Kaldırılan/birleştirilen eski rehber adresleri `content/yonlendirmeler.json` içinde; bu adreslerle yeni yazı açma.
+14. **`content/urunler.json` elle düzenlenmez.** Bu dosya `python3 tools/icerik_uret.py` ile üretilir; elle yapılan değişiklik üreteç bir sonraki çalıştırmada kaybolur ve `tests/icerik-uretec.test.js` testi düşer. Ürün metni (başlık, özet, tanıtım, özellikler, kullanım alanları `uses`, kullanım adımları `steps`, SSS) `tools/metinler.py`'de değiştirilir. Görseller her üründe tek yoldan değiştirilir: `tools/ek_veri.json`'da ürünün `imgs_add` (ekle), `imgs_drop` (çıkar), `imgs_first` / `imgs_last` (sıra) listeleri. Renk fotoğrafları (renk seçilince açılanlar) `color_imgs` ile belirlenir ve `imgs_drop` ile çıkmaz; değiştirmek için `color_imgs`'teki dosya adı değiştirilir. Galeri en fazla 16 görseldir: renk fotoğrafları korunur, diğerleri sondan kırpılır; yeni eklenen görsel kırpılmasın diye `imgs_first` ile öne alınır. Teknik tablo (`specs`), video (`videos`) ve Instagram (`instagram`, genel gönderiler `instagramGeneral`) `tools/metinler.py`'de `src` değeri olan ürünlerde `tools/izmir_urunler.json`'daki o `src` kaydında; `src` değeri `None` olan ürünlerde (drone ve aksesuarlar) `tools/ek_veri.json`'da (`videos_add`, `instagram`) değiştirilir. Sonra `python3 tools/icerik_uret.py` çalıştırılır ve `content/urunler.json` değişiklikle birlikte gönderilir.
 
 ---
 
@@ -91,7 +92,7 @@ Sırayla üç kaynağa bak (4. madde yalnız yorum yasağını hatırlatır); he
 ### 1. Fotoğraflar
 - Kaynak: **store.sublue.com/products.json** (resmi küresel mağaza; ürün eşlemesi `content/urunler.json` → `storeHandle`). Site ayrıca günlük olarak yeni fotoğrafları kendisi tespit edip e-postayla bildirir (`/api/gorsel?durum=ANAHTAR`).
 - Uygun fotoğraf: en az 1200 px (tercihen ≥2000), net, ürünü doğru gösteren, **üzerinde yazı, infografik, "FREE"/kampanya etiketi, başka marka logosu olmayan**.
-- `imgs` listesine yalnızca dosya adını ekle (ör. `DSC01234.jpg`); başka bir siteden geliyorsa tam https adresi. Sıra: önce stüdyo/ürün çekimleri, sonra kullanım fotoğrafları. Ürün başına **en fazla 16** fotoğraf; doluysa en zayıfını çıkararak değiştir.
+- Görsel listesi `content/urunler.json`'da elle değiştirilmez (madde 14): yeni fotoğrafı `tools/ek_veri.json`'da ürünün `imgs_add` listesine (çıkarmak için `imgs_drop`, sırayı `imgs_first` / `imgs_last` ile) ekleyip `python3 tools/icerik_uret.py` çalıştır. Listeye yalnızca dosya adını ekle (ör. `DSC01234.jpg`); başka bir siteden geliyorsa tam https adresi. Sıra: önce stüdyo/ürün çekimleri, sonra kullanım fotoğrafları. Ürün başına **en fazla 16** fotoğraf; doluysa en zayıfını çıkararak değiştir.
 - Bir ürünün fotoğrafı sitede gizlendiyse (rapor "kırık" diyorsa) listeden çıkar ve yerine yenisini koy.
 
 ### 2. YouTube

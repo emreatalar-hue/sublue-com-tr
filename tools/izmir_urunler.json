@@ -167,6 +167,14 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri, iyi yüzenler (SUBLUE yardım merkezine göre)"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -397,6 +405,14 @@
     [
      "Kamera bağlantısı",
      "Aksiyon kamerası bağlantısı (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
@@ -691,6 +707,14 @@
     [
      "Bağlantı",
      "2 evrensel montaj noktası (¼″ vida) ve D-halka tokası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -940,6 +964,14 @@
     [
      "Opsiyonel aksesuarlar",
      "2 saatlik hızlı şarj cihazı, dalış ağırlık kemeri, hızlı bağlantılı kamera tutucu, su geçirmez sırt çantası, fotoğraf taban plakası"
+    ],
+    [
+     "Yaş önerisi",
+     "16 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
@@ -1197,7 +1229,7 @@
     ],
     [
      "Derinlik",
-     "40 m"
+     "40 m (şamandıra takılıyken 5 m)"
     ],
     [
      "Batarya",
@@ -1214,6 +1246,14 @@
     [
      "Bağlantı",
      "Aksiyon kamerası noktası · telefon tutucu (dahil)"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [],
@@ -1425,7 +1465,7 @@
     ],
     [
      "Derinlik",
-     "40 m (şamandıra takılıyken 10 m)"
+     "40 m (şamandıra takılıyken 5 m)"
     ],
     [
      "Batarya",
@@ -1442,6 +1482,14 @@
     [
      "Bağlantı",
      "1 aksiyon kamerası noktası"
+    ],
+    [
+     "Yaş önerisi",
+     "14 yaş ve üzeri"
+    ],
+    [
+     "Su dışında çalıştırma",
+     "Yasak"
     ]
    ],
    "buy": [
@@ -2261,7 +2309,7 @@
    "intro": "SUBLUE'ya göre dünyanın ilk “önce haritala, sonra temizle” havuz robotu. Kızılötesi ve ultrasonik sensörlerle havuzu GeoGuru™ AI algoritmasıyla haritalar, en verimli rotayı bulur ve temizliğe başlar.",
    "highlights": [
     [
-     "18 m³/saat",
+     "21 m³/saat",
      "Emiş"
     ],
     [
@@ -2375,7 +2423,7 @@
     ],
     [
      "Pompa debisi",
-     "18 m³/saat"
+     "21 m³/saat"
     ],
     [
      "Şarj süresi",

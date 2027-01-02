@@ -2,12 +2,16 @@
 """content/urunler.json (sublue.com.tr) üretir.
 Kaynaklar: tools/metinler.py (özgün metinler), tools/izmir_urunler.json (teknik veri, görsel, varyant, video),
 tools/eski_urunler.json (eski sublue.com.tr verisi: drone/aksesuar görselleri ve teknik tablo).
-Çalıştırma: python3 tools/icerik_uret.py"""
-import json, os, re, sys
+Çalıştırma: python3 tools/icerik_uret.py  (test için: --cikti /tmp/urunler.json)
+content/urunler.json elle düzenlenmez; tests/icerik-uretec.test.js üretecin çıktısıyla bayt bayt karşılaştırır."""
+import argparse, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from metinler import P
 
 D = os.path.dirname(__file__)
+ap = argparse.ArgumentParser()
+ap.add_argument('--cikti', default=os.path.join(D, '..', 'content', 'urunler.json'))
+ARG = ap.parse_args()
 IZ = {p['slug']: p for p in json.load(open(os.path.join(D, 'izmir_urunler.json')))['products']}
 IZM = json.load(open(os.path.join(D, 'izmir_urunler.json')))
 ESKI = {p['slug']: p for p in json.load(open(os.path.join(D, 'eski_urunler.json')))}
@@ -16,7 +20,7 @@ EK = json.load(open(os.path.join(D, 'ek_veri.json')))  # drone/aksesuar videolar
 CATS = [
     {"key": "amiral", "name": "Amiral Gemisi", "desc": "Pompa-jet itkili, yat ve tekne için en güçlü scooter'lar", "page": "su-alti-scooter"},
     {"key": "performans", "name": "Dalış ve Performans", "desc": "Tüplü dalış ve su altı fotoğrafçılığı için", "page": "su-alti-scooter"},
-    {"key": "aile", "name": "Aile ve Tatil", "desc": "Tüm aile için hafif, kolay scooter'lar", "page": "su-alti-scooter"},
+    {"key": "aile", "name": "Aile ve Tatil", "desc": "14 yaş ve üzeri için hafif, kolay scooter'lar", "page": "su-alti-scooter"},
     {"key": "cocuk", "name": "Başlangıç ve Havuz", "desc": "İlk su altı scooter'ı için güvenli seçim", "page": "su-alti-scooter"},
     {"key": "goruntuleme", "name": "Su Altı Görüntüleme", "desc": "Telefonunuzu su altı kamerasına dönüştürün", "page": "goruntuleme"},
     {"key": "havuz", "name": "Havuz Robotları", "desc": "Kablosuz akıllı havuz temizleme robotları", "page": "havuz-temizleme"},
@@ -47,7 +51,12 @@ for t in P:
              'colors': [], 'specs': specs, 'modes': None, 'box': x.get('box'), 'videos': x.get('videos', []), 'instagram': x.get('instagram', []),
              'igTag': x.get('igTag', 'sublue'), 'variants': x.get('variants'), 'buy': [], 'storeHandle': None, 'uses': e.get('uses')}
         if t.get('quote'): p['quote'] = True
-    p.update({k: t[k] for k in ('slug', 'cat', 'name', 'h1', 'title', 'tagline', 'summary', 'intro', 'features', 'search')})
+    p.update({k: t[k] for k in ('slug', 'cat', 'name', 'h1', 'title', 'tagline', 'summary', 'intro', 'features')})
+    for k in ('uses', 'steps'):  # kullanım alanları ve kullanım adımları metinler.py'de; yoksa eski sitedeki liste kalır
+        if k in t:
+            p.pop(k, None)
+            p[k] = t[k]
+    p['search'] = t['search']
     p['faq'] = [{'q': q, 'a': a} for q, a in t['faq']]
     assert len(p['faq']) == 5, t['slug']
     if t['slug'] in EK and 'videos_add' in EK[t['slug']]:
@@ -88,5 +97,5 @@ for t in P:
 
 doc = {'_aciklama': 'tools/icerik_uret.py ile üretilir; metinler tools/metinler.py içindedir.', 'priceDate': IZM.get('priceDate'),
        'categories': CATS, 'products': out, 'instagramGeneral': IZM.get('instagramGeneral', [])}
-json.dump(doc, open(os.path.join(D, '..', 'content', 'urunler.json'), 'w'), ensure_ascii=False, indent=1)
+json.dump(doc, open(ARG.cikti, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out), 'ürün yazıldı')
